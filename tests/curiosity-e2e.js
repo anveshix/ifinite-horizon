@@ -76,6 +76,9 @@ const mkCode=o=>{const s=b64(JSON.stringify(o));return`VA1.${s}.${mf(s)}`};
   const hi=T.head.indexOf('🧪 XP'),hp=T.head.indexOf('🧪 %');ok(hi>0&&hp===hi+1,`teacher table header ${T.head.join('|')}`);
   const rowOf=n=>T.rows.find(r=>r[0]===n);
   const asha=rowOf('Asha Test');ok(asha&&asha[hi]===String(S.xp)&&asha[hp]===Math.round(100*S.correct/S.answered)+'%',`Asha row ${asha&&asha.slice(hi,hi+2)} vs ${S.xp}/${S.correct}/${S.answered}`);
+  const ixi=T.head.indexOf('IX10');ok(ixi>0&&ixi<hi,`teacher table must list IX chapter columns before the lab columns: ${T.head.join('|')}`);
+  ok(asha&&+asha[ixi]>0,`Asha visited ix10/forces — her IX10 explored cell must be >0, got ${asha&&asha[ixi]}`);
+  ok(/avg IX explored/.test(T.sum),`class summary must include the IX chip: ${T.sum}`);
   ok(rowOf('Old Code Student')[hi]==='—'&&rowOf('Old Code Student')[hp]==='—','old-format code must show — for the lab columns');
   ok(rowOf('Junk Cl')[hi]==='—','garbage cl must be ignored');
   ok(+rowOf('Huge Cl')[hi]===1e7,'absurd XP must be clamped');ok(rowOf('Huge Cl')[hp]==='100%','correct must be clamped to answered');
@@ -84,6 +87,7 @@ const mkCode=o=>{const s=b64(JSON.stringify(o));return`VA1.${s}.${mf(s)}`};
   const dl=p.waitForEvent('download',{timeout:5000});await p.click('#tCsv');const d=await dl;const csv=require('fs').readFileSync(await d.path(),'utf8');
   const lines=csv.replace(/^﻿/,'').split('\n'),H=lines[0].split(',').map(x=>x.replace(/"/g,''));
   ok(H.includes('CuriosityXP')&&H.includes('CuriosityLabAccuracyPct')&&H.indexOf('CuriosityXP')===H.length-3,`CSV header ${H.slice(-4)}`);
+  ok(H.includes('IX10ExploredPct')&&H.indexOf('IX10ExploredPct')<H.indexOf('CuriosityXP'),`CSV must carry IX chapter columns before the XP columns`);
   const cr=lines.find(l=>l.startsWith('"Asha Test"')).split(',').map(x=>x.replace(/"/g,''));ok(cr[H.indexOf('CuriosityXP')]===String(S.xp),'CSV row XP');ok(lines.find(l=>l.startsWith('"Old Code Student"')).split(',').map(x=>x.replace(/"/g,''))[H.indexOf('CuriosityXP')]==='','CSV old-code row must leave XP empty');
   await p.evaluate(()=>document.getElementById('tClose').click());await p.waitForTimeout(400);
 
