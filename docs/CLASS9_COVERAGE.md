@@ -62,6 +62,6 @@ Advanced marks / periods are shown as **not stated in the source PDF**; nothing 
 ## Not done / out of scope of this change
 
 * The brief proposed React + Three Fiber + TypeScript. This repository is a single minified static `index.html` with its own Three.js bundle, so the work was added **inside the existing engine** (same helpers, materials, label / step / predict / quiz contract) as requested. There is therefore no TypeScript project, lint or unit-test setup; verification was done with headless-browser tests (all 118 models load; 468 control clicks; no console errors; Class X regression suite passes).
-* Teacher dashboard per-chapter columns still list Class X only; Class IX progress is stored and shown on the home cards.
+* Teacher dashboard now lists per-chapter explored columns for Class X **and Class IX (IX1–IX12)**, a class-average “avg IX explored” chip, and set-aware weak-topic links (Ch / IX Ch / Adv Ch / 25-26 Ch); CSV export carries the `IX<n>ExploredPct` columns before the XP columns. Class IX progress is also shown on the home cards.
 * Hindi labels exist for scene labels, steps, practical titles and chapter briefs; syllabus lists are English-only (source-faithful).
 * `vercel.json` still points at `public/`, which this repository does not contain (pre-existing).
