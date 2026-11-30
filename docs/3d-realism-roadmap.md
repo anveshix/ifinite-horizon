@@ -1,5 +1,12 @@
 # 3D Realism Roadmap — "make it look like Studley.ai"
 
+> **Status:** Phase 1 ✓ (PR #88, tissue palette/UV bump/rim/vignette) · Phase 3 ✓ (PR #89, fact table + Auto rotate) ·
+> Phase 2 ✓ + Phase 4 ✓ (heartbeat polish — see note below).
+> Phase 2 note: baked at **runtime in `Mheart`** (cross-part occupancy-grid vertex AO + coronary groove tint)
+> instead of `tools/build-heart.mjs`, because the Z-Anatomy source layers (`visceral.glb` etc.) are not in the repo.
+> Phase 4 note: idle auto-rotate shipped as the Phase 3 `⟳ Auto rotate` button; heartbeat stays default-ON (it is
+> CPU-trivial) with the existing ❤ tool as the pause control.
+
 Reference: viral video of Studley.ai Human Body Atlas — realistic heart, dark studio
 backdrop, pill labels with leader lines, right-side fact table (Function · Location ·
 Size · Weight · Blood supply), Auto-rotate / Hide labels / Reset view controls.

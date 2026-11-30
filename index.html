@@ -6560,6 +6560,29 @@ function Mheart(){
  const toW=v=>v.clone().multiplyScalar(Sc).add(root.position);const plane=new Zt(c(0,0,-1),.2);
  const M={},Mt={},BB={},pick=[];
  const chambers=["right-atrium","right-ventricle","left-atrium","left-ventricle"];
+ /* Phase 2: one-time cross-part vertex AO — occupancy grid probes along normals + coronary groove tint.
+    Baked at build (source layers unavailable here), multiplied over the material colour as COLOR_0. */
+ const aoCol=(()=>{const A=[1e9,1e9,1e9],B=[-1e9,-1e9,-1e9];
+  for(const id in d){const a=d[id].position;for(let i=0;i<a.length;i+=3)for(let k=0;k<3;k++){if(a[i+k]<A[k])A[k]=a[i+k];if(a[i+k]>B[k])B[k]=a[i+k]}}
+  const GN=72,gc=Math.max(B[0]-A[0],B[1]-A[1],B[2]-A[2])/(GN-1)||.01;
+  const occ=new Uint8Array(GN*GN*GN),own=new Int16Array(GN*GN*GN).fill(-1);
+  const gq=v=>v<0?0:v>=GN?GN-1:v;
+  const mark=(i,j,k,p)=>{if(i<0||i>=GN||j<0||j>=GN||k<0||k>=GN)return;const c=(k*GN+j)*GN+i;if(!occ[c]){occ[c]=1;own[c]=p}else if(own[c]!==p)own[c]=-2};
+  let pid=0;
+  for(const id in d){const a=d[id].position;
+   for(let q=0;q<a.length;q+=3){const x=gq(Math.floor((a[q]-A[0])/gc)),y=gq(Math.floor((a[q+1]-A[1])/gc)),z=gq(Math.floor((a[q+2]-A[2])/gc));
+    for(let dx=-1;dx<=1;dx++)for(let dy=-1;dy<=1;dy++)for(let dz=-1;dz<=1;dz++)if(Math.abs(dx)+Math.abs(dy)+Math.abs(dz)<=1)mark(x+dx,y+dy,z+dz,pid)}
+   pid++}
+  const out={};pid=0;
+  for(const id in d){const p=d[id],a=p.position,nm=p.normal,col=new Float32Array(a.length),cor=/^coronary/.test(id);
+   for(let q=0;q<a.length;q+=3){let ao=0;
+    if(nm)for(const[f,w]of[[1.2,.5],[2.4,.3],[3.8,.18]]){const ci=gq(Math.floor((a[q]+nm[q]*gc*f-A[0])/gc)),cj=gq(Math.floor((a[q+1]+nm[q+1]*gc*f-A[1])/gc)),ck=gq(Math.floor((a[q+2]+nm[q+2]*gc*f-A[2])/gc)),c=(ck*GN+cj)*GN+ci;
+     if(occ[c]&&own[c]!==pid)ao+=w*(1-ao)}
+    let r=1-ao*.45,g=1-ao*.45,b=1-ao*.42;
+    if(cor){const m=ao*.5;r=r*(1-m)+m;g=g*(1-m)+.9*m;b=b*(1-m)+.62*m}
+    col[q]=r;col[q+1]=g;col[q+2]=b}
+   out[id]=col;pid++}
+  return out})();
  for(const id in d){const p=d[id];BB[id]=bbox(p.position);let pos=p.position;const ch=chambers.includes(id);
   if(ch){pos=new Float32Array(p.position);const cc=BB[id].c;for(let i=0;i<pos.length;i+=3){pos[i]-=cc.x;pos[i+1]-=cc.y;pos[i+2]-=cc.z}}
   const g=new zt;g.setAttribute("position",new dn(pos,3));p.normal&&g.setAttribute("normal",new dn(new Float32Array(p.normal),3));p.index&&g.setIndex(new dn(p.index,1));
@@ -6568,8 +6591,9 @@ function Mheart(){
    for(let i=0,j=0;i<pos.length;i+=3,j+=2){const dx=pos[i]-cc.x,dy=pos[i+1]-cc.y,dz=pos[i+2]-cc.z,rr=Math.hypot(dx,dy,dz)||1;
     uv[j]=Math.atan2(dz,dx)/(2*Math.PI)+.5;uv[j+1]=Math.acos(cl(dy/rr,-1,1))/Math.PI}
    g.setAttribute("uv",new dn(uv,2))}
+  const vc=aoCol[id];if(vc)g.setAttribute("color",new dn(vc,3));
   const lung=/^lung/.test(id),bone=/^(sternum|clavicle|rib)/.test(id);
-  const mat=Me(hCol(id),{roughness:bone?.6:lung?.7:.4,clearcoat:bone?.1:lung?.2:.6,clearcoatRoughness:.35,bumpMap:bone?null:$t,bumpScale:.25,sheen:lung?.8:.4,sheenColor:new we(0xffcccc),side:vt,transparent:!0,opacity:1,emissive:0x000000});
+  const mat=Me(hCol(id),{vertexColors:!!vc,roughness:bone?.6:lung?.7:.4,clearcoat:bone?.1:lung?.2:.6,clearcoatRoughness:.35,bumpMap:bone?null:$t,bumpScale:.25,sheen:lung?.8:.4,sheenColor:new we(0xffcccc),side:vt,transparent:!0,opacity:1,emissive:0x000000});
   const m=new N(g,mat);m.userData.part=id;m.frustumCulled=!1;if(ch)m.position.copy(BB[id].c);root.add(m);M[id]=m;Mt[id]=mat;pick.push(m)}
  /* centre lines for the blood path */
  const A=id=>axisPts(d[id].position,10);const ctr=id=>BB[id].c.clone();
@@ -6622,7 +6646,8 @@ function Mheart(){
   apply(s,k,t){const dt=min(.1,max(0,t-lastT));lastT=t;if(s!==lastS){lastS=s;fly(stageCam[s])}
    /* heartbeat: atria then ventricles contract */
    const ph=(t*1.2)%1,bump=(a,b)=>ph<a||ph>b?0:Math.sin((ph-a)/(b-a)*PI);const at_=beatOn?bump(0,.16):0,vt_=beatOn?bump(.16,.46):0;
-   for(const id of chambers){const a=/atrium/.test(id)?at_:vt_;M[id].scale.setScalar(1-.09*a)}
+   for(const id of chambers){const a=/atrium/.test(id)?at_:vt_;M[id].scale.setScalar(beatOn?1+.015*(1-a)-.065*a:1)}
+   root.rotation.z=beatOn?Math.sin(ph*2*PI)*.02:0;
    const open=(id,o)=>{Mt[id].opacity=o};
    /* valves: schematic — AV valves open in diastole, semilunar valves open in ventricular systole */
    const sy=vt_>.05;for(const id in M)if(/^valve-(tricuspid|mitral)/.test(id))M[id].visible=!sy||!beatOn;else if(/^valve-(pulm|aortic)/.test(id))M[id].visible=sy||!beatOn;
