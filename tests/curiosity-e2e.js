@@ -58,6 +58,8 @@ const mkCode=o=>{const s=b64(JSON.stringify(o));return`VA1.${s}.${mf(s)}`};
   await p.fill('#stN','Asha Test');await p.fill('#stC','X-B');await p.fill('#stR','7');
   ok(await p.evaluate(x=>[...document.querySelectorAll('#report .chips span')].some(s=>s.textContent.includes('Curiosity XP')&&s.textContent.includes(String(x))),S.xp),'My report should show Curiosity XP');
   ok(await p.evaluate(()=>[...document.querySelectorAll('#report .chips span')].some(s=>/lab questions right/.test(s.textContent))),'My report should show lab accuracy');
+  ok(await p.evaluate(()=>{const c=[...document.querySelectorAll('#report .chips span')].map(s=>s.textContent);return c.some(s=>/Class X explored/.test(s))&&c.some(s=>/Class IX explored/.test(s))}),'My report must split Class X and Class IX explored chips');
+  ok(await p.evaluate(()=>document.querySelectorAll('#report .chbars div').length)>=24,'My report chbars must cover X and IX chapters (24+ bars)');
   const code=await p.inputValue('#stCode');ok(/^VA1\.[\w-]+\.[a-z0-9]{4}$/.test(code),'report code format');
   const payload=JSON.parse(Buffer.from(code.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'),'base64').toString('utf8'));
   ok(JSON.stringify(Object.keys(payload).sort())===JSON.stringify(['c','cl','k','n','q','r','t','v']),`report payload keys must stay minimal: ${Object.keys(payload)}`);ok(payload.cl===rs,'cl field');
