@@ -93,6 +93,7 @@ const DONE = {
   ch9: ['optics', 'power', 'reflection', 'slab'],
   ch10: ['apps', 'eye', 'eye3d', 'eyeparts', 'prism', 'scatter'],
   ch11: ['heating', 'ohm', 'resistance', 'series'],
+  ch12: ['ac', 'domestic', 'field', 'flhr', 'induction', 'magnet', 'motor', 'solenoid'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
