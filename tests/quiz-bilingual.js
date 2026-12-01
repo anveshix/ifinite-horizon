@@ -78,6 +78,7 @@ const DONE = {
   ix6: ['atom', 'models', 'atom3d'],
   ix7: ['conserve', 'molecules', 'ionic', 'covalent'],
   ix8: ['spheres', 'spectrum', 'heating', 'breeze', 'cycles'],
+  ix9: ['line', 'circular'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
