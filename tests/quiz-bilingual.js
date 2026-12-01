@@ -91,6 +91,7 @@ const DONE = {
   ch7: ['fission', 'budding', 'vegetative', 'flower', 'human', 'copy', 'family', 'flower3d', 'human3d', 'regen', 'seed', 'spore'],
   ch8: ['acquired', 'dihybrid', 'evolution', 'evolution3d', 'fossils', 'genetics3d', 'humanevo', 'mendel', 'sex', 'speciation', 'variation'],
   ch9: ['optics', 'power', 'reflection', 'slab'],
+  ch10: ['apps', 'eye', 'eye3d', 'eyeparts', 'prism', 'scatter'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
