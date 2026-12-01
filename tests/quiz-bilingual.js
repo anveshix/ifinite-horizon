@@ -87,6 +87,7 @@ const DONE = {
   ch3: ['ionic', 'reactivity', 'extraction', 'prevent', 'physical'],
   ch4: ['allotropes', 'covalent', 'ethanol', 'homologous', 'micelle', 'molecules', 'reactions'],
   ch5: ['alveoli', 'dialysis3d', 'digest3d', 'digestion', 'heart', 'heart3d', 'hetero', 'life', 'lungs3d', 'nephron', 'nephron3d', 'photo', 'plantexcr', 'respire', 'xylem', 'xylem3d'],
+  ch6: ['brain', 'brain3d', 'hormones', 'hormones3d', 'neuron', 'neuron3d', 'plants', 'plants3d', 'reflex', 'synapse'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
