@@ -73,6 +73,7 @@ const DONE = {
   ix1: ['cell', 'osmosis', 'division', 'microscope', 'scale', 'organelles', 'discovery', 'cancer', 'cell3d', 'plant3d', 'bacterium3d', 'division3d'],
   ix2: ['tissues', 'joint', 'xylem', 'organisation', 'meristem', 'plant-support', 'epithelial', 'connective', 'muscle-nerve', 'growth', 'msk', 'joint3d'],
   ix3: ['fission', 'budding', 'vegetative', 'flower', 'dispersal', 'human', 'fragment', 'spore', 'health'],
+  ix4: ['kingdoms', 'acellular', 'specimens'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
