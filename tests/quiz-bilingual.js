@@ -33,19 +33,23 @@ function blockRange(at) {
   Object.assign(globalThis, { cfStatic: JSON.parse(html.slice(start, end + 1).replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\x([0-9a-fA-F]{2})/g, (_, h) => String.fromCharCode(parseInt(h, 16)))) });
 }
 const cf = { ...cfStatic };
-for (const m of html.matchAll(/Q_?\("([^"]+)",/g)) {
-  const { start, end } = blockRange(m.index);
-  try { cf[m[1]] = new Function('return (' + html.slice(start, end + 1) + ')')(); }
-  catch (e) { fails.push(`quiz block failed to parse: ${m[1]} (${e.message})`); }
-}
-/* AL aliases */
+/* apply quiz definitions and AL aliases in SOURCE order — a later Q() may override an alias (e.g. ix2/xylem) */
 {
+  const ops = [];
+  for (const m of html.matchAll(/Q_?\("([^"]+)",/g)) {
+    const { start, end } = blockRange(m.index);
+    ops.push([m.index, () => {
+      try { cf[m[1]] = new Function('return (' + html.slice(start, end + 1) + ')')(); }
+      catch (e) { fails.push(`quiz block failed to parse: ${m[1]} (${e.message})`); }
+    }]);
+  }
   const alAt = html.indexOf('.forEach(([a,b])=>{if(cf[b])AL(a,b)})');
   if (alAt > 0) {
     const start = html.lastIndexOf('[[', alAt);
     const pairs = new Function('return (' + html.slice(start, alAt) + ')')();
-    for (const [a, b] of pairs) if (cf[b]) cf[a] = cf[b];
+    ops.push([alAt, () => { for (const [a, b] of pairs) if (cf[b]) cf[a] = cf[b]; }]);
   }
+  ops.sort((a, b) => a[0] - b[0]).forEach(([, run]) => run());
 }
 
 let entries = 0, bilingualWhy = 0;
@@ -67,6 +71,7 @@ for (const [k, list] of Object.entries(cf)) {
 /* chapters completed so far — every topic quizzed, every why bilingual */
 const DONE = {
   ix1: ['cell', 'osmosis', 'division', 'microscope', 'scale', 'organelles', 'discovery', 'cancer', 'cell3d', 'plant3d', 'bacterium3d', 'division3d'],
+  ix2: ['tissues', 'joint', 'xylem', 'organisation', 'meristem', 'plant-support', 'epithelial', 'connective', 'muscle-nerve', 'growth', 'msk', 'joint3d'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {

@@ -98,7 +98,7 @@ ok(fx.sound.toggle() === false && fx.sound.on === false, "sound.toggle() -> fals
 
 // Verify every LINKS entry in assets/va-curiosity.js maps to an existing index.html key & registered lab
 const html = fs.readFileSync(path.resolve("index.html"), "utf8");
-const htmlKeys = new Set([...html.matchAll(/["']((?:ix\d+|ch\d+)\/[a-z0-9_]+)["']/gi)].map(m => m[1]));
+const htmlKeys = new Set([...html.matchAll(/["']((?:ix\d+|ch\d+)\/[a-z0-9_-]+)["']/gi)].map(m => m[1]));
 const coreTopicKeys = new Set([...htmlKeys]);
 ["ix25_1/states", "ix25_1/diffusion", "ix25_1/evaporation"].forEach(k => htmlKeys.add(k));
 const vaCode = fs.readFileSync(path.resolve("assets/va-curiosity.js"), "utf8");
