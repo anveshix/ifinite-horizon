@@ -175,6 +175,7 @@ const LINKS={
  "ix1/division3d":["cell","Cell Lab","कोशिका प्रयोगशाला","Compare Mitosis growth divisions vs Meiosis gamete formation in 3D.",{sub:"division"}],
  "ix1/microscope":["cell","Cell Lab","कोशिका प्रयोगशाला","Spotlight organelles and see cell structures in 3D.",{cellType:1}],
  "ix1/scale":["cell","Cell Lab","कोशिका प्रयोगशाला","Compare cell structures across Animal, Plant & Bacterial cells.",{cellType:2}],
+"ix1/organelles":["cell","Cell Lab","कोशिका प्रयोगशाला","Meet the organelles — Nucleus, Mitochondria & Ribosomes — each with a job.",{cellType:0}],
  /* Class IX Ch 2: Tissues & Human Joints */
  /* Class IX gap-fill topics (CBSE 2026–27) */
  "ix1/discovery":["cell","Cell Lab","कोशिका प्रयोगशाला","Explore the cell types that Hooke and Leeuwenhoek first observed.",{cellType:0}],

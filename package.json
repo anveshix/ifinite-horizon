@@ -21,7 +21,8 @@
     "test:pwa": "node tests/pwa.js",
     "build:pwa": "node tools/build-pwa.mjs",
     "test:curiosity": "node tests/curiosity-physics.mjs && node tests/curiosity-questions.mjs && node tests/curiosity-upgrade.mjs",
-    "test": "npm run test:2d && npm run test:sim && npm run test:mindmap && npm run test:chaptermap && npm run test:cell && npm run test:tissues && npm run test:motion && npm run test:mixture && npm run test:force && npm run test:ai && npm run test:pwa && npm run test:heart-facts && npm run test:curiosity",
-    "test:heart-facts": "node tests/heart-facts.js"
+    "test": "npm run test:2d && npm run test:sim && npm run test:mindmap && npm run test:chaptermap && npm run test:cell && npm run test:tissues && npm run test:motion && npm run test:mixture && npm run test:force && npm run test:ai && npm run test:pwa && npm run test:heart-facts && npm run test:quiz-bilingual && npm run test:curiosity",
+    "test:heart-facts": "node tests/heart-facts.js",
+    "test:quiz-bilingual": "node tests/quiz-bilingual.js"
   }
 }
