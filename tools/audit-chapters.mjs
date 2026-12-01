@@ -66,19 +66,21 @@ for (const [needle, label, set] of [['IXC=[', 'IX', 'ix'], ['IX25=[', '25-26', '
 /* quiz bank: static cf + Q()/Q_() registrations + AL aliases */
 const ev = s => new Function('return (' + s + ')')();
 const cf = ev(extractObject(html, html.indexOf('cf={') + 3));
-for (const m of html.matchAll(/\bQ_?\("([^"]+)",/g)) {
-  const at = html.indexOf(',', html.indexOf(m[0]) + m[0].length - 1);
-  const arrStart = html.indexOf('[', at);
-  try { cf[m[1]] = ev(extractArray(html.slice(arrStart - 2), '[')); } catch { /* keep static if any */ }
-}
+/* apply Q()/Q_() registrations and AL aliases in SOURCE order (a later Q may override an alias) */
 {
+  const ops = [];
+  for (const m of html.matchAll(/\bQ_?\("([^"]+)",/g)) {
+    const at = html.indexOf(',', html.indexOf(m[0]) + m[0].length - 1);
+    const arrStart = html.indexOf('[', at);
+    ops.push([m.index, () => { try { cf[m[1]] = ev(extractArray(html.slice(arrStart - 2), '[')); } catch { /* keep static if any */ } }]);
+  }
   const alAt = html.indexOf('.forEach(([a,b])=>{if(cf[b])AL(a,b)})');
   if (alAt > 0) {
-    const end = alAt;
-    const start = html.lastIndexOf('[[', end);
-    const pairs = ev(html.slice(start, end));
-    for (const [a, b] of pairs) if (cf[b]) cf[a] = cf[b];
+    const start = html.lastIndexOf('[[', alAt);
+    const pairs = ev(html.slice(start, alAt));
+    ops.push([alAt, () => { for (const [a, b] of pairs) if (cf[b]) cf[a] = cf[b]; }]);
   }
+  ops.sort((a, b) => a[0] - b[0]).forEach(([, run]) => run());
 }
 
 /* labels: lb("id","EN","HI",…) */
