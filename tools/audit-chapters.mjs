@@ -123,6 +123,6 @@ for (const r of rows) {
   if (r.badQ.length) console.log(`   ✗ bad qHI: ${r.badQ.join(', ')}`);
 }
 if (dead.length) console.log('\ndead cf keys (no matching topic):', dead.join(', '));
-const labelGap = labels.filter(l => !deva(l.hi));
+const labelGap = labels.filter(l => !deva(l.hi) && l.hi !== l.en);
 if (labelGap.length) console.log(`\nlabels without Hindi (${labelGap.length}):`, labelGap.slice(0, 20).map(l => l.id).join(', ') + (labelGap.length > 20 ? '…' : ''));
 console.log(`\n${rows.length} chapters · ${labels.length} labels · ${labelGap.length} label hi-gaps`);
