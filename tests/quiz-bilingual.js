@@ -85,6 +85,7 @@ const DONE = {
   ch1: ['displacement', 'balancing', 'combination', 'redox', 'corrosion'],
   ch2: ['ph', 'indicators', 'neutralisation', 'salts', 'acidrx'],
   ch3: ['ionic', 'reactivity', 'extraction', 'prevent', 'physical'],
+  ch4: ['allotropes', 'covalent', 'ethanol', 'homologous', 'micelle', 'molecules', 'reactions'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
