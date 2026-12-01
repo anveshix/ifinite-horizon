@@ -81,6 +81,7 @@ const DONE = {
   ix9: ['line', 'circular'],
   ix10: ['forces', 'trolley'],
   ix11: ['energy', 'machines'],
+  ix12: ['source', 'wave', 'echo'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
