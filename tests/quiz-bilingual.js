@@ -80,6 +80,7 @@ const DONE = {
   ix8: ['spheres', 'spectrum', 'heating', 'breeze', 'cycles'],
   ix9: ['line', 'circular'],
   ix10: ['forces', 'trolley'],
+  ix11: ['energy', 'machines'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
