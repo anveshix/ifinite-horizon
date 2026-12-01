@@ -84,6 +84,7 @@ const DONE = {
   ix12: ['source', 'wave', 'echo'],
   ch1: ['displacement', 'balancing', 'combination', 'redox', 'corrosion'],
   ch2: ['ph', 'indicators', 'neutralisation', 'salts', 'acidrx'],
+  ch3: ['ionic', 'reactivity', 'extraction', 'prevent', 'physical'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
