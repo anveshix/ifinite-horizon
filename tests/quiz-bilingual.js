@@ -75,6 +75,7 @@ const DONE = {
   ix3: ['fission', 'budding', 'vegetative', 'flower', 'dispersal', 'human', 'fragment', 'spore', 'health'],
   ix4: ['kingdoms', 'acellular', 'specimens'],
   ix5: ['types', 'lab', 'conc'],
+  ix6: ['atom', 'models', 'atom3d'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
