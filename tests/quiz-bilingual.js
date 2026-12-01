@@ -90,6 +90,7 @@ const DONE = {
   ch6: ['brain', 'brain3d', 'hormones', 'hormones3d', 'neuron', 'neuron3d', 'plants', 'plants3d', 'reflex', 'synapse'],
   ch7: ['fission', 'budding', 'vegetative', 'flower', 'human', 'copy', 'family', 'flower3d', 'human3d', 'regen', 'seed', 'spore'],
   ch8: ['acquired', 'dihybrid', 'evolution', 'evolution3d', 'fossils', 'genetics3d', 'humanevo', 'mendel', 'sex', 'speciation', 'variation'],
+  ch9: ['optics', 'power', 'reflection', 'slab'],
 };
 for (const [kp, ids] of Object.entries(DONE)) {
   for (const id of ids) {
