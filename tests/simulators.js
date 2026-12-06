@@ -2,20 +2,23 @@ const assert=require('node:assert/strict');
 const {SIMS,calculate}=require('../assets/va-simulator-core.js');
 const {modules}=require('../docs/class9-coverage.json');
 
-assert.equal(SIMS.length,13,'twelve current-track compulsory chapters plus one separately labelled 2025–26 Matter inquiry');
+const XS=SIMS.filter(s=>s.set==='x');
+assert.equal(SIMS.length-XS.length,13,'twelve current-track compulsory chapters plus one separately labelled 2025–26 Matter inquiry');
+assert.deepEqual(XS.map(s=>s.related),['ch2/ph','ch9/optics','ch11/ohm','ch8/mendel'],'Class X labs map to real Class X topics');
 assert.equal(new Set(SIMS.map(s=>s.id)).size,SIMS.length,'simulator ids are unique');
-assert.equal(SIMS.filter(s=>s.subject==='Physics').length,4);
-assert.equal(SIMS.filter(s=>s.subject==='Chemistry').length,3);
+assert.equal(SIMS.filter(s=>s.subject==='Physics'&&s.set!=='x').length,4);
+assert.equal(SIMS.filter(s=>s.subject==='Chemistry'&&s.set!=='x').length,3);
 assert.equal(SIMS.filter(s=>s.subject==='Matter').length,1);
-assert.equal(SIMS.filter(s=>s.subject==='Biology').length,4);
+assert.equal(SIMS.filter(s=>s.subject==='Biology'&&s.set!=='x').length,4);
 assert.equal(SIMS.filter(s=>s.subject==='Earth Science').length,1);
 assert.equal(SIMS.find(s=>s.id==='matter').set,'ix25');
 assert.match(SIMS.find(s=>s.id==='matter').limit,/1 atm/);
 assert.match(SIMS.find(s=>s.id==='matter').limit,/not a replacement/i);
 const chapterKeys=['ix1/scale','ix2/meristem','ix3/flower','ix4/kingdoms','ix8/heating','ix9/line','ix10/forces','ix11/energy','ix12/source','ix5/lab','ix6/atom','ix7/molecules'];
-assert.deepEqual(SIMS.filter(s=>s.id!=='matter').map(s=>s.related),chapterKeys,'current-track activities cover all 12 compulsory Class IX chapters');
+assert.deepEqual(SIMS.filter(s=>s.id!=='matter'&&s.set!=='x').map(s=>s.related),chapterKeys,'current-track activities cover all 12 compulsory Class IX chapters');
 assert.equal(SIMS.find(s=>s.id==='matter').related,'ix25_1/states');
-for(const s of SIMS.filter(x=>x.set!=='ix25')){
+for(const s of XS){assert.ok(s.objectives.length>=1&&s.objectives.length===s.objectivesHi.length,`${s.id}: bilingual objectives`);assert.ok(s.limit&&s.prompt&&s.promptHi&&s.equation,`${s.id}: limit, prompt and equation present`);for(const f of s.fields)if(f.type!=='select')assert.ok(f.min<f.max&&f.value>=f.min&&f.value<=f.max,`${s.id}.${f.id}: valid range`)}
+for(const s of SIMS.filter(x=>x.set!=='ix25'&&x.set!=='x')){
   const chapter=modules.find(m=>m.track==='compulsory_086'&&m.id===s.key.split('/')[0]);
   assert.ok(chapter,`${s.id}: belongs to a compulsory Class IX 086 chapter`);
   assert.equal(chapter.title,s.chapter,`${s.id}: chapter title matches the registry`);
@@ -53,4 +56,17 @@ assert.equal(calculate('mixtures',{case:'salt-water-water',method:'distillation'
 assert.deepEqual(calculate('atom',{p:8,n:8,e:10}),{symbol:'O',element:'Oxygen',atomicNumber:8,massNumber:16,charge:-2,shells:[2,8,0]});
 const water=calculate('molecules',{formula:'water',count:3});
 assert.equal(water.formula,'H₂O');assert.equal(water.mass,18);assert.equal(water.totalAtoms,9);assert.equal(water.totalRelativeMass,54);
-console.log(`Simulator core OK · ${SIMS.length} activities · ${SIMS.filter(s=>s.subject==='Physics').length} Physics · ${SIMS.filter(s=>s.subject==='Chemistry').length} Chemistry · ${SIMS.filter(s=>s.subject==='Biology').length} Biology`);
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,a+' vs '+b);
+const cm=calculate('x-light',{device:'concave-mirror',f:10,u:25});near(cm.v,-50/3);near(cm.magnification,-2/3);assert.ok(cm.real&&!cm.upright);
+assert.ok(calculate('x-light',{device:'concave-mirror',f:10,u:5}).upright&&!calculate('x-light',{device:'concave-mirror',f:10,u:5}).real);
+assert.equal(calculate('x-light',{device:'concave-mirror',f:10,u:10}).atInfinity,true);
+assert.equal(calculate('x-light',{device:'convex-lens',f:10,u:10}).atInfinity,true);
+const cl=calculate('x-light',{device:'convex-lens',f:10,u:20});near(cl.v,20);near(cl.magnification,-1);
+const dl=calculate('x-light',{device:'concave-lens',f:10,u:30});assert.ok(!dl.real&&dl.upright&&dl.size==='diminished');
+const vm=calculate('x-light',{device:'convex-mirror',f:10,u:30});assert.ok(!vm.real&&vm.upright&&vm.v>0);
+const ser=calculate('x-ohm',{arrangement:'series',V:6,R1:10,R2:20});near(ser.equivalent,30);near(ser.current,.2);near(ser.power,1.2);
+const par=calculate('x-ohm',{arrangement:'parallel',V:6,R1:10,R2:20});near(par.equivalent,20/3);near(par.current,.9);near(par.current1+par.current2,par.current);
+assert.equal(calculate('x-acids',{ph:1,dilutions:3}).ph,4);assert.equal(calculate('x-acids',{ph:1,dilutions:9}).ph,7);assert.equal(calculate('x-acids',{ph:13,dilutions:9}).ph,7);assert.equal(calculate('x-acids',{ph:13,dilutions:2}).ph,11);assert.equal(calculate('x-acids',{ph:7,dilutions:3}).nature,'neutral');
+const mono=calculate('x-genetics',{p1:'Tt',p2:'Tt'});assert.deepEqual(mono.genotype,{TT:1,Tt:2,tt:1});assert.equal(mono.phenotypeRatio,'3 tall : 1 short');
+assert.equal(calculate('x-genetics',{p1:'TT',p2:'tt'}).phenotypeRatio,'all tall');assert.equal(calculate('x-genetics',{p1:'tt',p2:'tt'}).phenotypeRatio,'all short');assert.equal(calculate('x-genetics',{p1:'Tt',p2:'tt'}).phenotypeRatio,'2 tall : 2 short');
+console.log(`Simulator core OK · ${SIMS.length} activities · ${SIMS.length-XS.length} Class IX/2025–26 + ${XS.length} Class X`);

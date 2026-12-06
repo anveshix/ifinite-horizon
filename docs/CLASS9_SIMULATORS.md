@@ -2,7 +2,7 @@
 
 **Coverage:** twelve 2026–27 Class IX compulsory chapters (`ix1`–`ix12`) plus one separately tagged 2025–26 Matter inquiry (`ix25_1`, Science 086).
 
-**Course scope:** The 2026–27 compulsory track covers Biology (`ix1`–`ix4`), Chemistry (`ix5`–`ix7`), Earth Science (`ix8`), and Physics (`ix9`–`ix12`). A separate 2025–26 track adds one Matter inquiry (`ix25_1/states`); it does not alter the current course. Class X is served through the 3D Curiosity Lab and 3D/2D Atlas.
+**Course scope:** The 2026–27 compulsory track covers Biology (`ix1`–`ix4`), Chemistry (`ix5`–`ix7`), Earth Science (`ix8`), and Physics (`ix9`–`ix12`). A separate 2025–26 track adds one Matter inquiry (`ix25_1/states`); it does not alter the current course. Class X is served through the 3D Curiosity Lab, the 3D/2D Atlas and the four Class X simulators below.
 **Curriculum authority:** [CBSE Science (086), Class IX, 2026–27](https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/ScienceSt_SecP1_2026-27.pdf). The app's Class IX registry and chapter keys are in `docs/class9-coverage.json` and `index.html`.
 
 This is a **chapter-linked inquiry simulator**, not evidence that every official learning outcome, practical, or examination demand is covered. Outcomes below are short teaching goals for the individual models, not official CBSE quotations. The simulator does not claim teacher validation. The visualisations are idealised and must support, not replace, hands-on practical work.
@@ -37,3 +37,16 @@ This is a **chapter-linked inquiry simulator**, not evidence that every official
 ## Verification
 
 Run `npm run test:sim` for simulator scope-map and calculation checks, and `npm test` for both simulator and 2D-bundle checks. These are automated content/math checks, **not** browser rendering, scientific peer review, or classroom evidence. Browser-based and subject-teacher validation should be completed before making stronger claims about teaching effectiveness or full syllabus alignment.
+
+## Class X simulators (`set: "x"`)
+
+The Simulator lab has a Class IX / Class X switch. Class X carries four core inquiry labs, one each for a calculable idea in a board chapter. Maths lives in `assets/va-simulator-core.js` (`x-*` ids) and is tested by `npm run test:sim`. Guided worksheets are in `exercises/01-class-x-simulator-investigations/` (linted by `npm run test:exercises`).
+
+| Subject | App chapter | Activity | Related topic |
+|---|---|---|---|
+| Chemistry | 2 Acids, Bases and Salts | pH scale & tenfold dilution (pH stops at 7) | `ch2/ph` |
+| Physics | 9 Light — Reflection and Refraction | Mirror and lens formula, new Cartesian signs, real/virtual image | `ch9/optics` |
+| Physics | 11 Electricity | Ohm’s law, power, series vs parallel equivalent resistance | `ch11/ohm` |
+| Biology | 8 Heredity | Monohybrid Punnett square, genotype vs phenotype ratio | `ch8/mendel` |
+
+Limits: ideal strong acids/bases at 25 °C; thin lenses and paraxial rays (an object exactly at the focus gives an image at infinity); ideal battery, wires and constant resistance; one gene with complete dominance, expected ratios not sampled counts. Each limit is also shown in the interface.

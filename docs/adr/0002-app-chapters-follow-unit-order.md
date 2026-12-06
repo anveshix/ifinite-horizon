@@ -1,0 +1,3 @@
+# Keep app chapter numbers stable and separate from CBSE numbers
+
+Class IX chapters are numbered 1–12 in syllabus-unit order, while CBSE's textbook numbers them 2–13; Class X has no official numbers, so its 14 chapters keep the numbers they were created with and are listed grouped by subject (Periodic Classification, number 14, appears with the Chemistry chapters). We keep both numbers and never renumber, because the app number is baked into every **Topic key**, quiz, 2D mapping, mind map and saved progress, and renumbering would silently orphan them. Both numbers are shown where learners need the official one.
