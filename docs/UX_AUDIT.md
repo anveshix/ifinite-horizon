@@ -16,9 +16,17 @@ Profile: `.ux-profile.md` missing, so catalog defaults were used.
 
 Chapter keys (`ch14/...`) and the model order used by student report codes are unchanged, so saved progress and existing report codes stay valid.
 
-## Not changed — needs a decision
+## Also fixed in the second pass
 
-- Only Periodic Classification is labelled formative. The 2026–27 syllabus also lists Evolution and Electromagnetic induction / motor / generator as formative-only, but the source is ambiguous on whether that is whole chapters or topics. Confirm with a subject teacher, then flag the topics.
-- Class IX unit labels are long ("World of living · unit allocation 27 marks (not chapter-specific)"). Tests assert that text, so shorten them together with the tests.
-- Sidebar subtitle "Science in 3D · Class IX & X · 2026–27" wraps to three lines at the default text size.
-- Stage toolbar still hides "All labels", "Reset view", "Simulator" and "Mind map" at this width; consider moving them into the "More" menu on every width.
+| # | Problem | Fix |
+|---|---|---|
+| 7 | "My report" dialog ran past the right edge on phones (inputs, chips and chart cut off). | The grid item may now shrink; the dialog scrolls if the screen is short. |
+| 8 | Mind map on phones opened on an empty dotted area, with the root off screen. | It opens scrolled to the root node. |
+| 9 | Formative-only topics inside a chapter (Evolution topics, Electromagnetic induction, Electric motor) carried no marker in the sidebar. | They now show "Formative only — not in the year-end exam", taken from the app's own topic data (no new claims). |
+| 10 | Sidebar tagline wrapped to three lines. | Balanced two lines; "Class IX & X" no longer splits. |
+
+Checked and fine: "All labels", "Reset view", "Simulator" and "Mind map" are inside the stage "More" menu, so nothing is lost on desktop. Remaining horizontal scroll rows (simulator picker, mind-map unit chips) are intentional.
+
+## Follow-up
+
+- Class IX unit labels are shortened to "World of Living · 27 marks", "Matter · 25", "Earth as a System · 5", "Motion, Force, Work & Sound · 23". They carry no Roman numerals on purpose: the app lists the Earth chapter (app ch 8) before the Motion chapters, which differs from the CBSE unit order, so numbering by appearance would be wrong and numbering by CBSE would jump. Reordering Class IX needs a decision because chapter keys and report codes depend on the current order. The "not chapter-specific" caveat stays in `docs/class9-coverage.json`.
