@@ -19,6 +19,9 @@ Chapter keys (`ch14/...`) and the model order used by student report codes are u
 ## Not changed — needs a decision
 
 - Only Periodic Classification is labelled formative. The 2026–27 syllabus also lists Evolution and Electromagnetic induction / motor / generator as formative-only, but the source is ambiguous on whether that is whole chapters or topics. Confirm with a subject teacher, then flag the topics.
-- Class IX unit labels are long ("World of living · unit allocation 27 marks (not chapter-specific)"). Tests assert that text, so shorten them together with the tests.
 - Sidebar subtitle "Science in 3D · Class IX & X · 2026–27" wraps to three lines at the default text size.
 - Stage toolbar still hides "All labels", "Reset view", "Simulator" and "Mind map" at this width; consider moving them into the "More" menu on every width.
+
+## Follow-up
+
+- Class IX unit labels are shortened to "World of Living · 27 marks", "Matter · 25", "Earth as a System · 5", "Motion, Force, Work & Sound · 23". They carry no Roman numerals on purpose: the app lists the Earth chapter (app ch 8) before the Motion chapters, which differs from the CBSE unit order, so numbering by appearance would be wrong and numbering by CBSE would jump. Reordering Class IX needs a decision because chapter keys and report codes depend on the current order. The "not chapter-specific" caveat stays in `docs/class9-coverage.json`.
