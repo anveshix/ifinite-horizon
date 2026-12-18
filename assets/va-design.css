@@ -211,3 +211,11 @@ body:not(.light) #stagebar .ib.on{background:var(--va-marker);border-color:var(-
 }
 @media(max-width:900px){.va-nav{scrollbar-width:none}.va-nav::-webkit-scrollbar{display:none}.va-nav button{flex:none;white-space:nowrap}}
 #home .hc .hu{text-wrap:balance}
+/* Report and device-test dialogs: the grid item must be allowed to shrink, otherwise wide content pushes the card past a phone's edge. */
+#report,#perfReport{grid-template-columns:minmax(0,1fr)}
+.pr{min-width:0;overflow-y:auto}
+.pr .chbars{gap:3px;overflow-x:auto}
+/* Formative-only topics inside a chapter (marked by the app's own topic data). */
+#toc a.tp .fnote{display:block;margin-top:2px;font-size:11.5px;font-weight:600;line-height:1.3;color:var(--mute)}
+/* Sidebar tagline: two balanced lines instead of an orphaned year. */
+.brand small{text-wrap:balance;line-height:1.3}
