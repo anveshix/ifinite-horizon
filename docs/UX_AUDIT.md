@@ -30,3 +30,16 @@ Checked and fine: "All labels", "Reset view", "Simulator" and "Mind map" are ins
 ## Follow-up
 
 - Class IX unit labels are shortened to "World of Living · 27 marks", "Matter · 25", "Earth as a System · 5", "Motion, Force, Work & Sound · 23". They carry no Roman numerals on purpose: the app lists the Earth chapter (app ch 8) before the Motion chapters, which differs from the CBSE unit order, so numbering by appearance would be wrong and numbering by CBSE would jump. Reordering Class IX needs a decision because chapter keys and report codes depend on the current order. The "not chapter-specific" caveat stays in `docs/class9-coverage.json`.
+
+## Class X chapter sweep (Dec 2026)
+
+All 105 Class X topics were opened at 1280 px and 375 px: no script errors, no failed requests, no horizontal overflow, every topic has a title, Hindi text and a quiz.
+
+Fixed:
+
+- Wide text panels (Periodic Classification, Life Processes reading cards, Evolution, etc.) were cut off left and right on phones. Scenes with a `gpanel` now report their width and the camera zooms out far enough to fit it.
+- Heterotrophic nutrition: the text card sat half outside the stage and its lines were clipped. It is now centred above the cell and wraps its text.
+- Ozone step 2 had no Hindi sentence (only the equation). Added one.
+- The sidebar did not follow the current topic: opening a topic from a link or Previous/Next left it scrolled out of view. It now scrolls to it.
+
+Known, not changed: the dark text cards (Exothermic reactions, pH in everyday life, Chemicals from salt, Life processes, Respiration, Excretion in plants, Copying DNA, Family planning, Variation, Fossils, Evolution by stages, Concave mirror applications, Periodic Classification) still use a dark palette inside the light UI and small type. They have no part labels. Redrawing them is a larger design task; the lesson panel carries the same text at normal size.
