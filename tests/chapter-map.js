@@ -41,7 +41,7 @@ assert(typeof M.build === "function" && typeof M.render === "function" &&
   typeof M.wire === "function" && typeof M.has === "function" && typeof M.preview === "function",
   "all five exports present");
 assert(M.has("ix2") === true && M.has("nope") === false, "has() on ix2");
-assert(Object.keys(M.DATA.ix).join() === "ix1,ix2", "chapters built so far: ix1, ix2 (one at a time)");
+assert(Object.keys(M.DATA.ix).join() === "ix1,ix2,ix3", "chapters built so far: ix1, ix2, ix3 (one at a time)");
 
 // ---------- book completeness (hand inventory vs NCERT) ----------
 const d = M.DATA.ix.ix2;
@@ -158,6 +158,24 @@ assert((html1.match(/data-cm-node=/g) || []).length === d1.book.length, "ix1 ope
 assert(/Chapter 2 “Cell/.test(html1) && !/Tissues in Action/.test(html1), "ix1 header names its own chapter");
 assert(/data-cm-recall/.test(html1) && /data-cm-full/.test(html1), "self-test and full screen controls");
 assert(/cm-detail/.test(M.preview("ix1", ch1, "c21f")), "ix1 inspector shows the node explanation");
+
+// ---------- Ch3 Reproduction: curated concept map, no filler nodes ----------
+const d3 = M.DATA.ix.ix3, flat3 = [];
+(function wf(ns) { ns.forEach(n => { flat3.push(n); if (n.kids) wf(n.kids); }); })(d3.book);
+const ids3 = new Set(flat3.map(n => n.id));
+assert(ids3.size === flat3.length, "ix3 node ids unique");
+assert(flat3.every(n => n.n && n.h && (n.d || n.kids)), "ix3 every node is bilingual and says something");
+assert(!flat3.some(n => /activity|table \d|fig\.? ?\d|pause and ponder|scientist/i.test(n.n)), "ix3 has no activity / figure / table / box filler");
+assert(d3.xlinks.every(l => ids3.has(l[0]) && ids3.has(l[1])), "ix3 xlink endpoints exist");
+Object.values(d3.kc).forEach(a => a.forEach(id => assert(ids3.has(id), "ix3 kc node " + id)));
+assert(Object.keys(d3.images).concat(d3.prac.nodes).every(id => ids3.has(id)), "ix3 image / practical nodes exist");
+const ch3 = Object.assign({}, curriculum.chapters.find(c => c.id === "ix3"), { kp: "ix3" });
+ch3.kc = ch3.keyConcepts;
+assert(Object.keys(d3.kc).length === ch3.kc.length, "every CBSE key concept has a place on the map");
+const html3 = M.render(ch3);
+assert((html3.match(/data-cm-node=/g) || []).length === d3.book.length, "ix3 opens collapsed");
+assert(!/every section, activity|Read source-grounded lesson/.test(html3 + M.preview("ix3", ch3)), "ix3 makes no completeness or lesson claim");
+console.log("Chapter map Ch3 OK · " + flat3.length + " topics");
 
 // wire() runs on every chapter open; a missing helper here breaks the whole syllabus panel
 const stub = { dataset: {}, addEventListener: () => 0 };
