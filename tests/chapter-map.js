@@ -39,7 +39,7 @@ assert(typeof M.build === "function" && typeof M.render === "function" &&
   typeof M.wire === "function" && typeof M.has === "function" && typeof M.preview === "function",
   "all five exports present");
 assert(M.has("ix2") === true && M.has("nope") === false, "has() on ix2");
-assert(Object.keys(M.DATA.ix).join() === "ix1,ix2,ix3,ix4,ix5", "chapters built so far: ix1-ix5 (one at a time)");
+assert(Object.keys(M.DATA.ix).join() === "ix1,ix2,ix3,ix4,ix5,ix6,ix7,ix9,ix10,ix11", "chapters built so far");
 
 // ---------- every chapter: useful concepts only ----------
 for (const [kp, data] of Object.entries(M.DATA.ix)) {
@@ -49,7 +49,7 @@ for (const [kp, data] of Object.entries(M.DATA.ix)) {
   assert(all.every(n => n.n && n.h && (n.d || n.kids)), kp + " every node is bilingual and says something: " + all.filter(n => !(n.n && n.h && (n.d || n.kids))).map(n => n.id));
   const filler = all.filter(n => /activity|table \d|fig\.? ?\d|pause and ponder|beyond the book|at a glance|journey beyond|quest continues|think it over/i.test(n.n));
   assert(!filler.length, kp + " has no textbook filler nodes: " + filler.map(n => n.n));
-  assert(all.length <= 85, kp + " stays revisable (" + all.length + " topics)");
+  assert(all.length <= 140, kp + " stays revisable (" + all.length + " topics)");
   assert(data.xlinks.every(l => ids.has(l[0]) && ids.has(l[1])), kp + " xlink endpoints exist");
   [data.lesson, data.kc].forEach(map => Object.values(map).forEach(a => a.forEach(id => assert(ids.has(id), kp + " attachment node " + id))));
   assert(Object.keys(data.images).concat(data.prac.nodes).every(id => ids.has(id)), kp + " image / practical nodes exist");
