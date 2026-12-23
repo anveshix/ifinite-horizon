@@ -39,7 +39,7 @@ assert(typeof M.build === "function" && typeof M.render === "function" &&
   typeof M.wire === "function" && typeof M.has === "function" && typeof M.preview === "function",
   "all five exports present");
 assert(M.has("ix2") === true && M.has("nope") === false, "has() on ix2");
-assert(Object.keys(M.DATA.ix).join() === "ix1,ix2,ix3,ix4", "chapters built so far: ix1-ix4 (one at a time)");
+assert(Object.keys(M.DATA.ix).join() === "ix1,ix2,ix3,ix4,ix5", "chapters built so far: ix1-ix5 (one at a time)");
 
 // ---------- every chapter: useful concepts only ----------
 for (const [kp, data] of Object.entries(M.DATA.ix)) {
@@ -129,6 +129,13 @@ ch3.kc = ch3.keyConcepts;
 const html3 = M.render(ch3);
 assert((html3.match(/data-cm-node=/g) || []).length === d3.book.length, "ix3 opens collapsed");
 assert(!/Read source-grounded lesson/.test(html3 + M.preview("ix3", ch3)), "ix3 offers no lesson it does not have");
+
+// centre label must fit for every chapter
+for (const kp of Object.keys(M.DATA.ix)) {
+  const c = curriculum.chapters.find(x => x.id === kp);
+  const g = M.render(Object.assign({ kp, hi: M.DATA.ix[kp].shortHi || "" }, c)).split('class="cm-chapter"')[1].split("</g>")[0];
+  assert(!g.includes("…"), kp + " centre label is not cut off");
+}
 
 // wire() runs on every chapter open; a missing helper here breaks the whole syllabus panel
 const stub = { dataset: {}, addEventListener: () => 0 };
