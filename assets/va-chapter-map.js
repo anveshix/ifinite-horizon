@@ -1,126 +1,82 @@
-/* Interactive chapter mind map — the COMPLETE NCERT chapter as a 4-level tree:
-   chapter → book sections (3.x) → subsections (3.x.y) → contents (activities, figures, tables,
-   boxes, exercises, key points), with cross-links between related nodes and per-node attachments
-   (source-grounded lesson sections, 2D images, 3D views, simulators, practicals) read at runtime
-   from the registry, window.__va2d.map, window.VA_SIM_CORE.SIMS and the chapter lesson module.
-   DATA.ix.ix2.book is the hand-authored inventory of every node in printed Chapter 3
-   ("Tissues in Action", pp. 28–47) — see docs/ch2-ncert-inventory.md. */
+/* Curated concept maps: only what is taught and revised. No activity, figure, table or trivia nodes. */
 (function(root,factory){const api=factory();if(typeof module==="object"&&module.exports)module.exports=api;if(root)root.VA_CHAPTER_MAPS=api})(typeof globalThis!=="undefined"?globalThis:this,function(){
 "use strict";
 const DATA={ix:{ix1:{
   num:2,title:"Cell: The Building Block of Life",pages:"pp. 8–27",
   lessonClass:"cell-lesson",sectionsClass:"cell-section",lessonGlobal:"VA_CELL_CONTENT",
   book:[
-    {id:"c0",n:"Chapter opener (p.8)",h:"अध्याय परिचय",kind:"box",kids:[
-      {id:"c0a",n:"Think It Over · 4 big questions",h:"सोचिए",kind:"box",d:"Where does a cell come from? How did technology open the world beyond the naked eye? How is the cell the structural and functional unit of life? How does a cell multiply?"},
-      {id:"c0b",n:"Life's origin: Puga Valley hot springs",h:"जीवन की उत्पत्ति",kind:"point",d:"Ladakh's near-boiling springs resemble early Earth (about 3.5 billion years ago). Heat-loving unicellular bacteria (thermophiles) live there. Birbal Sahni Institute scientists found rapid calcium carbonate deposits that may have protected early molecules and helped form the first membrane."},
-      {id:"c0c",n:"Unicellular vs multicellular",h:"एककोशिकीय व बहुकोशिकीय",kind:"point",d:"Bacteria and yeast are one cell. Plants, fish, birds and humans are millions of cells working together."},
-      {id:"c0d",n:"Cell → tissue → organ → organ system",h:"संगठन के स्तर",kind:"point",d:"Example: nasal pores, nasal cavity, trachea and lungs form the respiratory system. The cell remains the basic unit."}]},
-    {id:"c1",n:"2.1 How to Study Cells? (pp.9–11)",s:"2.1 Studying cells",h:"कोशिका का अध्ययन",kind:"section",topic:"microscope",kids:[
-      {id:"c1a",n:"Limit of resolution of eye = 0.1 mm",h:"विभेदन सीमा",kind:"point",topic:"scale",d:"Seen from about 25 cm (near point), two points closer than 0.1 mm look like one."},
-      {id:"c1b",n:"Size scale: atom → rocket · Fig 2.1",h:"आकार का पैमाना",kind:"figure",topic:"scale",d:"Atoms ~0.1 nm · ribosomes ~10s of nm · most bacteria ~1 µm · plant and animal cells 10–100 µm · fish egg ~1 mm."},
-      {id:"c1c",n:"Robert Hooke, 1665 — cork 'cells'",h:"रॉबर्ट हुक",kind:"point",topic:"discovery",d:"His self-designed microscope (about 200–300×) showed small box-like compartments in cork; he named them cells."},
-      {id:"c1d",n:"Light microscope parts · Fig 2.2",h:"प्रकाश सूक्ष्मदर्शी",kind:"figure",d:"Eyepiece, body tube, coarse and fine adjustment knobs, objective lens, stage, mirror, handle, base. Total magnification = eyepiece × objective (10× × 10× = 100×)."},
-      {id:"c1e",n:"Electron microscope · Fig 2.3, Fig 2.4",h:"इलेक्ट्रॉन सूक्ष्मदर्शी",kind:"figure",d:"Uses an electron beam instead of light to show nanometre detail. Fig 2.4: Colocasia leaf stomata under a scanning electron microscope."},
-      {id:"c1f",n:"Activity 2.1 · estimate cell size",h:"कोशिका का आकार आँकना",kind:"activity",topic:"scale",d:"Cell size = field diameter (µm) ÷ number of cells across it. 1 mm = 1000 µm, so 5000 µm ÷ 25 cells = 200 µm."},
-      {id:"c1g",n:"Resolution · contrast · magnification",h:"विभेदन · विपर्यास · आवर्धन",kind:"point",topic:"scale",d:"The three features whose improvement made microscopes powerful. Resolution = clarity; contrast = difference in brightness between parts."}]},
-    {id:"c2",n:"2.2 Structure of a Cell (pp.11–14)",s:"2.2 Cell boundary",h:"कोशिका की संरचना",kind:"section",kids:[
-      {id:"c21",n:"2.2.1 Cell (plasma) membrane",h:"कोशिका झिल्ली",kind:"section",topic:"osmosis",kids:[
-        {id:"c21a",n:"Thin, selectively permeable boundary",h:"वर्णात्मक पारगम्य",kind:"point",d:"Every cell has it. It defines the cell, protects its contents and lets only some substances through."},
-        {id:"c21b",n:"Activity 2.2 · potato osmosis · Fig 2.5",h:"आलू परासरण प्रयोग",kind:"activity",d:"In plain water the potato piece swells and gains weight; in 20% salt or sugar solution it shrinks and loses weight."},
-        {id:"c21c",n:"Diffusion: high → low concentration",h:"विसरण",kind:"point",d:"Net movement of particles down a concentration gradient; needs no membrane."},
-        {id:"c21d",n:"Osmosis: water across a membrane",h:"परासरण",kind:"point",d:"Diffusion of water through a selectively permeable membrane, from dilute to concentrated solution. Roots take in soil water this way."},
-        {id:"c21e",n:"Isotonic · hypo · hyper · Fig 2.6",h:"समपरासारी · अल्प · अति",kind:"figure",d:"Isotonic: same outside and inside, no net change. Hypotonic (less solute outside): water enters, cell swells. Hypertonic (more solute outside): water leaves, cell shrinks."},
-        {id:"c21f",n:"Fluid-mosaic model · Fig 2.7",h:"तरल-मोज़ेक मॉडल",kind:"figure",d:"7–10 nm thick. Lipid bilayer (water-loving heads out, water-repelling tails in) with embedded gatekeeper proteins. Molecules move (fluid); arrangement is tile-like (mosaic)."}]},
-      {id:"c22",n:"2.2.2 Cell wall",h:"कोशिका भित्ति",kind:"section",topic:"osmosis",kids:[
-        {id:"c22a",n:"Activity 2.3 · onion & cheek · Fig 2.8",h:"प्याज व गाल कोशिकाएँ",kind:"activity",d:"Safranin for onion / Rhoeo peel, methylene blue for cheek cells. Plant cells are box-shaped and regular; cheek cells irregular."},
-        {id:"c22b",n:"20% sugar: plasmolysis · Fig 2.9",h:"जीवद्रव्यकुंचन",kind:"figure",d:"Plant cell keeps its outline while the membrane and contents shrink away from the wall (the term plasmolysis is extra to this text). The cheek cell, with no wall, shrinks."},
-        {id:"c22c",n:"Rigid yet permeable; made of cellulose",h:"सेल्युलोज़",kind:"point",d:"Withstands wind and rain, keeps plants upright, lets water and dissolved minerals pass. Dietary cellulose is roughage."},
-        {id:"c22d",n:"Also in fungi and bacteria",h:"कवक व जीवाणु",kind:"point",d:"Animal cells have no wall, so they can change shape."},
-        {id:"c22e",n:"Pause and Ponder 1–3",h:"रुकिए, सोचिए",kind:"box",d:"Why fixed plants need a wall; a plant cell with a flexible wall; why potato pieces must be equal in size and weighed first."}]}]},
-    {id:"c3",n:"2.3 The Cell Interior (p.15)",s:"2.3 Cell interior",h:"कोशिका का भीतरी भाग",kind:"section",topic:"cell",kids:[
-      {id:"c3a",n:"3 basics: membrane · cytoplasm · nucleus",h:"तीन मूल भाग",kind:"point",d:"Cytoplasm is the jelly-like substance holding organelles."},
-      {id:"c3b",n:"Activity 2.4 · Table 2.1 · Fig 2.10",h:"तीन कोशिकाओं की तुलना",kind:"activity",d:"Compare bacterial, plant and animal cells: membrane, wall, cytoplasm, nucleus or nucleoid, membrane-bound organelles."},
-      {id:"c3c",n:"Prokaryotic cell: 1–10 µm, nucleoid",h:"प्रोकैरियोटिक",kind:"point",d:"No membrane-bound nucleus or organelles; usually unicellular. DNA is a single circular molecule in the nucleoid."},
-      {id:"c3d",n:"Eukaryotic cell: 10–100 µm · Table 2.2",h:"यूकैरियोटिक",kind:"table",d:"Membrane-bound nucleus and organelles; unicellular or multicellular."},
-      {id:"c3e",n:"Cytoskeleton & cell inclusions",h:"कोशिका कंकाल",kind:"box",d:"Fibres give shape, movement and internal transport. Inclusions: starch, calcium oxalate or silica crystals."},
-      {id:"c3f",n:"Acellular: virus · viroid · prion",h:"अकोशिकीय",kind:"box",d:"Virus = genetic material + protein coat. Viroid = genetic material, no coat. Prion = misfolded protein, no genetic material."}]},
-    {id:"c4",n:"2.3.1 Organelles (pp.16–20)",s:"2.3.1 Organelles",h:"कोशिकांग",kind:"section",topic:"organelles",kids:[
-      {id:"c41",n:"Nucleus — coded instructions · Fig 2.11",h:"केन्द्रक",kind:"section",kids:[
-        {id:"c41a",n:"Double membrane with nuclear pores",h:"केन्द्रक झिल्ली",kind:"point",d:"Pores allow exchange between nucleus and cytoplasm."},
-        {id:"c41b",n:"Nucleolus makes ribosomal subunits",h:"केन्द्रिका",kind:"point",d:"One large and one small subunit join in the cytoplasm to make a ribosome."},
-        {id:"c41c",n:"Chromatin → chromosomes → DNA · Fig 2.12",h:"क्रोमैटिन · गुणसूत्र",kind:"figure",d:"Chromatin threads condense into chromosomes before division. Chromosomes = DNA + proteins. Genes are functional segments of DNA."},
-        {id:"c41d",n:"Mature RBC has no nucleus",h:"लाल रक्त कोशिका",kind:"box",d:"More room for haemoglobin; cannot repair or divide; lives about 120 days."},
-        {id:"c41e",n:"Venter 2010: synthetic DNA cell",h:"कृत्रिम डी.एन.ए.",kind:"box",d:"Lab-made copy of Mycoplasma mycoides DNA ran a related bacterium whose own DNA was removed. DNA controls the cell; only the DNA was synthetic."}]},
-      {id:"c42",n:"Ribosomes — protein factories",h:"राइबोसोम",kind:"point",d:"Free in cytoplasm or on the ER; site of protein synthesis. No membrane."},
-      {id:"c43",n:"Endoplasmic reticulum · Fig 2.13",h:"अन्तर्द्रव्यी जालिका",kind:"section",d:"Network continuous with the outer nuclear membrane; makes and transports proteins, lipids and some hormones.",kids:[
-        {id:"c43a",n:"RER: ribosomes → proteins",h:"खुरदरी ER",kind:"point",d:"Protein synthesis and secretion, e.g. pancreatic cells."},
-        {id:"c43b",n:"SER: no ribosomes → fats, hormones",h:"चिकनी ER",kind:"point",d:"Synthesis and storage of fats and hormones."}]},
-      {id:"c44",n:"Golgi apparatus — packaging centre",h:"गॉल्जी उपकरण",kind:"point",d:"Stacked flat sacs that modify, sort and pack proteins and lipids into vesicles for transport, secretion or lysosomes. Camillo Golgi saw it in 1898 in barn owl nerve cells."},
-      {id:"c45",n:"Lysosomes — clean-up system",h:"लाइसोसोम",kind:"point",d:"Single-membrane sacs of enzymes that digest waste and worn-out parts. Sperm enzymes help break the egg's outer layer."},
-      {id:"c46",n:"Mitochondria — powerhouse · Fig 2.14",h:"माइटोकॉन्ड्रिया",kind:"figure",d:"Smooth outer and folded inner membrane (cristae = more area). Cellular respiration releases energy stored as ATP."},
-      {id:"c47",n:"Plastids",h:"लवक",kind:"section",kids:[
-        {id:"c47a",n:"Chloroplast: stroma, chlorophyll · Fig 2.15",h:"हरितलवक",kind:"figure",d:"Double membrane; disc-shaped membranes hold chlorophyll for photosynthesis; sugars and starch stored in stroma."},
-        {id:"c47b",n:"Chromoplast: yellow, orange, red",h:"वर्णीलवक",kind:"point",d:"Colours flowers and fruits; attracts pollinators and seed dispersers."},
-        {id:"c47c",n:"Leucoplast: colourless storage",h:"अवर्णीलवक",kind:"point",d:"Stores starch, oils or proteins, e.g. potato and taro."},
-        {id:"c47d",n:"Own DNA + ribosomes (like mitochondria)",h:"अपना डी.एन.ए.",kind:"point",d:"Similarity to bacteria suggests a shared evolutionary history."}]},
-      {id:"c48",n:"Vacuoles — storage and support",h:"रसधानी",kind:"point",d:"Large central vacuole in mature plant cells holds cell sap and keeps the cell firm; water loss causes wilting. Animal vacuoles are small and temporary."},
-      {id:"c49",n:"Pause and Ponder 4–5",h:"रुकिए, सोचिए",kind:"box",d:"Do white flowers have pigment? Draw a plant or animal cell from the clues."}]},
-    {id:"c5",n:"2.4 How Cells Grow and Divide (p.21)",s:"2.4 Cell division",h:"कोशिका वृद्धि व विभाजन",kind:"section",topic:"division",kids:[
-      {id:"c5a",n:"Cells replace old and damaged cells",h:"मरम्मत व वृद्धि",kind:"point",d:"Growth happens mainly because cells divide, not only because they get bigger."},
-      {id:"c5b",n:"Activity 2.5 · onion root tip · Fig 2.16",h:"प्याज मूल शीर्ष",kind:"activity",d:"Aceto-alcohol (1:3) → 70% ethanol → dilute HCl → aceto-carmine → warm → squash → observe. Acids and flame: teacher supervision."},
-      {id:"c5c",n:"Stages seen in root tip · Fig 2.17",h:"विभाजन अवस्थाएँ",kind:"figure",d:"Hundreds of billions of body cells are replaced daily. Eukaryotes divide in an orderly cell cycle."},
-      {id:"c51",n:"2.4.1 Cell division",h:"कोशिका विभाजन",kind:"section",kids:[
-        {id:"c51a",n:"Mitosis: 2 identical cells · Fig 2.18",h:"समसूत्री",kind:"figure",d:"Same DNA and chromosome number as the parent. For growth, repair, maintenance and asexual reproduction."},
-        {id:"c51b",n:"Meiosis: 4 gametes, half set · Fig 2.19",h:"अर्धसूत्री",kind:"figure",d:"Two divisions, reproductive organs only (testes, ovaries, anthers). Creates variation; fertilisation restores the number."},
-        {id:"c51c",n:"Errors: tumours, genetic disorders",h:"विभाजन में त्रुटि",kind:"point",topic:"cancer",d:"Faulty mitosis: tumours, abnormal chromosome number. Faulty meiosis: genetic disorders, pregnancy loss, reduced fertility."},
-        {id:"c51d",n:"Cell culture",h:"कोशिका संवर्धन",kind:"box",d:"Growing cells in a sterile nutrient medium with controlled temperature and pH: research, medicines, vaccines, food."},
-        {id:"c51e",n:"Scientist: Arun Kumar Sharma",h:"अरुण कुमार शर्मा",kind:"box",d:"Indian botanist; methods to study plant chromosomes; Shanti Swarup Bhatnagar award and Padma Bhushan."},
-        {id:"c51f",n:"Pause and Ponder 6–7",h:"रुकिए, सोचिए",kind:"box",d:"Why many small mitochondria (surface area)? What if skin cells divided by meiosis?"}]}]},
-    {id:"c6",n:"2.5 Cell Theory (p.24)",s:"2.5 Cell theory",h:"कोशिका सिद्धान्त",kind:"section",topic:"discovery",kids:[
-      {id:"c6a",n:"Schleiden 1838 · Schwann 1839",h:"श्लाइडेन · श्वान",kind:"point",d:"All plants (Schleiden) and all animals (Schwann) are made of cells."},
+    {id:"c1",n:"Seeing and discovering cells",s:"1 · Discovery",h:"कोशिका की खोज",kind:"section",topic:"microscope",kids:[
+      {id:"c1c",n:"Hooke 1665 saw 'cells' in cork",h:"हुक की खोज",kind:"point",topic:"discovery",d:"His microscope showed small box-like compartments."},
+      {id:"c1a",n:"Eye's limit: about 0.1 mm",h:"विभेदन सीमा",kind:"point",topic:"scale",d:"From about 25 cm, points closer than 0.1 mm look like one, so we need a microscope."},
+      {id:"c1d",n:"Light microscope",h:"प्रकाश सूक्ष्मदर्शी",kind:"point",d:"Total magnification = eyepiece × objective (10× × 10× = 100×)."},
+      {id:"c1e",n:"Electron microscope",h:"इलेक्ट्रॉन सूक्ष्मदर्शी",kind:"point",d:"Uses an electron beam to show detail at nanometre scale."},
+      {id:"c1g",n:"Resolution ≠ magnification",h:"विभेदन व आवर्धन",kind:"point",d:"Magnification enlarges; resolution separates two close points; contrast makes parts stand out."},
+      {id:"c1f",n:"Numerical: estimate cell size",h:"कोशिका का आकार निकालना",kind:"point",d:"Field diameter ÷ cells across it: 5000 µm ÷ 25 = 200 µm (1 mm = 1000 µm)."}]},
+    {id:"c6",n:"Cell theory",s:"2 · Theory",h:"कोशिका सिद्धांत",kind:"section",topic:"discovery",kids:[
+      {id:"c6a",n:"Schleiden 1838 · Schwann 1839",h:"श्लाइडेन व श्वान",kind:"point",d:"All plants and all animals are made of cells."},
       {id:"c6b",n:"Virchow 1855: cells from cells",h:"विरचो",kind:"point",d:"New cells form only from pre-existing cells."},
-      {id:"c6c",n:"3 postulates of Cell Theory",h:"तीन अभिगृहीत",kind:"point",d:"1) All organisms are made of one or more cells. 2) The cell is the unit of structure and function. 3) All cells arise from pre-existing cells."},
-      {id:"c61",n:"2.5.1 Do cells live forever?",h:"कोशिका का जीवनकाल",kind:"section",topic:"cancer",kids:[
-        {id:"c61a",n:"Contact inhibition; lost in cancer",h:"संस्पर्श संदमन",kind:"point",d:"Animal cells usually stop dividing on contact. Cancer cells do not. Plant cells, with rigid walls, do not show contact inhibition."},
-        {id:"c61b",n:"Programmed cell death (PCD)",h:"नियोजित कोशिका मृत्यु",kind:"box",d:"Controlled self-destruction; separates the fingers in an embryo."},
-        {id:"c61c",n:"Benign vs malignant tumours",h:"अर्बुद",kind:"box",d:"Malignant tumours invade tissues and spread to other parts."},
-        {id:"c61d",n:"Haberlandt 1902: totipotency",h:"पूर्णशक्तता",kind:"box",d:"A living plant cell can grow into a whole plant: the basis of plant tissue culture."}]}]},
-    {id:"c7",n:"At a Glance · 11 takeaways",s:"At a Glance",h:"सारांश",kind:"box",kids:[
-      {id:"c7a",n:"Cell = unit of structure and function",h:"मूल इकाई",kind:"point"},
-      {id:"c7b",n:"Prokaryote vs eukaryote",h:"दो प्रकार",kind:"point",d:"Nucleoid and no membrane-bound organelles vs true nucleus and organelles."},
-      {id:"c7c",n:"Membrane in all; wall in some",h:"झिल्ली व भित्ति",kind:"point",d:"Wall: plants, fungi, bacteria."},
-      {id:"c7d",n:"Nucleus, cytoplasm, organelles, plastids",h:"कोशिकांग",kind:"point"},
-      {id:"c7e",n:"Mitosis 2 cells · meiosis 4 cells",h:"विभाजन",kind:"point"},
-      {id:"c7f",n:"Controlled growth vs cancer",h:"कैंसर",kind:"point"}]},
-    {id:"c8",n:"Revise, Reflect, Refine · Q1–Q16",s:"Exercises Q1–16",h:"अभ्यास",kind:"section",kids:[
-      {id:"c8a",n:"Q1–Q2 differences · cells X and Y",h:"अन्तर व परासरण",kind:"exercise",d:"Membrane/wall, RER/SER, chloroplast/chromoplast; why one animal cell swells and another shrinks."},
-      {id:"c8b",n:"Q3–Q5 · Fig 2.20 · pairs · plastids",h:"चित्र व लवक",kind:"exercise",d:"Fig 2.20 labelling, organelle pairs, Renu vs Rohit on plastids in roots."},
-      {id:"c8c",n:"Q6–Q7 organelles that carry DNA",h:"डी.एन.ए. वाले अंग",kind:"exercise",d:"Compare mitochondria and chloroplasts; choose the pair containing DNA."},
-      {id:"c8d",n:"Q8 carrot osmosis · Fig 2.21",h:"गाजर प्रयोग",kind:"exercise",d:"Hypothesis, improvement, and why one carrot turns limp."},
-      {id:"c8e",n:"Q9–Q10 table · potato cups · Fig 2.22",h:"आलू कप",kind:"exercise",d:"Bacterial vs animal structures; why water collects in raw but not boiled potato cups."},
-      {id:"c8f",n:"Q11–Q13 matching · mitochondria · tumours",h:"तर्क प्रश्न",kind:"exercise",d:"Wrong organelle–function pair; cell without mitochondria; can plants get tumours?"},
-      {id:"c8g",n:"Q14–Q16 membrane path · gametes · amla",h:"अनुप्रयोग",kind:"exercise",d:"ER → Golgi → membrane pathway; gametes by mitosis; preserving amla and lemon by osmosis."}]},
-    {id:"c9",n:"The Journey Beyond · 4 projects",s:"Journey Beyond",h:"आगे की यात्रा",kind:"box",kids:[
-      {id:"c9a",n:"Animate cell division digitally",h:"एनिमेशन",kind:"point"},
-      {id:"c9b",n:"Low-cost 'synthetic cell' model",h:"कोशिका मॉडल",kind:"point"},
-      {id:"c9c",n:"Mitosis / meiosis team model",h:"टीम मॉडल",kind:"point"},
-      {id:"c9d",n:"Nukkad natak on organelles",h:"नुक्कड़ नाटक",kind:"point"}]},
-    {id:"c10",n:"The Quest Continues…",h:"खोज जारी है",kind:"box",d:"Can a synthetic cell be built from non-living chemicals, and what ethical issues would follow?"},
-    {id:"cx",n:"Beyond the book · not for exams",s:"Beyond the book",h:"पुस्तक से आगे",kind:"box",d:"Enrichment from outside the textbook.",kids:[
-      {id:"cxa",n:"Aquaporins: water channels (Nobel 2003)",h:"जल चैनल",kind:"point",d:"Peter Agre: special membrane proteins speed up water movement in osmosis. nobelprize.org/prizes/chemistry/2003"},
-      {id:"cxb",n:"Ribosome structure (Nobel 2009)",h:"वेंकी रामकृष्णन",kind:"point",d:"India-born Venki Ramakrishnan shared the Chemistry Nobel for mapping the ribosome. nobelprize.org/prizes/chemistry/2009"},
-      {id:"cxc",n:"Autophagy: self-cleaning (Nobel 2016)",h:"स्वभक्षण",kind:"point",d:"Yoshinori Ohsumi showed how cells recycle their own parts using the lysosome-like vacuole. nobelprize.org/prizes/medicine/2016"},
-      {id:"cxd",n:"Cell-death genes (Nobel 2002)",h:"कोशिका मृत्यु जीन",kind:"point",d:"Brenner, Horvitz and Sulston: genes that control organ development and programmed cell death. nobelprize.org/prizes/medicine/2002"}]}
+      {id:"c6c",n:"Three postulates",h:"तीन अभिधारणाएँ",kind:"point",d:"All organisms are made of cells; the cell is the unit of structure and function; cells come from existing cells."},
+      {id:"c0d",n:"Cell → tissue → organ → system",h:"संगठन के स्तर",kind:"point",d:"Example: nasal cavity, trachea and lungs form the respiratory system."}]},
+    {id:"c2",n:"Boundary: membrane and wall",s:"3 · Boundary",h:"झिल्ली व भित्ति",kind:"section",kids:[
+      {id:"c21",n:"Cell membrane",h:"कोशिका झिल्ली",kind:"section",topic:"osmosis",kids:[
+        {id:"c21a",n:"Selectively permeable boundary",h:"चयनात्मक पारगम्य",kind:"point",d:"Every cell has it; it protects contents and controls what enters and leaves."},
+        {id:"c21f",n:"Fluid-mosaic model",h:"तरल मोज़ेक मॉडल",kind:"point",d:"Lipid bilayer (water-loving heads out, water-repelling tails in) with proteins moving in it; 7–10 nm thick."}]},
+      {id:"c2m",n:"Movement across the membrane",h:"पदार्थों का आवागमन",kind:"section",topic:"osmosis",kids:[
+        {id:"c21c",n:"Diffusion: high → low",h:"विसरण",kind:"point",d:"Particles move down a concentration gradient; no membrane is needed."},
+        {id:"c21d",n:"Osmosis: water through a membrane",h:"परासरण",kind:"point",d:"Water moves through a selectively permeable membrane, from dilute to concentrated solution."},
+        {id:"c21e",n:"Isotonic · hypotonic · hypertonic",h:"समपरासारी · अल्प · अति",kind:"point",d:"Isotonic: no net change. Hypotonic outside: cell swells. Hypertonic outside: cell shrinks."}]},
+      {id:"c22",n:"Cell wall",h:"कोशिका भित्ति",kind:"section",topic:"osmosis",kids:[
+        {id:"c22c",n:"Cellulose: support, yet permeable",h:"सेल्युलोस",kind:"point",d:"Keeps plants upright; lets water and dissolved substances through."},
+        {id:"c22d",n:"Plants, fungi, bacteria — not animals",h:"किनमें होती है",kind:"point",d:"Without a wall, animal cells can change shape."},
+        {id:"c22b",n:"Plasmolysis",h:"जीवद्रव्य कुंचन",kind:"point",d:"In strong sugar solution the membrane and contents shrink away from the wall."},
+        {id:"c22a",n:"Stain to see: onion and cheek",h:"अभिरंजन",kind:"point",d:"Safranin for onion peel, methylene blue for cheek cells. Onion cells are box-shaped; cheek cells irregular."}]}]},
+    {id:"c3",n:"Kinds of cells",s:"4 · Cell types",h:"कोशिकाओं के प्रकार",kind:"section",topic:"cell",kids:[
+      {id:"c3a",n:"Membrane · cytoplasm · nucleus",h:"कोशिका के मूल भाग",kind:"point",d:"Cytoplasm is the jelly-like substance that holds the organelles."},
+      {id:"c3b",n:"Plant vs animal cell",h:"पादप व जंतु कोशिका",kind:"point",d:"Plant: cell wall, chloroplasts, large central vacuole. Animal: none of the first two; vacuoles small or absent."},
+      {id:"c3c",n:"Prokaryote: 1–10 µm, nucleoid",h:"प्रोकैरियोट",kind:"point",d:"No membrane-bound nucleus or organelles; usually one cell, e.g. bacteria."},
+      {id:"c3d",n:"Eukaryote: 10–100 µm, true nucleus",h:"यूकैरियोट",kind:"point",d:"Membrane-bound nucleus and organelles; one cell or many."},
+      {id:"c3f",n:"Acellular: virus, viroid, prion",h:"अकोशिकीय",kind:"point",d:"Virus: genetic material in a protein coat. Viroid: genetic material only. Prion: protein only."}]},
+    {id:"c4",n:"Organelles: structure and job",s:"5 · Organelles",h:"कोशिकांग",kind:"section",topic:"organelles",kids:[
+      {id:"c41",n:"Nucleus: control centre",h:"केंद्रक",kind:"section",kids:[
+        {id:"c41a",n:"Double membrane with pores",h:"दोहरी झिल्ली",kind:"point",d:"Pores allow exchange with the cytoplasm; the nucleolus makes ribosomal subunits."},
+        {id:"c41c",n:"Chromatin → chromosomes → DNA",h:"गुणसूत्र",kind:"point",d:"Chromatin condenses into chromosomes before division; DNA carries genes."},
+        {id:"c41d",n:"Mature RBC has no nucleus",h:"बिना केंद्रक",kind:"point",d:"More room for haemoglobin, but it cannot divide; lives about 120 days."}]},
+      {id:"c42",n:"Ribosomes: make proteins",h:"राइबोसोम",kind:"point",d:"No membrane; free in cytoplasm or on the ER."},
+      {id:"c43",n:"ER: RER and SER",h:"अंतर्द्रव्यी जालिका",kind:"point",d:"RER (with ribosomes) makes proteins; SER (without) makes fats and hormones."},
+      {id:"c44",n:"Golgi: packs and dispatches",h:"गॉल्जी उपकरण",kind:"point",d:"Modifies, sorts and packs proteins and lipids."},
+      {id:"c45",n:"Lysosomes: clean-up",h:"लाइसोसोम",kind:"point",d:"Enzyme sacs that digest waste and worn-out parts."},
+      {id:"c46",n:"Mitochondria: powerhouse",h:"माइटोकॉन्ड्रिया",kind:"point",d:"Folded inner membrane (cristae); cellular respiration releases energy as ATP. Has own DNA."},
+      {id:"c47",n:"Plastids",h:"लवक",kind:"section",kids:[
+        {id:"c47a",n:"Chloroplast: photosynthesis",h:"हरितलवक",kind:"point",d:"Double membrane, chlorophyll, own DNA and ribosomes."},
+        {id:"c47b",n:"Chromoplast: colour",h:"वर्णीलवक",kind:"point",d:"Colours flowers and fruits; attracts pollinators."},
+        {id:"c47c",n:"Leucoplast: storage",h:"अवर्णीलवक",kind:"point",d:"Stores starch, oil or protein, e.g. potato."}]},
+      {id:"c48",n:"Vacuole: storage and support",h:"रसधानी",kind:"point",d:"A large central vacuole keeps plant cells firm."},
+      {id:"c4b",n:"Biomolecules that build the cell",h:"जैव अणु",kind:"point",d:"Membrane: lipids and proteins. Wall: cellulose (a carbohydrate). Genes: DNA."}]},
+    {id:"c5",n:"Cell division",s:"6 · Division",h:"कोशिका विभाजन",kind:"section",topic:"division",kids:[
+      {id:"c5a",n:"Why cells divide",h:"विभाजन क्यों",kind:"point",d:"For growth, repair and replacing old or damaged cells."},
+      {id:"c51",n:"Mitosis and meiosis",h:"समसूत्री व अर्धसूत्री",kind:"section",topic:"division",kids:[
+        {id:"c51a",n:"Mitosis: 2 identical cells",h:"समसूत्री विभाजन",kind:"point",d:"Same chromosome number; for growth and repair."},
+        {id:"c51b",n:"Meiosis: 4 cells, half the number",h:"अर्धसूत्री विभाजन",kind:"point",d:"Two divisions in reproductive organs; makes gametes and creates variation."},
+        {id:"c51c",n:"When division goes wrong",h:"विभाजन में त्रुटि",kind:"point",topic:"cancer",d:"Faulty mitosis can cause tumours; faulty meiosis can cause genetic disorders."}]}]},
+    {id:"c61",n:"Cell life, cancer and advances",s:"7 · Cancer",h:"कैंसर व प्रगति",kind:"section",topic:"cancer",kids:[
+      {id:"c61a",n:"Contact inhibition, lost in cancer",h:"संपर्क अवरोध",kind:"point",d:"Normal animal cells stop dividing on contact; cancer cells do not."},
+      {id:"c61b",n:"Programmed cell death",h:"नियोजित कोशिका मृत्यु",kind:"point",d:"Controlled self-destruction, e.g. it separates the fingers of an embryo."},
+      {id:"c61c",n:"Benign vs malignant tumour",h:"अर्बुद",kind:"point",d:"Malignant tumours invade tissues and spread; benign ones do not."},
+      {id:"c61d",n:"Totipotency and cell culture",h:"पूर्णशक्तता व संवर्धन",kind:"point",d:"A living plant cell can grow into a whole plant (Haberlandt 1902); cells are grown in sterile medium."},
+      {id:"c41e",n:"Synthetic DNA cell, 2010",h:"कृत्रिम डीएनए",kind:"point",d:"Venter's team ran a bacterium on a lab-made copy of DNA."},
+      {id:"c51e",n:"India: Arun Kumar Sharma",h:"भारत का योगदान",kind:"point",d:"Developed methods to study plant chromosomes."},
+      {id:"c4m",n:"Case: Leigh syndrome",h:"लीघ सिंड्रोम",kind:"point",d:"A serious inherited disorder in which mitochondria cannot supply enough energy; nerve cells are hit hardest."}]},
+    {id:"c8",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
+      {id:"c8a",n:"Membrane is not the wall",h:"झिल्ली ≠ भित्ति",kind:"point",d:"All cells have a membrane; only some have a wall."},
+      {id:"c8b",n:"Osmosis: follow the water",h:"पानी की दिशा",kind:"point",d:"Water moves towards the more concentrated solution: raisins swell in water, grapes shrink in syrup."},
+      {id:"c8c",n:"DNA outside the nucleus",h:"केंद्रक के बाहर डीएनए",kind:"point",d:"Mitochondria and chloroplasts carry their own DNA."},
+      {id:"c8d",n:"Boiled potato does not do osmosis",h:"उबला आलू",kind:"point",d:"Boiling destroys the living membrane, so it is no longer selectively permeable."},
+      {id:"c8g",n:"Membrane path: ER → Golgi → membrane",h:"मार्ग",kind:"point",d:"Proteins and lipids are made on the ER, packed by the Golgi, then delivered."},
+      {id:"c8e",n:"Gametes come from meiosis",h:"युग्मक",kind:"point",d:"Not from mitosis: the number must be halved."}]}
   ],
-  xlinks:[
-    ["c21d","c8a","swell or shrink"],["c21d","c8d","carrot"],["c21d","c8e","potato cups"],["c21d","cxa","water channels"],
-    ["c22","c8a","membrane vs wall"],["c43","c8g","membrane path"],["c44","c8g","membrane path"],["c46","c47a","both double membrane, own DNA"],
-    ["c46","c8f","no mitochondria?"],["c47","c8b","plastids"],["c41c","c51a","chromosomes divide"],["c51b","c8g","gametes"],
-    ["c61a","c51c","tumours"],["c45","cxc","recycling"],["c42","cxb","ribosome"],["c61b","cxd","PCD"],["c1c","c6a","cells discovered → theory"]
-  ],
-  lesson:{0:["c1"],1:["c0","c6"],2:["c3","c3b"],3:["c21","c22"],4:["c4"],5:["c5","c51"],6:["c61"]},
-  kc:{0:["c1c"],1:["c3b"],2:["c3c","c3d"],3:["c4","c41","c46","c47a","c43","c48","c21","c22"],4:["c21","c21a"],5:["c51","c51c"],6:["c41e","c51d"]},
+  xlinks:[["c21d","c8b","water direction"],["c21","c8a","membrane vs wall"],["c22","c8a","membrane vs wall"],["c46","c8c","own DNA"],["c47a","c8c","own DNA"],["c22b","c21e","hypertonic"],["c43","c8g","membrane path"],["c44","c8g","membrane path"],["c41c","c51a","chromosomes divide"],["c51b","c8e","gametes"],["c61a","c51c","tumours"],["c46","c4m","energy failure"],["c1c","c6a","discovery → theory"]],
+  lesson:{0:["c1"],1:["c6"],2:["c3","c3b"],3:["c21","c22"],4:["c4"],5:["c5","c51"],6:["c61"]},
+  kc:{0:["c1c"],1:["c3b"],2:["c3c","c3d"],3:["c4","c41","c46","c47a","c43","c48","c21","c22"],4:["c21","c21a"],5:["c51","c51c"],6:["c41e","c61d"]},
   images:{"c6":["class9/biology/cell_discovery"],"c21f":["class9/biology/cell_membrane"],"c21e":["class9/biology/osmosis_tonicity"],"c41":["class9/biology/cell_nucleus"],"c46":["class9/biology/cell_mitochondria"],"c51":["class10/biology/cell_cycle_division"],"c1d":["class9/biology/compound_microscope"]},
   prac:{nodes:["c22a"],items:[{act:"lab",n:4,label:"Practical 4 · stained mounts"},{act:"lab",n:"cell-osmosis",label:"Potato osmosis · record data"},{act:"lab",n:"cell-size",label:"Cell-size inquiry"}]}
 },
@@ -128,121 +84,77 @@ ix2:{
   num:3,title:"Tissues in Action",pages:"pp. 28–47",lessonGlobal:"VA_TISSUE_CONTENT",
   lessonClass:"tissue-lesson",sectionsClass:"tissue-section",
   book:[
-    {id:"b0",n:"Chapter opener · Tissues in Action (p.28)",s:"Chapter opener",h:"अध्याय परिचय",kind:"box",kids:[
-      {id:"b0a",n:"Cell → tissue → organ → system → organism",h:"संगठन के स्तर",kind:"point",d:"Similar cells form a tissue, tissues form organs, organs form organ systems, systems form an organism. In amoeba one cell does everything."},
-      {id:"b0b",n:"Tissue · division of labour",h:"ऊतक · श्रम विभाजन",kind:"point",d:"A tissue is a group of similar cells working together for a specific function. Sharing the work makes the body more efficient."},
-      {id:"b0c",n:"Think It Over · 3 questions",h:"सोचिए",kind:"box",d:"Why study cells and tissues? How and why do plant and animal tissues differ? How does division of labour relate to structure and function?"}]},
-    {id:"b1",n:"3.1 Why are Plant and Animal Tissues Different? (p.29)",s:"3.1 Plant vs animal",h:"पादप व जंतु ऊतक",kind:"section",kids:[
-      {id:"b1a",n:"Cell wall support vs flexible movement",h:"सहारा बनाम गति",kind:"point",d:"Plants are fixed and need rigid cell walls. Animals mostly move; cells without walls can change shape."},
-      {id:"b1b",n:"Nutrition: photosynthesis vs digestion",h:"पोषण",kind:"point",d:"Plants have tissues for using solar energy; animals have tissues for digesting food."},
-      {id:"b1c",n:"Different transport and growth",h:"परिवहन व वृद्धि",kind:"point",d:"Transport tissues differ, and so do the tissues responsible for growth."},
-      {id:"b21b",n:"Scientist: B. G. L. Swamy",h:"बी. जी. एल. स्वामी",kind:"box",d:"Indian botanist (plant morphology and anatomy). His Kannada book Hasuru Honnu won the Kendra Sahitya Akademi Award in 1978."}]},
-    {id:"b2",n:"3.2 Tissues for Growth in Plants (pp.29–33)",s:"3.2 Plant tissues",h:"पादप ऊतक",kind:"section",kids:[
-      {id:"b2i",n:"Meristem: length · girth · regrowth",h:"विभज्योतक",kind:"point",d:"Actively dividing cells form meristematic tissue."},
-      {id:"b21",n:"3.2.1 Apical meristem — length",h:"शीर्षस्थ विभज्योतक",kind:"section",topic:"meristem",kids:[
-        {id:"b21a",n:"Activity 3.1 · Table 3.1 · Fig 3.1–3.2",h:"प्याज जड़ प्रयोग",kind:"activity",d:"Onions in two jars; cut jar B's root tips by 1 cm on day 3. A keeps growing, B stops: roots grow from their tips."},
-        {id:"b21c",n:"Root and shoot tips · Fig 3.3",h:"जड़ व तना शीर्ष",kind:"figure",d:"Dividing cells at the tips increase the length of roots and shoots."}]},
-      {id:"b22",n:"3.2.2 Lateral meristem — girth",h:"पार्श्व विभज्योतक",kind:"section",topic:"plant-support",kids:[
-        {id:"b22a",n:"Annual growth rings · Fig 3.4",h:"वार्षिक वलय",kind:"figure",d:"Counting rings estimates a tree's age; wide and narrow rings show good and poor years."},
-        {id:"b22b",n:"Ring of dividing cells widens the stem",h:"मोटाई में वृद्धि",kind:"point",d:"New cells form both inside and outside the ring."}]},
-      {id:"b23",n:"3.2.3 Intercalary — regrowth",h:"अंतर्वेशी विभज्योतक",kind:"section",topic:"growth",kids:[
-        {id:"b23a",n:"Node, internode, new branches · Fig 3.5",h:"पर्वसंधि व पर्व",kind:"figure",d:"Found at the base of an internode or just above a node. A node is where leaves or branches arise."},
-        {id:"b23b",n:"Hedge and lawn regrowth · Fig 3.6",h:"घास का पुनः उगना",kind:"figure",d:"Grass grows back after mowing or grazing."},
-        {id:"b23c",n:"Meristem cells: features",h:"कोशिका के लक्षण",kind:"point",d:"Small, thin walls, large nucleus, dense cytoplasm, usually no vacuoles, tightly packed: ready for rapid division."},
-        {id:"b23d",n:"Differentiation → permanent tissue",h:"विभेदन",kind:"point",d:"Cells that stop dividing specialise for support, transport or storage."}]},
-      {id:"b24",n:"3.2.4 Permanent tissues",h:"स्थायी ऊतक",kind:"section",topic:"plant-support",kids:[
-        {id:"b24a",n:"Sunflower stem T.S. · Fig 3.7",h:"सूरजमुखी तना",kind:"figure",d:"Simple tissues have one cell type; complex tissues have more than one."},
-        {id:"b24b",n:"Protective: epidermis",h:"रक्षी ऊतक · बाह्यत्वचा",kind:"point",d:"Single flat layer with waxy cuticle. Root hairs absorb water; stomata exchange gases and transpire, creating the pull in xylem."},
-        {id:"b24c",n:"Supporting: 3 simple tissues · Fig 3.8",h:"सहायक ऊतक",kind:"figure",d:"Parenchyma: living, thin walls, spaces; stores food, photosynthesises, helps aquatic plants float. Collenchyma: living, pectin-thickened corners; flexible. Sclerenchyma: lignified, mostly dead; hard (coconut husk, walnut shell)."},
-        {id:"b24d",n:"Conducting: xylem & phloem · Fig 3.9",h:"संवहन ऊतक",kind:"figure",topic:"xylem",d:"Xylem (water, minerals): tracheids, vessels, parenchyma (only living part), fibres. Phloem (food): sieve tubes, companion cells, parenchyma, fibres."},
-        {id:"b24e",n:"Tissue systems · Fig 3.10",h:"ऊतक तंत्र",kind:"figure",d:"Dermal (outer cover), ground (main body: parenchyma, collenchyma, sclerenchyma), vascular (xylem and phloem)."},
-        {id:"b31b",n:"Scientists: Guha Mukherjee & Maheshwari",h:"परागकोश संवर्धन",kind:"box",d:"Sipra Guha Mukherjee and S. C. Maheshwari grew a complete plant by anther culture: a breakthrough for crop improvement."},
-        {id:"b31c",n:"Cork cambium → bark",h:"कॉर्क कैम्बियम · छाल",kind:"box",d:"Older stems form cork: dead, compact cells impermeable to water and gases."},
-        {id:"b24f",n:"Pause and Ponder 1–4",h:"रुकिए, सोचिए",kind:"box",d:"Coconut husk vs coriander stalk; thick cuticle in desert vs water plants; how dead xylem lifts water; no stomata."}]}]},
-    {id:"b3",n:"3.3 Animal Tissues (pp.34–38)",s:"3.3 Animal tissues",h:"जंतु ऊतक",kind:"section",kids:[
-      {id:"b3i",n:"Try it: blink · fist · breath · touch",h:"करके देखें",kind:"point",d:"Which tissue moves, senses, exchanges oxygen and holds the body together?"},
-      {id:"b31",n:"3.3.1 Epithelial tissue",h:"उपकला ऊतक",kind:"section",topic:"epithelial",kids:[
-        {id:"b31d",n:"Closely packed cover and lining",h:"आवरण व अस्तर",kind:"point",d:"Covers the body and lines mouth, lungs, blood vessels and intestine; keeps germs out and reduces water loss."},
-        {id:"b31a",n:"Table 3.2 · 5 functions · Fig 3.11",h:"पाँच कार्य",kind:"table",d:"Exchange: one thin flat layer (lungs, blood vessels). Protection: many layers (skin). Secretion: glands. Sensory: receptor cells with cilia. Absorption: tall cells (small intestine)."}]},
-      {id:"b32",n:"3.3.2 Connective tissue",h:"संयोजी ऊतक",kind:"section",topic:"connective",kids:[
-        {id:"b32a",n:"Matrix: blood vs bone · Fig 3.12",h:"आधात्री",kind:"figure",d:"Blood: fluid matrix (plasma 55%, formed elements 45%). Bone: rigid matrix with calcium and phosphorus compounds."},
-        {id:"b32b",n:"Activity 3.2 · Table 3.3 · blood",h:"रक्त",kind:"activity",d:"A cut clots; infection swells; exercise speeds breathing and reddens the face."},
-        {id:"b32d",n:"RBC · platelets · WBC",h:"रक्त कोशिकाएँ",kind:"point",d:"RBC: haemoglobin, live about 4 months. Platelets: clotting. WBC: fight infection, form pus."},
-        {id:"b32c",n:"Activity 3.3 · Table 3.4",h:"हड्डी, उपास्थि, कंडरा, स्नायु",kind:"activity",d:"Bone supports. Cartilage is flexible, cushions. Tendon joins muscle to bone. Ligament joins bone to bone."}]},
-      {id:"b33",n:"3.3.3 Muscular tissue · Fig 3.13",h:"पेशी ऊतक",kind:"section",topic:"muscle-nerve",kids:[
-        {id:"b33a",n:"Skeletal: voluntary, striated",h:"कंकाल पेशी",kind:"point",d:"Long, cylindrical, unbranched, many nuclei, light and dark bands."},
-        {id:"b33b",n:"Smooth: involuntary, spindle-shaped",h:"चिकनी पेशी",kind:"point",d:"One nucleus, no striations; stomach and intestine; slow continuous movement."},
-        {id:"b33c",n:"Cardiac: branched, never tires",h:"हृदय पेशी",kind:"point",d:"Only in the heart; cylindrical, one nucleus, faint striations, rhythmic."}]},
-      {id:"b34",n:"3.3.4 Nervous tissue",h:"तंत्रिका ऊतक",kind:"section",topic:"muscle-nerve",kids:[
-        {id:"b34a",n:"Brain controls; muscles obey",h:"नियंत्रण व समन्वय",kind:"point",d:"Muscles cannot act alone. During exercise the brain signals the heart to beat faster."},
-        {id:"b34b",n:"Neuron · Fig 3.14",h:"तंत्रिका कोशिका",kind:"figure",d:"Dendrites receive → cell body (nucleus) → axon carries → axon terminals pass the message on."}]}]},
-    {id:"b4",n:"3.4 The Musculoskeletal System (pp.38–39)",s:"3.4 Movement",h:"पेशी-कंकाल तंत्र",kind:"section",topic:"joint",kids:[
-      {id:"b4a",n:"Parts and movement · Fig 3.15",h:"भाग व गति",kind:"figure",d:"Bones, muscles, joints, cartilage, tendons, ligaments. A contracting muscle pulls the bone through its tendon."},
-      {id:"b4b",n:"Activity 3.4 · bone and muscle mass",h:"अस्थि व पेशी भार",kind:"activity",d:"Skeleton is about 12–15% of body weight. Estimate your bone and muscle mass. Sharing body weight in class is optional."},
-      {id:"b4c",n:"3.4.1 In action · Activity 3.5 · Table 3.5",h:"गतियाँ",kind:"activity",d:"Compare rotation, partial rotation and bending at elbow, shoulder, knee, neck, fingers, toes and wrist."},
-      {id:"b4d",n:"Joint = junction of bones",h:"संधि",kind:"point",d:"Joints allow movement but cannot move bones on their own; muscles do."}]},
-    {id:"b5",n:"3.5 Types of Joints (p.40)",s:"3.5 Joints",h:"संधियों के प्रकार",kind:"section",topic:"joint",kids:[
-      {id:"b5a",n:"3.5.1 Ball and socket — shoulder",h:"कंदुक-खल्लिका संधि",kind:"section",d:"Rounded upper-arm bone in a shallow hollow: forward, back, sideways and circular. With the collarbone it forms the shoulder girdle."},
-      {id:"b5b",n:"3.5.2 Hinge — elbow, knee",h:"कब्ज़ा संधि",kind:"section",d:"Bends one way like a door; the kneecap protects the knee."},
-      {id:"b5c",n:"3.5.3 Pivot — neck",h:"धुराग्र संधि",kind:"section",d:"Skull on backbone: the head turns side to side."},
-      {id:"b5d",n:"3.5.4 Fixed — skull · Fig 3.16",h:"अचल संधि",kind:"section",d:"Skull bones cannot move, protecting the brain."},
-      {id:"b5e",n:"Pause and Ponder 5 · dances · Fig 3.17",h:"नृत्य मुद्राएँ",kind:"box",d:"Identify joints and movements in classical and folk dance poses."},
-      {id:"b5f",n:"Bone-marrow stem cells",h:"अस्थि मज्जा प्रत्यारोपण",kind:"box",d:"Healthy donor stem cells treat blood cancers such as leukaemia and disorders such as thalassaemia."}]},
-    {id:"b6",n:"3.6 Skeletal System (p.41)",s:"3.6 Skeleton",h:"कंकाल तंत्र",kind:"section",topic:"joint",kids:[
-      {id:"b6a",n:"Skull · vertebral column · rib cage",h:"खोपड़ी · रीढ़ · पसली पिंजर",kind:"point",d:"Vertebrae with cartilage discs between them let us bend while protecting the spinal cord."},
-      {id:"b6b",n:"12 pairs of ribs; cage moves to breathe",h:"पसलियाँ",kind:"point",d:"Joined to the spine behind and the sternum in front by flexible cartilage."},
-      {id:"b6c",n:"Yoga and posture · Fig 3.18",h:"योग · सूर्य नमस्कार",kind:"box",d:"21 June is International Yoga Day. Posture, nutrition and exercise keep bones, muscles and joints healthy."}]},
-    {id:"b7",n:"Think as a Scientist · Totipotency (p.42)",s:"Totipotency",h:"पूर्णशक्तता",kind:"box",topic:"organisation",kids:[
-      {id:"b7a",n:"Steward 1958: carrot cells · Fig 3.19",h:"गाजर प्रयोग",kind:"figure",d:"Single phloem cells of carrot grew into complete plants in nutrient medium."},
-      {id:"b7b",n:"Dedifferentiation → redifferentiation",h:"निर्विभेदन व पुनर्विभेदन",kind:"point",d:"Cells regain division, form an unspecialised mass, then form roots, shoots and a plant."},
-      {id:"b7c",n:"Table 3.6 · light, air, medium",h:"परिणाम तालिका",kind:"table",d:"Compare biomass in solid and liquid media (liquid + nutrients: 20% increase) and answer (a)–(d)."}]},
-    {id:"b8",n:"Science and Society · crown gall (p.43)",s:"Crown gall",h:"क्राउन गॉल रोग",kind:"box",kids:[
-      {id:"b8a",n:"Agrobacterium as a gene tool · Fig 3.20",h:"आनुवंशिक अभियांत्रिकी",kind:"figure",d:"Agrobacterium tumefaciens causes tumour-like galls. Its gene transfer is now used to improve crops."}]},
-    {id:"b9",n:"At a Glance · 14 takeaways (p.43)",s:"At a Glance",h:"सारांश",kind:"box",topic:"tissues",kids:[
-      {id:"b9a",n:"Meristematic vs permanent",h:"विभज्योतक व स्थायी",kind:"point",d:"Classified by ability to divide."},
-      {id:"b9b",n:"Simple: 3 · complex: xylem, phloem",h:"सरल व जटिल",kind:"point",d:"Parenchyma, collenchyma, sclerenchyma; xylem carries water, phloem food."},
-      {id:"b9c",n:"4 animal tissues",h:"चार जंतु ऊतक",kind:"point",d:"Epithelial, connective, muscular, nervous."},
-      {id:"b9d",n:"Movement needs muscles, bones, nerves",h:"गति व समन्वय",kind:"point",d:"The musculoskeletal system works under nervous control."}]},
-    {id:"b10",n:"Revise, Reflect, Refine · Q1–Q15 (pp.44–46)",s:"Exercises Q1–15",h:"अभ्यास",kind:"section",kids:[
-      {id:"b10a",n:"Q1–Q3 MCQs",h:"बहुविकल्पी प्रश्न",kind:"exercise",d:"Meristem property; tissue that carries food to roots; why lining epithelium is thin."},
-      {id:"b10b",n:"Q4–Q6 jumps (Fig 3.21) · joint · reasons",h:"अभिकथन-कारण",kind:"exercise",d:"Fig 3.21 jump comparison, knee joint, four assertion–reason items."},
-      {id:"b10c",n:"Q7 teak (Table 3.7) · Q8 bark (Fig 3.22)",h:"आलेख व छाल",kind:"exercise",d:"Plot Table 3.7; effects of an elephant stripping bark (Fig 3.22)."},
-      {id:"b10d",n:"Q9 mango · Q10 sugarcane (Fig 3.23)",h:"आम व गन्ना",kind:"exercise",d:"Which tissue gives flexibility; why type B cuttings sprout (Fig 3.23)."},
-      {id:"b10e",n:"Q11–Q15 reasoning",h:"तर्क प्रश्न",kind:"exercise",d:"Simple vs complex, coconut husk, where meristems are, vacuoles, one function per tissue."}]},
-    {id:"b11",n:"The Journey Beyond · 6 investigations (p.47)",s:"Journey Beyond",h:"आगे की यात्रा",kind:"box",kids:[
-      {id:"b11a",n:"Ask a doctor: ligament, cartilage, fracture",h:"चोट व बचाव",kind:"point"},
-      {id:"b11b",n:"Feel your ankle tendon · Fig 3.24",h:"कंडरा",kind:"figure"},
-      {id:"b11c",n:"Yoga, kabaddi and bone health",h:"योग व कबड्डी",kind:"point"},
-      {id:"b11d",n:"Gardening and plant tissues",h:"बागवानी",kind:"point",d:"Pruning, grafting, irrigation, crop rotation."},
-      {id:"b11e",n:"Nature walk: leaf adaptations",h:"पत्ती अनुकूलन",kind:"point"},
-      {id:"b11f",n:"Tribal dances and joints · Fig 3.25",h:"जनजातीय नृत्य",kind:"figure"}]},
-    {id:"b12",n:"The Quest Continues… (p.47)",s:"Quest Continues",h:"खोज जारी है",kind:"box",topic:"organisation",d:"Could a whole animal be grown from one animal cell, as plants can? What would be the advantages and challenges?"},
-    {id:"bx",n:"Beyond the book · not for exams",s:"Beyond the book",h:"पुस्तक से आगे",kind:"box",d:"Enrichment from outside the textbook.",kids:[
-      {id:"bxa",n:"Dolly the sheep, 1996",h:"डॉली भेड़",kind:"point",d:"The first mammal cloned from an adult body cell, at the Roslin Institute. One answer to The Quest Continues."},
-      {id:"bxb",n:"Reprogrammed stem cells (Nobel 2012)",h:"यामानाका",kind:"point",d:"Gurdon and Yamanaka showed mature cells can be reprogrammed. nobelprize.org/prizes/medicine/2012"},
-      {id:"bxc",n:"Marrow transplant (Nobel 1990)",h:"प्रत्यारोपण",kind:"point",d:"Murray and Thomas: organ and cell transplantation. nobelprize.org/prizes/medicine/1990"},
-      {id:"bxd",n:"Nerve signals (Nobel 1963)",h:"तंत्रिका आवेग",kind:"point",d:"Eccles, Hodgkin and Huxley explained how nerve cells signal with ions. nobelprize.org/prizes/medicine/1963"}]}
+    {id:"b0",n:"Why tissues",s:"1 · Basics",h:"ऊतक क्यों",kind:"section",kids:[
+      {id:"b0a",n:"Cell → tissue → organ → organism",h:"संगठन के स्तर",kind:"point",d:"Similar cells form tissues, tissues form organs, organs form organ systems."},
+      {id:"b0b",n:"Tissue: cells with one job",h:"श्रम विभाजन",kind:"point",d:"A group of similar cells working together for a specific function."},
+      {id:"b1",n:"Plant vs animal tissues",h:"पादप व जंतु ऊतक",kind:"section",kids:[
+        {id:"b1a",n:"Fixed support vs movement",h:"सहारा बनाम गति",kind:"point",d:"Plants stay put and need rigid walls; animals move and need flexible cells."},
+        {id:"b1b",n:"Food and transport differ",h:"पोषण व परिवहन",kind:"point",d:"Plants capture sunlight; animals digest food. Their transport tissues differ too."},
+        {id:"b1c",n:"Growth differs",h:"वृद्धि",kind:"point",d:"Plants grow from special regions throughout life; animals grow more uniformly."}]}]},
+    {id:"b2",n:"Plant: meristematic tissue",s:"2 · Meristems",h:"विभज्योतक",kind:"section",topic:"meristem",kids:[
+      {id:"b23c",n:"Dividing cells: how they look",h:"विशेषताएँ",kind:"point",d:"Small, thin walls, large nucleus, dense cytoplasm, usually no vacuole."},
+      {id:"b21",n:"Apical: increases length",h:"शीर्षस्थ विभज्योतक",kind:"point",topic:"meristem",d:"At root and shoot tips. Cut an onion's root tips and the roots stop growing longer."},
+      {id:"b22",n:"Lateral: increases girth",h:"पार्श्व विभज्योतक",kind:"point",topic:"plant-support",d:"A ring that widens stem and root; its yearly growth gives annual rings."},
+      {id:"b23",n:"Intercalary: regrowth",h:"अंतर्वेशी विभज्योतक",kind:"point",topic:"growth",d:"Near nodes; why grass grows back after mowing or grazing."},
+      {id:"b23d",n:"Differentiation",h:"विभेदन",kind:"point",d:"Cells stop dividing and specialise into permanent tissue."}]},
+    {id:"b24",n:"Plant: permanent tissue",s:"3 · Permanent",h:"स्थायी ऊतक",kind:"section",topic:"plant-support",kids:[
+      {id:"b24b",n:"Protective: epidermis",h:"बाह्यत्वचा",kind:"point",d:"One flat layer with waxy cuticle; root hairs absorb water, stomata exchange gases."},
+      {id:"b31c",n:"Cork replaces epidermis",h:"कॉर्क",kind:"point",d:"In older stems: dead, compact cells that keep water and gases out."},
+      {id:"b24c",n:"Simple tissues (one cell type)",h:"सरल ऊतक",kind:"section",kids:[
+        {id:"b24p",n:"Parenchyma: living, stores food",h:"मृदूतक",kind:"point",d:"Thin walls with spaces; photosynthesises in leaves, helps water plants float."},
+        {id:"b24q",n:"Collenchyma: living, flexible",h:"स्थूलकोण ऊतक",kind:"point",d:"Corners thickened; lets stems bend without breaking."},
+        {id:"b24r",n:"Sclerenchyma: mostly dead, hard",h:"दृढ़ोतक",kind:"point",d:"Thick lignified walls, e.g. coconut husk, walnut shell."}]},
+      {id:"b24d",n:"Complex tissues: transport",h:"जटिल ऊतक",kind:"section",topic:"xylem",kids:[
+        {id:"b24x",n:"Xylem: water and minerals",h:"जाइलम",kind:"point",d:"Tracheids, vessels, fibres, parenchyma; only parenchyma is living."},
+        {id:"b24y",n:"Phloem: food",h:"फ्लोएम",kind:"point",d:"Sieve tubes, companion cells, parenchyma, fibres; carries food to all parts."}]}]},
+    {id:"b3",n:"Animal tissues",s:"4 · Animal",h:"जंतु ऊतक",kind:"section",kids:[
+      {id:"b31",n:"Epithelial: cover and lining",h:"उपकला ऊतक",kind:"section",topic:"epithelial",kids:[
+        {id:"b31d",n:"Closely packed cells",h:"सटी हुई कोशिकाएँ",kind:"point",d:"Covers the body and lines mouth, lungs, blood vessels and intestine."},
+        {id:"b31a",n:"Thin for exchange, layered to protect",h:"कार्य के अनुसार रचना",kind:"point",d:"Thin flat layer in lungs; many layers in skin; also secretes and absorbs."}]},
+      {id:"b32",n:"Connective: joins and supports",h:"संयोजी ऊतक",kind:"section",topic:"connective",kids:[
+        {id:"b32a",n:"Cells spread in a matrix",h:"आधात्री",kind:"point",d:"Blood has a fluid matrix (plasma about 55%); bone a hard one."},
+        {id:"b32d",n:"Blood: RBC, WBC, platelets",h:"रक्त",kind:"point",d:"RBC carry oxygen, WBC fight infection, platelets clot."},
+        {id:"b32c",n:"Bone · cartilage · tendon · ligament",h:"अस्थि · उपास्थि · कंडरा · स्नायु",kind:"point",d:"Bone supports, cartilage cushions. Tendon: muscle to bone. Ligament: bone to bone."}]},
+      {id:"b33",n:"Muscular: movement",h:"पेशी ऊतक",kind:"section",topic:"muscle-nerve",kids:[
+        {id:"b33a",n:"Skeletal: voluntary, striated",h:"कंकाल पेशी",kind:"point",d:"Long, unbranched, many nuclei."},
+        {id:"b33b",n:"Smooth: involuntary, spindle",h:"चिकनी पेशी",kind:"point",d:"One nucleus, no stripes; stomach and intestine."},
+        {id:"b33c",n:"Cardiac: branched, never tires",h:"हृद पेशी",kind:"point",d:"Only in the heart; involuntary and rhythmic."}]},
+      {id:"b34",n:"Nervous: control",h:"तंत्रिका ऊतक",kind:"section",topic:"muscle-nerve",kids:[
+        {id:"b34b",n:"Neuron: the path of a signal",h:"न्यूरॉन",kind:"point",d:"Dendrites → cell body → axon → axon terminal."},
+        {id:"b34a",n:"Muscles obey nerves",h:"तालमेल",kind:"point",d:"Muscles contract when nerves signal them."}]}]},
+    {id:"b4",n:"Movement: bones, muscles, joints",s:"5 · Movement",h:"पेशी-कंकाल तंत्र",kind:"section",topic:"joint",kids:[
+      {id:"b4a",n:"Who does what",h:"कार्य",kind:"point",d:"Muscles pull, bones act as levers, joints allow movement; muscles work in pairs."},
+      {id:"b5",n:"Types of joints",h:"जोड़ों के प्रकार",kind:"section",topic:"joint",kids:[
+        {id:"b5a",n:"Ball and socket: shoulder, hip",h:"कंदुक-खल्लिका",kind:"point",d:"Movement in all directions."},
+        {id:"b5b",n:"Hinge: elbow, knee",h:"कब्जा संधि",kind:"point",d:"Bends one way, like a door."},
+        {id:"b5c",n:"Pivot: neck",h:"धुराग्र संधि",kind:"point",d:"Turns the head side to side."},
+        {id:"b5d",n:"Fixed: skull",h:"अचल संधि",kind:"point",d:"No movement; protects the brain."}]},
+      {id:"b6",n:"Skeleton",h:"कंकाल",kind:"section",topic:"joint",kids:[
+        {id:"b6a",n:"Skull, backbone, rib cage",h:"खोपड़ी · मेरुदंड · पसली पिंजर",kind:"point",d:"They protect the brain, spinal cord, heart and lungs."},
+        {id:"b6b",n:"12 pairs of ribs",h:"पसलियाँ",kind:"point",d:"The cage moves as we breathe."}]}]},
+    {id:"b6h",n:"Care and recovery",s:"6 · Care",h:"देखभाल",kind:"section",topic:"joint",kids:[
+      {id:"b6c",n:"Posture, yoga, exercise",h:"मुद्रा व योग",kind:"point",d:"Sit and lift straight; regular activity keeps muscles and bones strong."},
+      {id:"b6n",n:"Food for bones and muscles",h:"पोषण",kind:"point",d:"Protein, calcium and vitamin D."},
+      {id:"b6i",n:"Muscle or joint injury",h:"चोट",kind:"point",d:"Rest, ice, gentle pressure and raise the part; see a doctor if pain, swelling or deformity is severe."}]},
+    {id:"b7",n:"Growing a plant from one cell",s:"7 · Culture",h:"पूर्णशक्तता",kind:"section",topic:"organisation",kids:[
+      {id:"b7a",n:"Totipotency: Steward's carrot",h:"पूर्णशक्तता",kind:"point",d:"In 1958 single carrot phloem cells grew into whole plants."},
+      {id:"b7b",n:"De- and re-differentiation",h:"निर्विभेदन व पुनर्विभेदन",kind:"point",d:"Cells start dividing again, form a mass, then roots and shoots."},
+      {id:"b31b",n:"India: Guha Mukherjee & Maheshwari",h:"भारत का योगदान",kind:"point",d:"Grew a whole plant from anthers, a landmark in tissue culture."},
+      {id:"b8",n:"Agrobacterium: a gene carrier",h:"क्राउन गॉल",kind:"point",d:"It causes crown gall; scientists use its gene transfer to add genes to plants."}]},
+    {id:"b10",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
+      {id:"b10a",n:"Tendon vs ligament",h:"कंडरा ≠ स्नायु",kind:"point",d:"Tendon joins muscle to bone; ligament joins bone to bone."},
+      {id:"b10b",n:"Cardiac is striated but involuntary",h:"हृद पेशी",kind:"point",d:"Stripes do not mean voluntary."},
+      {id:"b10c",n:"Debarking can kill a tree",h:"छाल हटाना",kind:"point",d:"Phloem lies in the bark, so food stops reaching the roots."},
+      {id:"b10d",n:"Collenchyma bends, sclerenchyma stiffens",h:"लचीलापन",kind:"point",d:"Choose by living or dead, and flexible or hard."},
+      {id:"b10e",n:"Meristem cells have no vacuole",h:"रसधानी नहीं",kind:"point",d:"They are busy dividing, not storing."}]}
   ],
-  xlinks:[
-    ["b22","b10c","annual rings"],
-    ["b24d","b10a","xylem & phloem"],
-    ["b31","b10a","thin epithelium"],
-    ["b33","b10b","cardiac muscle"],
-    ["b5","b10b","hinge joint"],
-    ["b5","b11f","joints in dance"],
-    ["b24c","b10d","collenchyma"],
-    ["b23","b10e","meristem locations"],
-    ["b7","b12","totipotency"],
-    ["b33","b34","muscles follow nerves"],
-    ["b7","bxb","reprogramming"],["b12","bxa","cloning"],["b5f","bxc","marrow transplant"],["b34b","bxd","nerve signal"],["b31b","b7","tissue culture"],["b22","b31c","lateral growth"]
-  ],
+  xlinks:[["b22","b31c","older stems"],["b24y","b10c","food in bark"],["b32c","b10a","compare"],["b33c","b10b","compare"],["b24c","b10d","compare"],["b23c","b10e","compare"],["b5","b4a","movement"],["b33","b34","muscles follow nerves"],["b23d","b7b","reversed in culture"],["b31b","b7a","tissue culture"],["b6c","b6i","prevent injury"]],
   lesson:{0:["b0","b1"],1:["b21","b23"],2:["b24"],3:["b24d"],4:["b31","b32"],5:["b33","b34"],6:["b4","b5"],7:["b7"]},
-  kc:{0:["b0","b9"],1:["b0","b1"],2:["b9"],3:["b24"],4:["b21"],5:["b24"],6:["b3"],7:["b31","b32","b33","b34"],8:["b4"],9:["b6"]},
+  kc:{0:["b0","b0b"],1:["b0a"],2:["b1"],3:["b2","b24"],4:["b2","b21"],5:["b24"],6:["b3"],7:["b31","b32","b33","b34"],8:["b4"],9:["b6h"]},
   images:{"b24c":["class9/biology/plant_tissues_schematic"],"b33":["class9/biology/tissue_muscular","class9/biology/tissue_nervous"],"b4":["class9/biology/musculoskeletal_care"],"b5":["class9/biology/skeleton_joint"]},
   prac:{nodes:["b21"],items:[{act:"lab",n:5,label:"Practical 5 · onion-root slides"},{act:"inquiry",label:"Record root growth & graph"}]}
 },ix3:{
-  num:11,title:"Reproduction: How Life Continues",pages:"pp. 208–227",curated:true,
-  /* Curated concept map: only what is taught and revised. No activity, figure, table or trivia nodes. */
+  num:11,title:"Reproduction: How Life Continues",pages:"pp. 208–227",
   book:[
     {id:"r1",n:"Asexual vs sexual — the big idea",s:"1 · Basics",h:"मूल बातें",kind:"section",kids:[
       {id:"r1a",n:"Reproduction: why it matters",h:"जनन क्यों ज़रूरी",kind:"point",d:"Living things produce new individuals of their own kind, so the species continues."},
@@ -341,21 +253,6 @@ function flatten(nodes,depth,parent,out){
   (nodes||[]).forEach(n=>{n.depth=depth;n.parent=parent;out.push(n);if(n.kids)flatten(n.kids,depth+1,n.id,out)});
   return out;
 }
-function walkStats(nodes,s,num){
-  (nodes||[]).forEach(n=>{
-    if(n.kind==="box")s.boxes++;
-    const t=String(n.n);
-    if(new RegExp("^"+num+"\\.\\d").test(t))s.sections++;
-    const grab=(word,set)=>{const re=new RegExp(word+" ?"+num+"\\.(\\d+)(?:[–-]"+num+"\\.(\\d+))?","g");let g;while((g=re.exec(t))){set.add(+g[1]);if(g[2])set.add(+g[2])}};
-    grab("Activity",s.activities);grab("Table",s.tables);grab("Fig\\.?",s.figs);
-    /* "Fig 2.3, Fig 2.4" lists are matched one by one */
-    let m;
-    m=t.match(/Q(\d+)(?:[–-](?:Q)?(\d+))?/g);
-    if(m)m.forEach(x=>{const g=/Q(\d+)(?:[–-](?:Q)?(\d+))?/.exec(x);if(!g)return;const a=+g[1],b=g[2]?+g[2]:a;for(let q=a;q<=b&&q-a<50;q++)s.exercises.add(q)});
-    if(n.kids)walkStats(n.kids,s,num);
-  });
-  return s;
-}
 /* Pure structure builder: registry chapter + injected runtime sources → full map model. */
 function build(kp,ch,rt){
   const d=DATA.ix&&DATA.ix[kp];
@@ -404,8 +301,6 @@ function build(kp,ch,rt){
     });
   };
   decorate(d.book);
-  const s={sections:0,activities:new Set(),tables:new Set(),exercises:new Set(),boxes:0,figs:new Set()};
-  walkStats(d.book,s,d.num);
   const flat=flatten(d.book,0,null,[]);
   const xlinks=(d.xlinks||[]).filter(l=>flat.some(n=>n.id===l[0])&&flat.some(n=>n.id===l[1]));
   const mod=rt.lesson||W()[d.lessonGlobal];
@@ -413,8 +308,7 @@ function build(kp,ch,rt){
   const imageSet=new Set();let simsN=0;
   flat.forEach(n=>{if(n.att){n.att.images.forEach(x=>imageSet.add(x));if(n.att.sim)simsN++}});
   return {kp,ch,d,root:d.book,flat,byId,xlinks,lesson,
-    stats:{sections:s.sections,activities:s.activities.size,tables:s.tables.size,exercises:s.exercises.size,boxes:s.boxes,
-      figs:s.figs.size,nodes:flat.length,images:imageSet.size,sims:simsN,lessons:lesson.length,
+    stats:{nodes:flat.length,images:imageSet.size,sims:simsN,lessons:lesson.length,
       prac:((d.prac&&d.prac.items)||[]).length}};
 }
 function branchColor(i){return ["#2f7d6d","#a95132","#4a67a8","#8a5a9e","#b08a1f","#2c8aa0","#a14d6c","#5f7f2c","#7a6a52","#c0622d","#54877e","#8a6d3b","#6b5b95","#3e7cb1"][i%14]}
@@ -459,7 +353,7 @@ function svgNode(p,extra){
   const kidsHidden=n.kids&&n.kids.length&&folded.has(n.id);
   const kidsShown=n.kids&&n.kids.length&&!folded.has(n.id);
   const meta=n.kids&&n.kids.length?`${n.kids.length} ${kidsHidden?"▸":"▾"}`:"";
-  const sub=n.h||(p.depth<=1?(n.kind==="section"||n.kind==="box"?kindTag(n.kind):""):"");
+  const sub=n.h||(p.depth<=1?(n.kind==="section"?kindTag(n.kind):""):"");
   return `<g class="cm-nd cm-d${p.depth}${shown.has(n.id)?" shown":""}${sel===n.id?" sel":""}${extra&&extra.near?" near":""}${extra&&extra.dim?" dim":""}" data-cm-node="${esc(n.id)}" tabindex="0" role="button" aria-label="${recall&&p.depth>0&&!shown.has(n.id)?"Hidden topic, select to reveal":esc(n.n)}">
 <rect x="${p.x}" y="${p.y-p.h/2}" width="${p.w}" height="${p.h}" rx="12"/>
 <rect class="cm-stripe" x="${p.x}" y="${p.y-p.h/2}" width="6" height="${p.h}" rx="3" fill="${p.color}"/>
@@ -499,13 +393,11 @@ function canvasHtml(m,L){
 function actBtn(cls,label,attrs){return `<button type="button" class="cm-a ${cls||""}" ${attrs}>${label}</button>`}
 function infoHtml(m){
   if(!sel){
-    const s=m.stats;
     const simNode=m.flat.find(n=>n.att&&n.att.sim);
     const prac=(m.d.prac&&m.d.prac.items)||[];
-    return `<div class="cm-over"><span class="cm-kicker">${m.d.curated?"CHAPTER MIND MAP · अध्याय मानचित्र":"COMPLETE NCERT CHAPTER MAP · पूरा अध्याय मानचित्र"}</span>
+    return `<div class="cm-over"><span class="cm-kicker">CHAPTER MIND MAP · अध्याय मानचित्र</span>
 <b>${esc(m.ch.title)}${m.ch.hi?" · "+esc(m.ch.hi):""}</b>
-<p>${m.d.curated?`Printed Chapter ${m.d.num} · “${esc(m.d.title)}” · ${esc(m.d.pages)} — the ideas to learn and revise. Click a topic to open it.</p>`:`Printed Chapter ${m.d.num} · “${esc(m.d.title)}” · ${esc(m.d.pages)} — every section, subsection, activity, figure, table, box and exercise of the chapter, nothing skipped. Select any node for its contents and attachments.</p>
-<div class="cm-stats-list"><span>${s.sections} sections</span><span>${s.activities} activities</span><span>${s.figs} figures</span><span>${s.tables} tables</span><span>${s.exercises} exercises</span><span>${s.boxes} boxes</span><span>${s.nodes} nodes</span></div>`}
+<p>Printed Chapter ${m.d.num} · “${esc(m.d.title)}” · ${esc(m.d.pages)} — the ideas to learn and revise. Click a topic to open it.</p>
 <div class="cm-actions">
 ${m.lesson.length?actBtn("prim","📖 Read source-grounded lesson ("+m.lesson.length+" sections)",'data-cm-act="lessonall"'):""}
 ${prac.map(p=>actBtn("",p.act==="lab"?"🧪 "+esc(p.label):"🌱 "+esc(p.label),p.act==="lab"?`data-cm-act="lab" data-cm-n="${p.n}"`:'data-cm-act="inquiry"')).join("")}
@@ -535,7 +427,7 @@ ${simNode?actBtn("","⚗ "+esc(simNode.att.sim==="apical"?"Root-tip growth simul
   return `<div class="cm-pick"><span class="cm-kicker">${esc(kindTag(n.kind)||"NODE")}</span>
 <b>${esc(n.n)}</b>${n.h?`<small lang="hi">(${esc(n.h)})</small>`:""}
 <div class="cm-chips">${chips.filter(Boolean).map(c=>`<span>${esc(c)}</span>`).join("")}</div>
-${n.d?`<p class="cm-detail">${esc(n.d)}</p>`:n.kind==="box"||n.kind==="point"||n.kind==="exercise"?`<p>Part of the source chapter — open the lesson for the full text.</p>`:""}
+${n.d?`<p class="cm-detail">${esc(n.d)}</p>`:""}
 ${acts.length?`<h4>Contents · सामग्री</h4><div class="cm-actions">${acts.join("")}</div>`:""}
 ${kcTexts.length?`<h4>Syllabus points</h4><ul class="cm-kc">${kcTexts.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}
 ${kids.length?`<h4>Subtopics (${kids.length})</h4><div class="cm-actions">${kids.join("")}</div>`:""}
@@ -546,8 +438,6 @@ function bodyHtml(m){
   const L=layout(m.root);
   return `<div class="cm-canvas${recall?" cm-recall":""}" id="cmCanvas">${canvasHtml(m,L)}</div><aside class="cm-info" aria-live="polite">${infoHtml(m)}</aside>`;
 }
-function statsHtml(m){const s=m.stats;
-  return `<span>${s.sections} sections</span><span>${s.activities} acts</span><span>Fig ${s.figs}</span><span>Tbl ${s.tables}</span><span>Q ${s.exercises}</span><span>📷 ${s.images}</span><span>📖 ${s.lessons}</span>${s.sims?`<span>⚗ ${s.sims}</span>`:""}`;}
 function foldAll(){folded=new Set(model.flat.filter(n=>n.kids&&n.kids.length).map(n=>n.id))}
 function render(ch){
   if(!ch||!has(ch.kp))return "";
@@ -557,9 +447,9 @@ function render(ch){
   const m=model;
   foldAll();
   m.kcTexts=(ch.kc||[]).slice();
-  return `<section class="cmap-int" data-cm-chapter="${esc(m.kp)}" aria-label="Complete NCERT chapter mind map">
-<header class="cm-head"><div><b>${m.d.curated?"Chapter mind map · अध्याय मानचित्र":"Complete chapter mind map · पूरा अध्याय"}</b><small>NCERT printed Chapter ${m.d.num} “${esc(m.d.title)}” · ${esc(m.d.pages)} · ${m.d.curated?"key ideas for learning and revision":"every section, activity, figure, table &amp; exercise"}</small></div>
-<div class="cm-stats">${m.d.curated?`<span>${m.root.length} branches</span><span>${m.stats.nodes} topics</span>`:statsHtml(m)}</div>
+  return `<section class="cmap-int" data-cm-chapter="${esc(m.kp)}" aria-label="Chapter mind map">
+<header class="cm-head"><div><b>Chapter mind map · अध्याय मानचित्र</b><small>NCERT printed Chapter ${m.d.num} “${esc(m.d.title)}” · ${esc(m.d.pages)} · key ideas for learning and revision</small></div>
+<div class="cm-stats"><span>${m.root.length} branches</span><span>${m.stats.nodes} topics</span></div>
 <div class="cm-tools">
 <button type="button" class="cm-fullbtn" data-cm-full="1" aria-pressed="false">⛶ Full screen (पूरी स्क्रीन)</button>
 <button type="button" data-cm-recall="1" aria-pressed="false">Self-test (स्व-परीक्षा)</button>
