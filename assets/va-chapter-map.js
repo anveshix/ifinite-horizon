@@ -1117,6 +1117,7 @@ function render(ch){
 <header class="cm-head"><div><b>Chapter mind map · अध्याय मानचित्र</b><small>NCERT printed Chapter ${m.d.num} “${esc(m.d.title)}” · ${esc(m.d.pages)} · key ideas for learning and revision</small></div>
 <div class="cm-stats"><span>${m.root.length} branches</span><span>${m.stats.nodes} topics</span></div>
 <div class="cm-tools">
+<button type="button" data-cm-chapters="1">Chapters (अध्याय बदलें)</button>
 <button type="button" class="cm-fullbtn" data-cm-full="1" aria-pressed="false">⛶ Full screen (पूरी स्क्रीन)</button>
 <button type="button" data-cm-recall="1" aria-pressed="false">Self-test (स्व-परीक्षा)</button>
 <button type="button" data-cm-toggle="all">Expand all</button>
@@ -1213,6 +1214,7 @@ function wire(scope){
   root.dataset.cmWired="1";host=root;
   root.addEventListener("click",e=>{
     if(e.target.closest("[data-cm-full]")){setFull(!slot);return}
+    if(e.target.closest("[data-cm-chapters]")){setFull(false);W().__vaMindMapPick?.();return}
     const rc=e.target.closest("[data-cm-recall]");
     if(rc){recall=!recall;sel=null;shown=new Set();rc.setAttribute("aria-pressed",String(recall));paint();return}
     const zoomBtn=e.target.closest("[data-cm-zoom]");

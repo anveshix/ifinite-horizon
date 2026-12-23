@@ -30,3 +30,8 @@ const expanded=layout(filter(chapters,'ix'),'ix5');
 assert.equal(expanded.topics.length,2);
 assert.ok(expanded.nodes.find(n=>n.chapter.id==='ix5').h>expanded.nodes.find(n=>n.chapter.id==='ix6').h);
 console.log(`Mind map core OK · ${chapters.length} unique chapters · hierarchy and filtering checked`);
+// The Mind map tool is chapter-wise: it never draws more than the one picked chapter.
+const ui=require('node:fs').readFileSync(require('node:path').join(__dirname,'..','assets','va-mindmap.js'),'utf8');
+assert.ok(ui.includes('chapters=chapters.filter(c=>c.id===pick)'),'only the picked chapter is drawn');
+assert.ok(ui.includes('function open(){show(currentChapter())}'),'opening from a chapter shows that chapter');
+console.log('Mind map UI is chapter-wise');
