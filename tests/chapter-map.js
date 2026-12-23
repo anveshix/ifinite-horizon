@@ -47,12 +47,13 @@ for (const [kp, data] of Object.entries(M.DATA.ix)) {
   const ids = new Set(all.map(n => n.id));
   assert(ids.size === all.length, kp + " node ids unique");
   assert(all.every(n => n.n && n.h && (n.d || n.kids)), kp + " every node is bilingual and says something: " + all.filter(n => !(n.n && n.h && (n.d || n.kids))).map(n => n.id));
-  const filler = all.filter(n => /activity|table \d|fig\.? ?\d|pause and ponder|beyond the book|at a glance|journey beyond|quest continues|think it over/i.test(n.n));
+  const filler = all.filter(n => /activity|table \d|fig\.? ?\d|pause and ponder|beyond the book|at a glance|journey beyond|quest continues|think it over|exam trap|solved:|solve:|worked (example|problem)|numerical|practice|practise|practical/i.test(n.n));
   assert(!filler.length, kp + " has no textbook filler nodes: " + filler.map(n => n.n));
   assert(all.length <= 140, kp + " stays revisable (" + all.length + " topics)");
   assert(data.xlinks.every(l => ids.has(l[0]) && ids.has(l[1])), kp + " xlink endpoints exist");
   [data.lesson, data.kc].forEach(map => Object.values(map).forEach(a => a.forEach(id => assert(ids.has(id), kp + " attachment node " + id))));
   assert(Object.keys(data.images).concat(data.prac.nodes).every(id => ids.has(id)), kp + " image / practical nodes exist");
+  assert(!data.prac.items.length && !data.prac.nodes.length, kp + " mind map carries no practicals");
   const c = curriculum.chapters.find(x => x.id === kp);
   assert(Object.keys(data.kc).length === c.keyConcepts.length, kp + " places every CBSE key concept");
 }
@@ -64,11 +65,10 @@ assert(m, "build succeeds");
 const s = m.stats;
 assert(s.lessons === 8, "lesson sections = 8 (" + s.lessons + ")");
 assert(s.sims >= 1, "simulator attached (" + s.sims + ")");
-assert(s.prac === 2, "practical items = 2 (" + s.prac + ")");
+assert(s.prac === 0, "no practical items (" + s.prac + ")");
 
 const byId = id => m.flat.find(n => n.id === id);
 assert(byId("b21").att && byId("b21").att.sim === "apical", "b21 → apical simulator");
-assert(byId("b21").att.prac && byId("b21").att.prac.length === 2, "b21 → 2 practical items");
 assert(byId("b21").att.lesson && byId("b21").att.lesson.length >= 1, "b21 → lesson section");
 assert(byId("b4").att && byId("b4").att.has3d, "b4 (musculoskeletal) → 3D view");
 assert(byId("b4").att.images.length >= 1, "b4 → image");
@@ -84,7 +84,7 @@ assert(/branches/.test(html) && /topics/.test(html), "header counts branches and
 assert(/data-cm-toggle="all"/.test(html) && /data-cm-toggle="none"/.test(html), "Expand all / Fold all controls");
 assert(/data-cm-zoom="fit"/.test(html), "fit control");
 assert(/📖 Read source-grounded lesson/.test(html), "lesson action on overview");
-assert(/data-cm-act="lab"/.test(html) && /data-cm-act="inquiry"/.test(html), "practical actions on overview");
+assert(!/data-cm-act="(lab|inquiry)"/.test(html), "no practical actions in the mind map");
 assert(/⚗/.test(html), "simulator action present");
 assert(!/�/.test(html), "no U+FFFD in render output");
 
@@ -92,12 +92,12 @@ assert(!/�/.test(html), "no U+FFFD in render output");
 assert(/CHAPTER MIND MAP/.test(M.preview("ix2", ch)), "overview preview");
 const pAct = M.preview("ix2", ch, "b21");
 assert(/Root-tip growth simulator|Open simulator/.test(pAct), "b21 inspector offers simulator");
-assert(/Practical 5/.test(pAct), "b21 inspector offers Practical 5");
+assert(!/Practical 5/.test(pAct), "b21 inspector has no practical");
 const pX = M.preview("ix2", ch, "b22");
 assert(/Connected/.test(pX) && /older stems/.test(pX), "b22 inspector shows its cross-link");
-const pLeaf = M.preview("ix2", ch, "b10c");
-assert(/bark/.test(pLeaf) && /Connected/.test(pLeaf), "exam-trap node inspector works");
-const pSec = M.preview("ix2", ch, "b10");
+const pLeaf = M.preview("ix2", ch, "b31c");
+assert(/Connected/.test(pLeaf) && !/Exam trap/.test(pLeaf), "leaf node inspector works");
+const pSec = M.preview("ix2", ch, "b24");
 assert(/Subtopics/.test(pSec), "section node lists subtopics");
 assert(/cm-back/.test(pSec), "back to overview control");
 
