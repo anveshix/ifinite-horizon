@@ -309,6 +309,64 @@ ix2:{
   kc:{0:["d1","d1c"],1:["d2d","d3","d4","d5"],2:["d4","d5"],3:["d7b","d7c"],4:["d6a","d6b"]},
   images:{"d2d":["class9/biology/five_kingdoms"],"d3e":["class9/biology/fungi_structure"],"d6a":["class9/biology/bacteriophage_virus"],"d4":["class9/biology/specimen_identification"]},
   prac:{nodes:["d4","d5"],items:[{act:"lab",n:8,label:"Practical 8 · identify specimens"}]}
+},ix5:{
+  num:5,title:"Exploring Mixtures and their Separation",pages:"pp. 72–93",
+  book:[
+    {id:"m1",n:"Kinds of mixtures",s:"1 · Mixtures",h:"मिश्रण के प्रकार",kind:"section",topic:"types",kids:[
+      {id:"m1a",n:"Homogeneous: uniform throughout",h:"समांगी",kind:"point",d:"A solution, e.g. salt water, vinegar, soda."},
+      {id:"m1b",n:"Heterogeneous: not uniform",h:"विषमांगी",kind:"point",d:"Parts differ, e.g. sand in water, oil and water, smoke."},
+      {id:"m1c",n:"Solution · colloid · suspension",h:"तीन प्रकार",kind:"section",topic:"types",kids:[
+        {id:"m1d",n:"Solution: under 1 nm",h:"विलयन",kind:"point",d:"Clear, does not settle, passes through filter paper, no Tyndall effect."},
+        {id:"m1e",n:"Colloid: 1–1000 nm",h:"कोलॉइड",kind:"point",d:"Looks uniform, does not settle, passes through filter paper, shows Tyndall effect. Milk, blood."},
+        {id:"m1f",n:"Suspension: over 1000 nm",h:"निलंबन",kind:"point",d:"Particles visible, settle on standing, can be filtered, scatter light. Chalk in water."}]},
+      {id:"m1g",n:"Alloy: a solid solution",h:"मिश्रधातु",kind:"point",d:"Brass (Cu + Zn), bronze (Cu + Sn), stainless steel. Physical methods cannot separate it."}]},
+    {id:"m2",n:"Concentration",s:"2 · Concentration",h:"सांद्रता",kind:"section",topic:"conc",kids:[
+      {id:"m2a",n:"Solute, solvent, concentration",h:"विलेय व विलायक",kind:"point",d:"Solute dissolves in solvent. Concentration: amount of solute in a given amount of solution or solvent."},
+      {id:"m2b",n:"% m/m: g in 100 g solution",h:"द्रव्यमान प्रतिशत",kind:"point",d:"Solute mass ÷ solution mass × 100. 10 g salt + 90 g water: 10 ÷ 100 × 100 = 10% m/m. Solution mass = solute + solvent."},
+      {id:"m2c",n:"% m/v: g in 100 mL solution",h:"द्रव्यमान/आयतन प्रतिशत",kind:"point",d:"Solute mass (g) ÷ solution volume (mL) × 100. 5 g glucose made up to 100 mL = 5% m/v. Saline drip is 0.9% m/v."},
+      {id:"m2d",n:"% v/v: mL in 100 mL solution",h:"आयतन प्रतिशत",kind:"point",d:"Solute volume ÷ solution volume × 100. 1 mL pesticide made up to 100 mL = 1% v/v. Vinegar is 5% acetic acid."},
+      {id:"m2e",n:"Practice: solve it",h:"अभ्यास",kind:"point",d:"Zinc oxide in 300 g of 4% talc = 12 g. Two 15 mL spoons of juice in 150 mL = 20% v/v."}]},
+    {id:"m3",n:"Solubility",s:"3 · Solubility",h:"विलेयता",kind:"section",topic:"conc",kids:[
+      {id:"m3a",n:"Saturated solution",h:"संतृप्त विलयन",kind:"point",d:"Cannot dissolve more solute at that temperature."},
+      {id:"m3b",n:"Solids: more when hot",h:"ठोस",kind:"point",d:"Solubility of most solids rises with temperature; common salt changes very little."},
+      {id:"m3c",n:"Gases: less when hot",h:"गैस",kind:"point",d:"Solubility of gases in liquids falls as temperature rises."},
+      {id:"m3d",n:"Reading a solubility curve",h:"विलेयता वक्र",kind:"point",d:"Steeper curve: more crystals on cooling. Potassium nitrate: 62 g per 100 g water at 40 °C, so 31 g in 50 g."}]},
+    {id:"m4",n:"Separating homogeneous mixtures",s:"4 · Homogeneous",h:"समांगी का पृथक्करण",kind:"section",topic:"lab",kids:[
+      {id:"m4a",n:"Evaporation: keep the solid",h:"वाष्पीकरण",kind:"point",d:"The solvent escapes and is lost, e.g. salt from sea water."},
+      {id:"m4b",n:"Crystallisation: pure crystals",h:"क्रिस्टलीकरण",kind:"point",d:"Cool a hot saturated solution; slow cooling gives bigger crystals. E.g. copper sulfate."},
+      {id:"m4c",n:"Distillation: get the liquid back",h:"आसवन",kind:"point",d:"Boil, then condense. For liquids whose boiling points differ by 25 °C or more, e.g. acetone (56 °C) and water."},
+      {id:"m4d",n:"Fractional distillation",h:"प्रभाजी आसवन",kind:"point",d:"For boiling points closer than 25 °C; separates petroleum into gas, petrol, kerosene, diesel."},
+      {id:"m4e",n:"Paper chromatography",h:"पेपर क्रोमैटोग्राफी",kind:"point",d:"Dyes move at different speeds up the paper. Draw the line in pencil; keep the solvent below the spot."}]},
+    {id:"m5",n:"Separating heterogeneous mixtures",s:"5 · Heterogeneous",h:"विषमांगी का पृथक्करण",kind:"section",topic:"lab",kids:[
+      {id:"m5a",n:"Filtration and decantation",h:"छानना व निथारना",kind:"point",d:"Remove large insoluble particles; fine ones may pass through."},
+      {id:"m5b",n:"Separating funnel",h:"पृथक्कारी कीप",kind:"point",d:"Immiscible liquids form layers by density; drain the lower one. Water below, oil above."},
+      {id:"m5c",n:"Sublimation",h:"ऊर्ध्वपातन",kind:"point",d:"Camphor or naphthalene goes solid → vapour and deposits back as solid; sand stays."},
+      {id:"m5d",n:"Centrifugation",h:"अपकेंद्रण",kind:"point",d:"Fast spinning pushes heavier particles to the bottom, e.g. blood cells from plasma."},
+      {id:"m5e",n:"Coagulation",h:"स्कंदन",kind:"point",d:"Alum makes fine mud clump and settle; acid turns milk into paneer."}]},
+    {id:"m6",n:"Tyndall effect and colloids",s:"6 · Tyndall",h:"टिंडल प्रभाव",kind:"section",topic:"types",kids:[
+      {id:"m6a",n:"Particles scatter light",h:"प्रकाश का प्रकीर्णन",kind:"point",d:"The beam becomes visible in colloids and suspensions, not in true solutions."},
+      {id:"m6b",n:"Seen around us",h:"दैनिक उदाहरण",kind:"point",d:"Sunbeam through leaves, stadium floodlights in dust, hazy city air."},
+      {id:"m6c",n:"Dispersed phase and medium",h:"परिक्षिप्त प्रावस्था व माध्यम",kind:"point",d:"Particles are the dispersed phase; what holds them is the dispersion medium."},
+      {id:"m6d",n:"Emulsions: liquid in liquid",h:"पायस",kind:"point",d:"Oil-in-water: milk. Water-in-oil: butter, cold cream. An emulsifier keeps them mixed."}]},
+    {id:"m7",n:"Daily life and India",s:"7 · Daily life",h:"जीवन में उपयोग",kind:"section",kids:[
+      {id:"m7a",n:"ORS: Dilip Mahalanabis",h:"ओ.आर.एस.",kind:"point",d:"Fixed amounts of salt and sugar in water treat dehydration; it has saved millions of lives."},
+      {id:"m7b",n:"Traditional salt and perfume",h:"पारंपरिक विधियाँ",kind:"point",d:"Panga salt by boiling brine, karkatch by sun evaporation; Kannauj ittar by Deg-Bhapka distillation."},
+      {id:"m7c",n:"Blood components",h:"रक्त के घटक",kind:"point",d:"Centrifuging donated blood gives plasma, platelets, white and red cells."},
+      {id:"m7d",n:"Paperfuge",h:"पेपरफ्यूज",kind:"point",d:"A hand-spun paper disc works as a cheap centrifuge for blood tests."},
+      {id:"m7e",n:"Water, sewage and waste",h:"जल व कचरा प्रबंधन",kind:"point",d:"Sewage: sedimentation, coagulation, filtration. Segregate dry and wet waste at home."}]},
+    {id:"m8",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
+      {id:"m8a",n:"Divide by solution, not solvent",h:"विलयन से भाग",kind:"point",d:"20 g sugar + 80 g water is 20%, not 25%."},
+      {id:"m8b",n:"Milk looks uniform but is a colloid",h:"दूध कोलॉइड है",kind:"point",d:"The Tyndall effect shows it; it is heterogeneous."},
+      {id:"m8c",n:"Colloids pass through filter paper",h:"छानने से अलग नहीं",kind:"point",d:"Use centrifugation or coagulation, not filtration."},
+      {id:"m8d",n:"Sublimation is not evaporation",h:"ऊर्ध्वपातन ≠ वाष्पीकरण",kind:"point",d:"Sublimation starts from a solid; evaporation from a liquid."},
+      {id:"m8e",n:"Order for sand, salt, naphthalene",h:"पृथक्करण क्रम",kind:"point",d:"Sublime naphthalene, add water, filter off sand, then evaporate or crystallise salt."},
+      {id:"m8f",n:"Condenser water: in low, out high",h:"संघनित्र",kind:"point",d:"So the jacket stays full of cold water."}]}
+  ],
+  xlinks:[["m1d","m6a","no scattering"],["m1e","m8b","milk"],["m1e","m8c","filtration"],["m2b","m8a","common mistake"],["m3b","m4b","why it works"],["m4a","m4b","compare"],["m4c","m4d","boiling points"],["m5c","m8d","compare"],["m5c","m8e","first step"],["m4c","m8f","apparatus"],["m5d","m7c","used on blood"],["m5e","m7e","water treatment"]],
+  lesson:{},
+  kc:{0:["m1a","m1b"],1:["m1c","m6"],2:["m2"],3:["m4","m5"]},
+  images:{},
+  prac:{nodes:["m1c","m4","m5"],items:[{act:"lab",n:1,label:"Practical 1 · solution, suspension, colloid"},{act:"lab",n:2,label:"Practical 2 · separation"}]}
 }}};
 const W=w=>typeof window!=="undefined"?window:globalThis;
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
