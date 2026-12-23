@@ -240,6 +240,90 @@ ix2:{
   kc:{0:["b0","b9"],1:["b0","b1"],2:["b9"],3:["b24"],4:["b21"],5:["b24"],6:["b3"],7:["b31","b32","b33","b34"],8:["b4"],9:["b6"]},
   images:{"b24c":["class9/biology/plant_tissues_schematic"],"b33":["class9/biology/tissue_muscular","class9/biology/tissue_nervous"],"b4":["class9/biology/musculoskeletal_care"],"b5":["class9/biology/skeleton_joint"]},
   prac:{nodes:["b21"],items:[{act:"lab",n:5,label:"Practical 5 · onion-root slides"},{act:"inquiry",label:"Record root growth & graph"}]}
+},ix3:{
+  num:11,title:"Reproduction: How Life Continues",pages:"pp. 208–227",curated:true,
+  /* Curated concept map: only what is taught and revised. No activity, figure, table or trivia nodes. */
+  book:[
+    {id:"r1",n:"Asexual vs sexual — the big idea",s:"1 · Basics",h:"मूल बातें",kind:"section",kids:[
+      {id:"r1a",n:"Reproduction: why it matters",h:"जनन क्यों ज़रूरी",kind:"point",d:"Living things produce new individuals of their own kind, so the species continues."},
+      {id:"r1b",n:"Asexual: 1 parent → clones",h:"अलैंगिक जनन",kind:"point",d:"Works by mitosis. Offspring are genetically identical. Fast, good in favourable conditions, but no variation."},
+      {id:"r1c",n:"Sexual: 2 parents → variation",h:"लैंगिक जनन",kind:"point",d:"Gametes fuse to form a zygote. Offspring get a mix from both parents; variation helps a species adapt."},
+      {id:"r1d",n:"Meiosis keeps chromosome number",h:"अर्धसूत्री विभाजन",kind:"point",d:"Humans: 46 in body cells (diploid), 23 in each gamete (haploid). Fertilisation restores 46. Random mixing of pairs creates variation."}]},
+    {id:"r2",n:"Asexual reproduction",s:"2 · Asexual",h:"अलैंगिक जनन के प्रकार",kind:"section",kids:[
+      {id:"r2a",n:"Binary fission — amoeba, bacteria",h:"द्विखंडन",kind:"point",topic:"fission",d:"One cell divides into two daughter cells."},
+      {id:"r2b",n:"Budding — yeast, hydra",h:"मुकुलन",kind:"point",topic:"budding",d:"A small outgrowth (bud) grows by repeated cell division, then separates."},
+      {id:"r2c",n:"Spore formation — bread mould",h:"बीजाणु निर्माण",kind:"point",topic:"spore",d:"Rhizopus and Aspergillus make millions of light spores that float in air and germinate with warmth and moisture. So cold storage slows spoilage."},
+      {id:"r2d",n:"Vegetative propagation",h:"कायिक प्रवर्धन",kind:"section",topic:"vegetative",d:"A new plant from a root, stem or leaf of one parent.",kids:[
+        {id:"r2e",n:"Natural: potato, ginger, Bryophyllum",h:"प्राकृतिक",kind:"point",d:"Stems of potato and ginger sprout; Bryophyllum leaves grow tiny plantlets."},
+        {id:"r2f",n:"Cutting: sugarcane, money plant",h:"कलम लगाना",kind:"point",d:"A piece of stem with nodes is planted and grows roots."},
+        {id:"r2g",n:"Grafting: two plants joined",h:"ग्राफ्टिंग (रोपण)",kind:"point",d:"A stem of the wanted variety is fitted into a slit on a rooted plant."},
+        {id:"r2h",n:"Layering: root first, then cut",h:"दाब लगाना",kind:"point",d:"A bent twig (e.g. lemon) is buried; after roots form it is cut from the parent."},
+        {id:"r2i",n:"Tissue culture: banana",h:"ऊतक संवर्धन",kind:"point",d:"Many virus-free plantlets from the shoot tip in nutrient medium."}]},
+      {id:"r2j",n:"Use and risk in farming",h:"लाभ व हानि",kind:"point",d:"Quickly copies a good variety, but identical plants can all catch the same disease."}]},
+    {id:"r3",n:"Sexual reproduction in flowering plants",s:"3 · Plants",h:"पुष्पी पादप में जनन",kind:"section",topic:"flower",kids:[
+      {id:"r3a",n:"Flower parts",h:"पुष्प के भाग",kind:"section",topic:"flower",kids:[
+        {id:"r3b",n:"Sepals protect · petals attract",h:"बाह्यदल · पंखुड़ी",kind:"point",d:"A complete flower has sepals, petals, stamens and pistil."},
+        {id:"r3c",n:"Stamen (male): filament + anther",h:"पुंकेसर",kind:"point",d:"The anther makes pollen grains, which carry the male gametes."},
+        {id:"r3d",n:"Pistil (female): stigma, style, ovary",h:"स्त्रीकेसर",kind:"point",d:"The ovary holds ovules; each ovule has an egg cell."}]},
+      {id:"r3e",n:"Pollination: anther → stigma",h:"परागण",kind:"section",topic:"flower",kids:[
+        {id:"r3f",n:"Self vs cross pollination",h:"स्व व पर परागण",kind:"point",d:"Self: same flower or same plant. Cross: a flower on another plant of the same kind; gives more variation."},
+        {id:"r3g",n:"Wind: wheat, maize, rice",h:"वायु परागण",kind:"point",d:"Very many small light pollen grains; long feathery stigma."},
+        {id:"r3h",n:"Insect: sunflower, hibiscus, marigold",h:"कीट परागण",kind:"point",d:"Bright, scented, with nectar; sticky or spiny pollen; sticky stigma. Fewer pollen grains, more seeds."},
+        {id:"r3i",n:"Water and birds",h:"जल व पक्षी परागण",kind:"point",d:"Water: Vallisneria, Hydrilla. Birds (sunbird, white-eye): coral tree, hibiscus."},
+        {id:"r3p",n:"Why pollinators matter",h:"परागणकर्ता क्यों ज़रूरी",kind:"point",d:"Fewer bees and other pollinators means fewer fruits and seeds, e.g. apple yield; beekeeping helps."}]},
+      {id:"r3j",n:"Fertilisation → seed and fruit",h:"निषेचन · बीज व फल",kind:"section",topic:"flower",kids:[
+        {id:"r3k",n:"Pollen tube carries male gamete",h:"पराग नलिका",kind:"point",d:"It grows down the style into the ovary; male gamete fuses with the egg to form a zygote."},
+        {id:"r3l",n:"Ovule → seed · ovary → fruit",h:"बीजांड → बीज · अंडाशय → फल",kind:"point",d:"The zygote becomes the embryo inside the seed."},
+        {id:"r3m",n:"Dispersal, then germination",h:"प्रकीर्णन व अंकुरण",kind:"point",topic:"dispersal",d:"Wind, water and animals spread seeds; with water, air and suitable temperature they germinate."}]},
+      {id:"r3n",n:"Plant breeding",h:"पादप प्रजनन",kind:"point",d:"Selective breeding; artificial hybridisation (remove stamens, bag the flower, add chosen pollen); genetic engineering."}]},
+    {id:"r4",n:"Reproduction in animals",s:"4 · Animals",h:"जंतुओं में जनन",kind:"section",kids:[
+      {id:"r4a",n:"External fertilisation: fish, frog",h:"बाह्य निषेचन",kind:"point",d:"Outside the body, in water. Many eggs, because many are eaten or washed away."},
+      {id:"r4b",n:"Internal: reptiles, birds, mammals",h:"आंतरिक निषेचन",kind:"point",d:"Inside the female. Fewer eggs, better survival."},
+      {id:"r4c",n:"Larva → adult: butterfly, frog",h:"लार्वा व कायांतरण",kind:"point",d:"Small yolk hatches a feeding larva that later transforms into the adult."},
+      {id:"r4d",n:"Where the embryo grows",h:"भ्रूण का विकास",kind:"point",d:"Reptiles and birds: in a yolk-rich egg. Mammals: inside the mother, then fed on milk."}]},
+    {id:"r5",n:"Reproduction in humans",s:"5 · Humans",h:"मानव जनन",kind:"section",topic:"human",kids:[
+      {id:"r5a",n:"Male reproductive system",h:"नर जनन तंत्र",kind:"section",topic:"human",kids:[
+        {id:"r5b",n:"Testes in scrotum: sperm + hormone",h:"वृषण",kind:"point",d:"The scrotum keeps testes slightly cooler than body temperature, needed to make sperm."},
+        {id:"r5c",n:"Vas deferens → urethra",h:"शुक्रवाहिनी → मूत्रमार्ग",kind:"point",d:"Seminal vesicles and prostate add fluid that nourishes sperm and helps them move."}]},
+      {id:"r5d",n:"Female reproductive system",h:"मादा जनन तंत्र",kind:"section",topic:"human",kids:[
+        {id:"r5e",n:"Ovaries: eggs + hormones",h:"अंडाशय",kind:"point",d:"From puberty usually one egg is released each month (ovulation)."},
+        {id:"r5f",n:"Oviduct → uterus → cervix → vagina",h:"अंडवाहिनी · गर्भाशय",kind:"point",d:"Fertilisation happens in the oviduct; the baby develops in the uterus."}]},
+      {id:"r5g",n:"Sperm vs egg",h:"शुक्राणु बनाम अंडाणु",kind:"point",d:"Sperm: tiny, millions, no stored food, motile. Egg: large, few, stored food, non-motile."},
+      {id:"r5h",n:"Menstrual cycle (about 28 days)",h:"आर्तव (मासिक) चक्र",kind:"section",kids:[
+        {id:"r5i",n:"Days 1–5 bleeding · 6–14 lining builds",h:"रजोस्राव व परत निर्माण",kind:"point",d:"If the egg is not fertilised (it lasts about a day) the thick lining sheds; period lasts 3–7 days."},
+        {id:"r5j",n:"Around day 14: ovulation",h:"अंडोत्सर्ग",kind:"point",d:"Cycles range 21–35 days, so ovulation is not always day 14."},
+        {id:"r5k",n:"Starts 10–14 yrs, ends about 50",h:"रजोदर्शन · रजोनिवृत्ति",kind:"point",d:"Menstruation is normal and healthy, not a cause for shame. It stops during pregnancy."}]},
+      {id:"r5l",n:"Fertilisation to birth",h:"निषेचन से जन्म",kind:"section",kids:[
+        {id:"r5m",n:"Zygote → embryo → implants",h:"युग्मनज · रोपण",kind:"point",d:"The zygote divides by mitosis while moving to the uterus; implantation starts pregnancy."},
+        {id:"r5n",n:"9 months, 3 trimesters",h:"तीन तिमाही",kind:"point",d:"1st: organs start forming; called foetus from about week 9. 2nd: grows, movements felt. 3rd: rapid growth. Uterine muscles contract at birth."},
+        {id:"r5o",n:"Sex of baby: X or Y from father",h:"लिंग निर्धारण",kind:"point",d:"Mother always gives X. Father's X gives a girl (XX), Y gives a boy (XY)."},
+        {id:"r5p",n:"IVF: fertilisation outside the body",h:"आई.वी.एफ.",kind:"point",d:"Egg and sperm are combined in a laboratory dish; the early embryo is then placed in the uterus."}]}]},
+    {id:"r6",n:"Reproductive health",s:"6 · Health",h:"जनन स्वास्थ्य",kind:"section",topic:"health",kids:[
+      {id:"r6a",n:"Menstrual hygiene",h:"मासिक धर्म स्वच्छता",kind:"point",d:"Change pads every 4–6 hours, wash hands before and after, wrap and bin used products, never flush."},
+      {id:"r6b",n:"Mother and baby care",h:"माँ व शिशु की देखभाल",kind:"point",d:"Balanced diet, check-ups, rest, no smoking or alcohol; breastfeeding and vaccination. Post-partum depression is treatable."},
+      {id:"r6c",n:"STIs: gonorrhoea, syphilis, HIV…",h:"यौन संचारित संक्रमण",kind:"point",d:"Also herpes and genital warts; some are not curable. Condoms reduce spread."},
+      {id:"r6d",n:"Contraception: 4 kinds",h:"गर्भनिरोधन",kind:"section",d:"Prevents unplanned pregnancy; matters for health and for population control.",kids:[
+        {id:"r6e",n:"Barrier: condom, vaginal cover",h:"अवरोधक विधि",kind:"point",d:"Stops sperm reaching the egg."},
+        {id:"r6f",n:"Hormonal: oral pills",h:"गोलियाँ",kind:"point",d:"Change egg release; may have side effects; do not protect against STIs."},
+        {id:"r6g",n:"IUD: Copper-T",h:"कॉपर-टी",kind:"point",d:"Placed in the uterus by a health worker; may irritate it."},
+        {id:"r6h",n:"Surgical: tubes blocked",h:"शल्य विधि",kind:"point",d:"Vas deferens in males or fallopian tubes in females."}]},
+      {id:"r6i",n:"Sex determination is illegal",h:"लिंग जाँच अपराध",kind:"point",d:"Prenatal sex determination is banned in India, to stop sex-selective abortion and protect the sex ratio."},
+      {id:"r6j",n:"India's contributions",h:"भारत का योगदान",kind:"point",d:"P. Maheshwari: test-tube fertilisation in flowering plants. Subhash Mukhopadhyay: India's first test-tube baby, 1978. CDRI Lucknow: a once-a-week non-hormonal pill."}]},
+    {id:"r7",n:"Exam traps — check yourself",s:"7 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
+      {id:"r7a",n:"Pollination is not fertilisation",h:"परागण ≠ निषेचन",kind:"point",d:"Pollination moves pollen to the stigma. Fertilisation is fusion of gametes, and comes after."},
+      {id:"r7b",n:"Zygote does not implant at once",h:"रोपण तुरंत नहीं",kind:"point",d:"It first divides while travelling from the oviduct to the uterus."},
+      {id:"r7c",n:"Next period: count the cycle length",h:"अगली तारीख",kind:"point",d:"28-day cycle, last period 5 March → next about 2 April."},
+      {id:"r7d",n:"Who makes male hormone? Testes",h:"पुरुष हार्मोन",kind:"point",d:"The book's summary also names seminal vesicles and prostate, but the male hormone comes from the testes; those glands add fluid."},
+      {id:"r7e",n:"Why night flowers are white",h:"रात के फूल सफ़ेद",kind:"point",d:"Pale colour and scent are easier for night pollinators to find."}]}
+  ],
+  xlinks:[
+    ["r1b","r2j","clones"],["r1d","r5g","gametes"],["r3e","r7a","order of events"],["r3k","r7a","fertilisation"],
+    ["r5m","r7b","implantation"],["r5j","r5i","cycle"],["r5h","r7c","dates"],["r5b","r7d","hormone"],["r6e","r6c","also stops STIs"],["r4a","r4b","compare"]
+  ],
+  lesson:{},
+  kc:{0:["r1","r1b","r1c"],1:["r2"],2:["r3"],3:["r5"],4:["r6","r6a"],5:["r6d"]},
+  images:{"r2a":["class10/biology/binary_fission"],"r2b":["class10/biology/budding_hydra"],"r2c":["class10/biology/spore_formation"],"r2d":["class10/biology/vegetative_propagation"],"r3a":["class9/biology/flower"],"r5":["class10/biology/reproductive_system"],"r6":["class9/biology/reproductive_health"]},
+  prac:{nodes:["r2b","r2c","r3a"],items:[{act:"lab",n:6,label:"Practical 6 · budding & spore slides"},{act:"lab",n:7,label:"Practical 7 · parts of a flower"}]}
 }}};
 const W=w=>typeof window!=="undefined"?window:globalThis;
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -418,12 +502,12 @@ function infoHtml(m){
     const s=m.stats;
     const simNode=m.flat.find(n=>n.att&&n.att.sim);
     const prac=(m.d.prac&&m.d.prac.items)||[];
-    return `<div class="cm-over"><span class="cm-kicker">COMPLETE NCERT CHAPTER MAP · पूरा अध्याय मानचित्र</span>
+    return `<div class="cm-over"><span class="cm-kicker">${m.d.curated?"CHAPTER MIND MAP · अध्याय मानचित्र":"COMPLETE NCERT CHAPTER MAP · पूरा अध्याय मानचित्र"}</span>
 <b>${esc(m.ch.title)}${m.ch.hi?" · "+esc(m.ch.hi):""}</b>
-<p>Printed Chapter ${m.d.num} · “${esc(m.d.title)}” · ${esc(m.d.pages)} — every section, subsection, activity, figure, table, box and exercise of the chapter, nothing skipped. Select any node for its contents and attachments.</p>
-<div class="cm-stats-list"><span>${s.sections} sections</span><span>${s.activities} activities</span><span>${s.figs} figures</span><span>${s.tables} tables</span><span>${s.exercises} exercises</span><span>${s.boxes} boxes</span><span>${s.nodes} nodes</span></div>
+<p>${m.d.curated?`Printed Chapter ${m.d.num} · “${esc(m.d.title)}” · ${esc(m.d.pages)} — the ideas to learn and revise. Click a topic to open it.</p>`:`Printed Chapter ${m.d.num} · “${esc(m.d.title)}” · ${esc(m.d.pages)} — every section, subsection, activity, figure, table, box and exercise of the chapter, nothing skipped. Select any node for its contents and attachments.</p>
+<div class="cm-stats-list"><span>${s.sections} sections</span><span>${s.activities} activities</span><span>${s.figs} figures</span><span>${s.tables} tables</span><span>${s.exercises} exercises</span><span>${s.boxes} boxes</span><span>${s.nodes} nodes</span></div>`}
 <div class="cm-actions">
-${actBtn("prim","📖 Read source-grounded lesson ("+m.lesson.length+" sections)",'data-cm-act="lessonall"')}
+${m.lesson.length?actBtn("prim","📖 Read source-grounded lesson ("+m.lesson.length+" sections)",'data-cm-act="lessonall"'):""}
 ${prac.map(p=>actBtn("",p.act==="lab"?"🧪 "+esc(p.label):"🌱 "+esc(p.label),p.act==="lab"?`data-cm-act="lab" data-cm-n="${p.n}"`:'data-cm-act="inquiry"')).join("")}
 ${simNode?actBtn("","⚗ "+esc(simNode.att.sim==="apical"?"Root-tip growth simulator":"Simulator · "+simNode.n),'data-cm-act="sim" data-cm-sim="'+esc(simNode.att.sim)+"\""):""}
 </div>
@@ -474,8 +558,8 @@ function render(ch){
   foldAll();
   m.kcTexts=(ch.kc||[]).slice();
   return `<section class="cmap-int" data-cm-chapter="${esc(m.kp)}" aria-label="Complete NCERT chapter mind map">
-<header class="cm-head"><div><b>Complete chapter mind map · पूरा अध्याय</b><small>NCERT printed Chapter ${m.d.num} “${esc(m.d.title)}” · ${esc(m.d.pages)} · every section, activity, figure, table &amp; exercise</small></div>
-<div class="cm-stats">${statsHtml(m)}</div>
+<header class="cm-head"><div><b>${m.d.curated?"Chapter mind map · अध्याय मानचित्र":"Complete chapter mind map · पूरा अध्याय"}</b><small>NCERT printed Chapter ${m.d.num} “${esc(m.d.title)}” · ${esc(m.d.pages)} · ${m.d.curated?"key ideas for learning and revision":"every section, activity, figure, table &amp; exercise"}</small></div>
+<div class="cm-stats">${m.d.curated?`<span>${m.root.length} branches</span><span>${m.stats.nodes} topics</span>`:statsHtml(m)}</div>
 <div class="cm-tools">
 <button type="button" class="cm-fullbtn" data-cm-full="1" aria-pressed="false">⛶ Full screen (पूरी स्क्रीन)</button>
 <button type="button" data-cm-recall="1" aria-pressed="false">Self-test (स्व-परीक्षा)</button>
