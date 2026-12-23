@@ -39,7 +39,7 @@ assert(typeof M.build === "function" && typeof M.render === "function" &&
   typeof M.wire === "function" && typeof M.has === "function" && typeof M.preview === "function",
   "all five exports present");
 assert(M.has("ix2") === true && M.has("nope") === false, "has() on ix2");
-assert(Object.keys(M.DATA.ix).join() === "ix1,ix2,ix3,ix4,ix5", "chapters built so far: ix1-ix5 (one at a time)");
+assert(Object.keys(M.DATA.ix).join() === "ix1,ix2,ix3,ix4,ix5,ix6", "chapters built so far: ix1-ix6 (one at a time)");
 
 // ---------- every chapter: useful concepts only ----------
 for (const [kp, data] of Object.entries(M.DATA.ix)) {

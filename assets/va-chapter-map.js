@@ -367,6 +367,71 @@ ix2:{
   kc:{0:["m1a","m1b"],1:["m1c","m6"],2:["m2"],3:["m4","m5"]},
   images:{},
   prac:{nodes:["m1c","m4","m5"],items:[{act:"lab",n:1,label:"Practical 1 · solution, suspension, colloid"},{act:"lab",n:2,label:"Practical 2 · separation"}]}
+},ix6:{
+  num:8,title:"Journey Inside the Atom",short:"Atom",shortHi:"परमाणु",pages:"pp. 140–161",
+  book:[
+    {id:"a1",n:"Idea of the atom",s:"1 · The idea",h:"परमाणु की अवधारणा",kind:"section",kids:[
+      {id:"a1a",n:"Kanada: parmanu",h:"कणाद का परमाणु",kind:"point",d:"Divide matter repeatedly and you reach an indivisible particle. Recorded in the Vaisesika Sutras."},
+      {id:"a1b",n:"Democritus: atomos",h:"डेमोक्रिटस",kind:"point",d:"Leucippus and Democritus: atomos means indivisible. A thought, not an experiment."},
+      {id:"a1c",n:"Dalton, 1808: first scientific theory",h:"डाल्टन का सिद्धांत",kind:"point",d:"All matter is made of indivisible atoms; atoms of one element are alike. Later shown to be only partly true."}]},
+    {id:"a2",n:"Three subatomic particles",s:"2 · Particles",h:"अवपरमाणुक कण",kind:"section",topic:"atom",kids:[
+      {id:"a2a",n:"Electron: charge −1",h:"इलेक्ट्रॉन",kind:"point",d:"J. J. Thomson, 1897, from cathode rays (cathode to anode). Same in every gas and cathode material; mass negligible."},
+      {id:"a2b",n:"Proton: charge +1",h:"प्रोटॉन",kind:"point",d:"In the nucleus; named by Rutherford. Charge equal and opposite to the electron; far heavier."},
+      {id:"a2c",n:"Neutron: no charge",h:"न्यूट्रॉन",kind:"point",d:"James Chadwick, 1932. Mass nearly equal to a proton; in every nucleus except ordinary hydrogen."},
+      {id:"a2d",n:"Why neutrons are needed",h:"न्यूट्रॉन क्यों",kind:"point",d:"They explain the extra mass (He is 4 times H, not 2) and help hold repelling protons together."},
+      {id:"a2e",n:"Atom is neutral",h:"परमाणु उदासीन है",kind:"point",d:"Number of protons = number of electrons, e.g. sodium has 11 of each."}]},
+    {id:"a3",n:"Models of the atom",s:"3 · Models",h:"परमाणु मॉडल",kind:"section",topic:"models",kids:[
+      {id:"a3a",n:"Thomson: plum pudding",h:"थॉमसन का मॉडल",kind:"point",d:"A sphere of positive charge with electrons spread in it, like seeds in a watermelon. Explains neutrality."},
+      {id:"a3b",n:"Gold foil experiment",h:"स्वर्ण पन्नी प्रयोग",kind:"point",d:"Geiger and Marsden, 1911: most alpha particles passed straight, some deflected sharply, a few bounced back."},
+      {id:"a3c",n:"Rutherford: nuclear model",h:"रदरफोर्ड का मॉडल",kind:"point",d:"Mostly empty space; tiny dense positive nucleus holds most of the mass; electrons revolve around it."},
+      {id:"a3d",n:"Size: atom and nucleus",h:"आकार",kind:"point",d:"Atom about 10⁻¹⁰ m, nucleus about 10⁻¹⁵ m: one lakh times smaller. A pepper grain in a cricket ground."},
+      {id:"a3e",n:"Flaw: atom should collapse",h:"सीमा: स्थायित्व",kind:"point",d:"A revolving electron accelerates, so it should lose energy and spiral into the nucleus."},
+      {id:"a3f",n:"Bohr, 1913: fixed energy shells",h:"बोर का मॉडल",kind:"point",d:"Electrons move in shells K, L, M, N without losing energy. Energy rises away from the nucleus."},
+      {id:"a3g",n:"Jumping between shells",h:"कोश परिवर्तन",kind:"point",d:"An electron absorbs or releases exactly the energy difference between two shells; never stays in between."},
+      {id:"a3h",n:"Today: electron cloud",h:"इलेक्ट्रॉन अभ्र",kind:"point",d:"Bohr is not fully correct. The quantum model gives only regions where an electron is likely to be."}]},
+    {id:"a4",n:"Electrons in shells",s:"4 · Shells",h:"इलेक्ट्रॉनिक विन्यास",kind:"section",topic:"atom",kids:[
+      {id:"a4a",n:"Maximum in a shell: 2n²",h:"अधिकतम क्षमता",kind:"point",d:"Bohr–Bury rule: K = 2, L = 8, M = 18."},
+      {id:"a4b",n:"Outermost shell: at most 8",h:"बाह्यतम कोश",kind:"point",d:"The first shell, when outermost, holds only 2."},
+      {id:"a4c",n:"Fill inner shells first",h:"भरने का क्रम",kind:"point",d:"K, then L, then M. Sodium (11) is 2, 8, 1."},
+      {id:"a4d",n:"Elements 1–9",h:"तत्व 1–9",kind:"point",d:"H 1 · He 2 · Li 2,1 · Be 2,2 · B 2,3 · C 2,4 · N 2,5 · O 2,6 · F 2,7"},
+      {id:"a4e",n:"Elements 10–18",h:"तत्व 10–18",kind:"point",d:"Ne 2,8 · Na 2,8,1 · Mg 2,8,2 · Al 2,8,3 · Si 2,8,4 · P 2,8,5 · S 2,8,6 · Cl 2,8,7 · Ar 2,8,8"}]},
+    {id:"a5",n:"Valency",s:"5 · Valency",h:"संयोजकता",kind:"section",topic:"atom",kids:[
+      {id:"a5a",n:"Valence shell and electrons",h:"संयोजी इलेक्ट्रॉन",kind:"point",d:"The outermost shell with electrons, and the electrons in it."},
+      {id:"a5b",n:"Octet makes an atom stable",h:"अष्टक",kind:"point",d:"8 valence electrons (2 for helium): largely unreactive, valency 0, e.g. Ne, Ar."},
+      {id:"a5c",n:"Valency: lose, gain or share",h:"संयोजकता का नियम",kind:"point",d:"1–4 valence electrons: valency = that number. 5–7: valency = 8 minus it."},
+      {id:"a5d",n:"Na 1 · O 2 · C 4",h:"उदाहरण",kind:"point",d:"Na 2,8,1 loses 1; O 2,6 gains 2; C 2,4 shares 4."},
+      {id:"a5e",n:"From a formula",h:"सूत्र से",kind:"point",d:"Count H or Cl joined: O in H₂O is 2, N in NH₃ is 3, Mg in MgCl₂ is 2."}]},
+    {id:"a6",n:"Symbols of elements",s:"6 · Symbols",h:"तत्वों के प्रतीक",kind:"section",kids:[
+      {id:"a6a",n:"IUPAC writing rule",h:"लिखने का नियम",kind:"point",d:"First letter capital, second small: Al, Co (CO is carbon monoxide), Cl, Zn."},
+      {id:"a6b",n:"Latin and other names",h:"लैटिन नाम",kind:"point",d:"Na natrium · K kalium · Fe ferrum · Cu cuprum · Ag argentum · Au aurum · Pb plumbum · Hg hydrargyros · W wolfram"},
+      {id:"a6c",n:"From Dalton to Berzelius",h:"प्रतीकों का इतिहास",kind:"point",d:"Dalton used picture symbols (1803); Berzelius proposed letters from Latin names (1813)."}]},
+    {id:"a7",n:"Atomic number and mass number",s:"7 · Z and A",h:"परमाणु व द्रव्यमान संख्या",kind:"section",topic:"atom",kids:[
+      {id:"a7a",n:"Atomic number Z = protons",h:"परमाणु संख्या",kind:"point",d:"Z decides which element it is."},
+      {id:"a7b",n:"Mass number A = p + n",h:"द्रव्यमान संख्या",kind:"point",d:"Protons and neutrons together are nucleons."},
+      {id:"a7c",n:"Notation: A above, Z below",h:"संकेतन",kind:"point",d:"Written left of the symbol: carbon has A = 12 on top, Z = 6 below."},
+      {id:"a7d",n:"Solve: find p, n, e",h:"अभ्यास",kind:"point",d:"Neutrons = A − Z. For Na, A = 23, Z = 11: 11 protons, 11 electrons, 12 neutrons."}]},
+    {id:"a8",n:"Isotopes and isobars",s:"8 · Isotopes",h:"समस्थानिक व समभारिक",kind:"section",topic:"atom",kids:[
+      {id:"a8a",n:"Isotopes: same Z, different A",h:"समस्थानिक",kind:"point",d:"Protium, deuterium, tritium (0, 1, 2 neutrons); C-12, C-13, C-14."},
+      {id:"a8b",n:"Same chemistry, different physics",h:"गुणधर्म",kind:"point",d:"Same electrons, so same chemical properties; mass, melting and boiling points differ."},
+      {id:"a8c",n:"Average atomic mass",h:"औसत परमाणु द्रव्यमान",kind:"point",d:"Weighted by abundance. Cl: 35 × 75% + 37 × 25% = 35.5 u. No single atom weighs 35.5 u."},
+      {id:"a8d",n:"Uses of isotopes",h:"उपयोग",kind:"point",d:"U-235: reactor fuel · Co-60: cancer treatment · I-131: goitre and thyroid cancer · C-14: dating fossils."},
+      {id:"a8e",n:"Isobars: same A, different Z",h:"समभारिक",kind:"point",d:"Argon (18), potassium (19) and calcium (20), each with mass number 40."}]},
+    {id:"a9",n:"India and atomic science",s:"9 · India",h:"भारत का योगदान",kind:"section",kids:[
+      {id:"a9a",n:"Homi J. Bhabha",h:"होमी भाभा",kind:"point",d:"Father of the Indian nuclear programme; founded TIFR and BARC for peaceful use of atomic energy."},
+      {id:"a9b",n:"BARC neutron scattering",h:"बार्क अनुसंधान",kind:"point",d:"Reactors such as Dhruva help study superconductors, battery materials and drug molecules."}]},
+    {id:"a10",n:"Exam traps — check yourself",s:"10 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
+      {id:"a10a",n:"Gold foil did not find neutrons",h:"न्यूट्रॉन नहीं खोजे",kind:"point",d:"It showed the nucleus. Chadwick found the neutron 21 years later."},
+      {id:"a10b",n:"Mass number is not atomic mass",h:"A ≠ परमाणु द्रव्यमान",kind:"point",d:"A is a whole count of one atom; atomic mass is a weighted average in u."},
+      {id:"a10c",n:"M shell capacity is not octet",h:"18 बनाम 8",kind:"point",d:"M can hold 18, but as the outermost shell it holds at most 8."},
+      {id:"a10d",n:"Helium is stable with 2",h:"हीलियम",kind:"point",d:"Its only shell K is full, so valency is 0."},
+      {id:"a10e",n:"Isotope or isobar?",h:"पहचानें",kind:"point",d:"Same proton number: isotopes. Same mass number: isobars."},
+      {id:"a10f",n:"Electrons do not add to A",h:"इलेक्ट्रॉन का द्रव्यमान",kind:"point",d:"Heavier electrons would change atomic mass, but not Z, A or charge."}]}
+  ],
+  xlinks:[["a1c","a8a","later corrected"],["a3a","a3b","tested by"],["a3b","a3c","conclusion"],["a3e","a3f","solved by"],["a2a","a3a","led to"],["a2c","a10a","not from gold foil"],["a2d","a7b","mass"],["a4d","a5c","gives valency"],["a4b","a10c","common mistake"],["a7b","a10b","compare"],["a8a","a8e","compare"],["a8c","a10b","average"],["a9a","a8d","peaceful use"]],
+  lesson:{},
+  kc:{0:["a1"],1:["a2"],2:["a3"],3:["a4"],4:["a6"],5:["a5"],6:["a7"],7:["a8"]},
+  images:{},
+  prac:{nodes:[],items:[]}
 }}};
 const W=w=>typeof window!=="undefined"?window:globalThis;
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
