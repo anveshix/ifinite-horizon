@@ -233,7 +233,7 @@ ix2:{
 const W=w=>typeof window!=="undefined"?window:globalThis;
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cut=(s,n)=>{s=String(s||"");return s.length>n?s.slice(0,n-1)+"…":s};
-let host=null,model=null,sel=null,zoom=1,folded=new Set(),view="tree",recall=false,shown=new Set();
+let host=null,model=null,sel=null,zoom=1,folded=new Set(),recall=false,shown=new Set();
 
 function has(kp){return !!(DATA.ix&&DATA.ix[kp])}
 function harvest(){
@@ -323,7 +323,7 @@ function build(kp,ch,rt){
       prac:((d.prac&&d.prac.items)||[]).length}};
 }
 function branchColor(i){return ["#2f7d6d","#a95132","#4a67a8","#8a5a9e","#b08a1f","#2c8aa0","#a14d6c","#5f7f2c","#7a6a52","#c0622d","#54877e","#8a6d3b","#6b5b95","#3e7cb1"][i%14]}
-const COLX=[14,220,500,830],COLW=[176,252,300,300];
+const COLX=[190,410,700,1030],COLW=[176,252,300,300];
 function layout(root){
   let y=16;const pos={},order=[];
   const rowH=d=>d===1?60:d===2?56:44;
@@ -350,7 +350,9 @@ function layout(root){
     });
   };
   place(root,0,0);
-  const H=Math.max(y+20,160),Wd=COLX[3]+COLW[3]+40;
+  const H=Math.max(y+20,160);
+  /* canvas only as wide as the deepest open column */
+  const Wd=Math.max(...order.map(p=>p.x+p.w))+30;
   return {pos,order,H,W:Wd};
 }
 function edgePath(x1,y1,x2,y2,bend){const mx=(x1+x2)/2;return `M${x1} ${y1} C ${mx+(bend||0)} ${y1}, ${mx+(bend||0)} ${y2}, ${x2} ${y2}`}
@@ -361,62 +363,25 @@ function svgNode(p,extra){
     if(att.has3d)badges.push("🎲");if(att.sim)badges.push("⚗");if(att.prac&&att.prac.length)badges.push("🧪")}
   const kidsHidden=n.kids&&n.kids.length&&folded.has(n.id);
   const kidsShown=n.kids&&n.kids.length&&!folded.has(n.id);
-  const meta=p.depth===1&&n.kids?`${n.kids?n.kids.length:0} items${kidsHidden?" ⊕":kidsShown?" •":""}`
-    :p.depth===2&&n.kids?`${n.kids.length} ${kidsHidden?"⊕":"•"}`:"";
+  const meta=n.kids&&n.kids.length?`${n.kids.length} ${kidsHidden?"▸":"▾"}`:"";
   const sub=n.h||(p.depth<=1?(n.kind==="section"||n.kind==="box"?kindTag(n.kind):""):"");
   return `<g class="cm-nd cm-d${p.depth}${shown.has(n.id)?" shown":""}${sel===n.id?" sel":""}${extra&&extra.near?" near":""}${extra&&extra.dim?" dim":""}" data-cm-node="${esc(n.id)}" tabindex="0" role="button" aria-label="${recall&&p.depth>0&&!shown.has(n.id)?"Hidden topic, select to reveal":esc(n.n)}">
 <rect x="${p.x}" y="${p.y-p.h/2}" width="${p.w}" height="${p.h}" rx="12"/>
 <rect class="cm-stripe" x="${p.x}" y="${p.y-p.h/2}" width="6" height="${p.h}" rx="3" fill="${p.color}"/>
 <text class="cm-t" x="${p.x+14}" y="${p.y+(sub?-1:5)}">${esc(p.depth===0?cut(n.s||n.n,22):cut(n.n,p.depth===3?58:p.depth===2?44:36))}</text>
 ${sub?`<text class="cm-s" x="${p.x+14}" y="${p.y+16}">${esc(sub)}</text>`:""}
-${badges.length?`<text class="cm-b" x="${p.x+p.w-10}" y="${p.depth===0?p.y-p.h/2-3:p.y-8}" text-anchor="end">${esc(badges.join(" "))}</text>`:""}
+${badges.length?`<text class="cm-b" x="${p.x+p.w-10}" y="${p.y-8}" text-anchor="end">${esc(badges.join(" "))}</text>`:""}
 ${meta?`<text class="cm-m" x="${p.x+p.w-10}" y="${p.y+(sub?17:5)}" text-anchor="end">${esc(meta)}</text>`:""}
 </g>`;
 }
 function kindTag(k){return ({section:"SECTION ·खंड",box:"BOX · बॉक्स",activity:"ACTIVITY",figure:"FIGURE",table:"TABLE",exercise:"EXERCISE",point:"KEY POINT"})[k]||""}
-/* Radial "wheel" view: chapter at the centre, sections on ring 1, their topics on ring 2.
-   Deeper leaves stay in the tree view and the inspector. */
-function radialLayout(root){
-  const leaves=n=>Math.max(4,(n.kids||[]).length); /* floor keeps small branches from colliding */
-  const total=root.reduce((a,n)=>a+leaves(n)+.8,0),step=Math.PI*2/total;
-  const R1=265,R2=455,size=1500,c=size/2,out=[];
-  const at=(r,a)=>({x:c+r*Math.cos(a),y:c+r*Math.sin(a)});
-  let a=-Math.PI/2;
-  root.forEach((n,i)=>{
-    const span=(leaves(n)+.8)*step,mid=a+span/2,color=branchColor(i),p=Object.assign(at(i%2?R1+55:R1-35,mid),{node:n,depth:1,a:mid,color});
-    out.push(p);
-    (n.kids||[]).forEach((k,j)=>{const b=a+(j+.9)*step;out.push(Object.assign(at(R2,b),{node:k,depth:2,a:b,color,from:p}))});
-    a+=span;
-  });
-  return {out,size,c};
-}
-function radialHtml(m){
-  const L=radialLayout(m.root),c=L.c;
-  const near=new Set();
-  if(sel)m.xlinks.forEach(l=>{if(l[0]===sel)near.add(l[1]);if(l[1]===sel)near.add(l[0])});
-  const cls=(n,d)=>`cm-nd cm-r${d}${shown.has(n.id)?" shown":""}${sel===n.id?" sel":""}${near.has(n.id)?" near":""}`;
-  const attrs=(n,d)=>`class="${cls(n,d)}" data-cm-node="${esc(n.id)}" tabindex="0" role="button" aria-label="${recall&&d>1&&!shown.has(n.id)?"Hidden topic, select to reveal":esc(n.n)}"`;
-  let e="",g="";
-  L.out.forEach(p=>{
-    const n=p.node,f=p.from||{x:c,y:c},k=p.depth===1?.5:.62;
-    const cx=c+(p.x-c)*k,cy=c+(p.y-c)*k;
-    e+=`<path d="M${f.x.toFixed(1)} ${f.y.toFixed(1)} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${p.x.toFixed(1)} ${p.y.toFixed(1)}" stroke="${p.color}" stroke-width="${p.depth===1?5:2}" stroke-opacity="${p.depth===1?.55:.45}" fill="none"/>`;
-    if(p.depth===1){
-      g+=`<g ${attrs(n,1)}><rect x="${(p.x-72).toFixed(1)}" y="${(p.y-21).toFixed(1)}" width="144" height="42" rx="21" style="fill:${p.color}"/><text class="cm-t" x="${p.x.toFixed(1)}" y="${(p.y+(n.h?-2:5)).toFixed(1)}" text-anchor="middle">${esc(cut(n.s||n.n,19))}</text>${n.h?`<text class="cm-s" x="${p.x.toFixed(1)}" y="${(p.y+13).toFixed(1)}" text-anchor="middle">${esc(cut(n.h,22))}</text>`:""}</g>`;
-    }else{
-      const deg=p.a*180/Math.PI,flip=Math.cos(p.a)<0;
-      g+=`<g ${attrs(n,2)} transform="translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${(flip?deg+180:deg).toFixed(2)})"><circle r="5" fill="${p.color}"/><text class="cm-t" x="${flip?-11:11}" y="4" text-anchor="${flip?"end":"start"}">${esc(cut(n.n,44))}</text></g>`;
-    }
-  });
-  const title=String(m.ch.title);
-  return `<svg class="cm-svg cm-radial" viewBox="0 0 ${L.size} ${L.size}" width="${Math.round(L.size*.62*zoom)}" height="${Math.round(L.size*.62*zoom)}" role="img" aria-label="Radial chapter mind map: ${esc(title)}">${e}<circle cx="${c}" cy="${c}" r="96" class="cm-hub"/><text class="cm-hub-t" x="${c}" y="${c-4}" text-anchor="middle">${esc(cut(title,16))}</text><text class="cm-hub-s" x="${c}" y="${c+24}" text-anchor="middle">NCERT Ch ${m.d.num}</text>${g}</svg>`;
-}
 function canvasHtml(m,L){
-  if(view==="radial")return radialHtml(m);
   const near=new Set();
   if(sel)m.xlinks.forEach(l=>{if(l[0]===sel)near.add(l[1]);if(l[1]===sel)near.add(l[0])});
   let h=`<svg class="cm-svg" viewBox="0 0 ${L.W} ${L.H}" width="${Math.round(L.W*zoom)}" height="${Math.round(L.H*zoom)}" role="img" aria-label="Complete chapter mind map: ${esc(m.ch.title)}"><title>${esc(m.ch.title)} · complete NCERT chapter map</title>`;
+  const tops=m.root.map(n=>L.pos[n.id]).filter(Boolean),ry=(tops[0].y+tops[tops.length-1].y)/2;
   h+='<g class="cm-edges">';
+  tops.forEach(p=>{h+=`<path d="${edgePath(150,ry,p.x,p.y,0)}" stroke="${p.color==="#233e34"?"#54877e":p.color}" fill="none" stroke-width="2.4" stroke-opacity=".5"/>`});
   m.flat.forEach(n=>{const p=L.pos[n.id];if(!p||!n.parent)return;const pp=L.pos[n.parent];if(!pp)return;
     h+=`<path d="${edgePath(pp.x+pp.w,pp.y,p.x,p.y-p.h/2+8,12)}" stroke="${p.color}" fill="none" stroke-width="1.7" stroke-opacity=".5"/>`});
   h+='</g><g class="cm-x">';
@@ -431,9 +396,9 @@ function canvasHtml(m,L){
   h+='</g><g class="cm-nodes">';
   L.order.forEach(p=>{
     const n=p.node;
-    h+=svgNode(p,{near:near.has(n.id),dim:!!sel&&sel!==n.id&&!near.has(n.id)});
+    h+=svgNode(p,{near:near.has(n.id),dim:false});
   });
-  h+='</g></svg>';
+  h+=`</g><g class="cm-chapter"><rect x="14" y="${ry-32}" width="136" height="64" rx="18"/><text x="82" y="${ry-2}" text-anchor="middle">${esc(cut(m.ch.title,14))}</text>${m.ch.hi?`<text class="cm-s" x="82" y="${ry+18}" text-anchor="middle">${esc(cut(m.ch.hi,18))}</text>`:""}</g></svg>`;
   return h;
 }
 function actBtn(cls,label,attrs){return `<button type="button" class="cm-a ${cls||""}" ${attrs}>${label}</button>`}
@@ -451,7 +416,7 @@ ${actBtn("prim","📖 Read source-grounded lesson ("+m.lesson.length+" sections)
 ${prac.map(p=>actBtn("",p.act==="lab"?"🧪 "+esc(p.label):"🌱 "+esc(p.label),p.act==="lab"?`data-cm-act="lab" data-cm-n="${p.n}"`:'data-cm-act="inquiry"')).join("")}
 ${simNode?actBtn("","⚗ "+esc(simNode.att.sim==="apical"?"Root-tip growth simulator":"Simulator · "+simNode.n),'data-cm-act="sim" data-cm-sim="'+esc(simNode.att.sim)+"\""):""}
 </div>
-<div class="cm-legend"><span>📖 lesson</span><span>📷 image</span><span>🎲 3D</span><span>⚗ simulator</span><span>🧪 practical</span><span>⊕ fold / • unfold</span></div></div>`;
+<div class="cm-legend"><span>📖 lesson</span><span>📷 image</span><span>🎲 3D</span><span>⚗ simulator</span><span>🧪 practical</span><span>▸ click to open · ▾ click to close</span></div></div>`;
   }
   const n=m.flat.find(x=>x.id===sel);
   if(!n)return "";
@@ -488,19 +453,20 @@ function bodyHtml(m){
 }
 function statsHtml(m){const s=m.stats;
   return `<span>${s.sections} sections</span><span>${s.activities} acts</span><span>Fig ${s.figs}</span><span>Tbl ${s.tables}</span><span>Q ${s.exercises}</span><span>📷 ${s.images}</span><span>📖 ${s.lessons}</span>${s.sims?`<span>⚗ ${s.sims}</span>`:""}`;}
+function foldAll(){folded=new Set(model.flat.filter(n=>n.kids&&n.kids.length).map(n=>n.id))}
 function render(ch){
   if(!ch||!has(ch.kp))return "";
   model=build(ch.kp,ch,null);
   if(!model)return "";
-  sel=null;zoom=1;folded=new Set();view="tree";recall=false;shown=new Set();
+  sel=null;zoom=1;folded=new Set();recall=false;shown=new Set();
   const m=model;
+  foldAll();
   m.kcTexts=(ch.kc||[]).slice();
   return `<section class="cmap-int" data-cm-chapter="${esc(m.kp)}" aria-label="Complete NCERT chapter mind map">
 <header class="cm-head"><div><b>Complete chapter mind map · पूरा अध्याय</b><small>NCERT printed Chapter ${m.d.num} “${esc(m.d.title)}” · ${esc(m.d.pages)} · every section, activity, figure, table &amp; exercise</small></div>
 <div class="cm-stats">${statsHtml(m)}</div>
 <div class="cm-tools">
 <button type="button" class="cm-fullbtn" data-cm-full="1" aria-pressed="false">⛶ Full screen (पूरी स्क्रीन)</button>
-<button type="button" data-cm-view="radial" aria-pressed="false">Wheel view (चक्र)</button>
 <button type="button" data-cm-recall="1" aria-pressed="false">Self-test (स्व-परीक्षा)</button>
 <button type="button" data-cm-toggle="all">Expand all</button>
 <button type="button" data-cm-toggle="none">Fold all</button>
@@ -552,36 +518,41 @@ function runAction(el){
   else if(a==="lab"&&typeof openLab==="function")openLab(/^\d+$/.test(el.dataset.cmN)?+el.dataset.cmN:el.dataset.cmN);
   else if(a==="inquiry"&&typeof openTissueInquiry==="function")openTissueInquiry();
 }
-function centre(){const c=host&&host.querySelector(".cm-canvas");if(c&&view==="radial"){c.scrollLeft=(c.scrollWidth-c.clientWidth)/2;c.scrollTop=(c.scrollHeight-c.clientHeight)/2}}
 /* Full screen: the side panel is too narrow for the map, so lift it to <body> and put it back on exit. */
 let slot=null;
 function setFull(on){
   if(!host||typeof document==="undefined"||on===!!slot)return;
-  if(on){slot=document.createComment("cm");host.parentNode.insertBefore(slot,host);document.body.appendChild(host);view="radial";zoom=1}
-  else{if(slot.parentNode){slot.parentNode.insertBefore(host,slot);slot.remove()}else host.remove();slot=null;view="tree";zoom=1}
+  if(on){slot=document.createComment("cm");host.parentNode.insertBefore(slot,host);document.body.appendChild(host)}
+  else{if(slot.parentNode){slot.parentNode.insertBefore(host,slot);slot.remove()}else host.remove();slot=null}
   host.classList.toggle("cm-full",on);
   const b=host.querySelector("[data-cm-full]");if(b){b.setAttribute("aria-pressed",String(on));b.textContent=on?"✕ Close (बंद करें)":"⛶ Full screen (पूरी स्क्रीन)"}
-  const v=host.querySelector("[data-cm-view]");if(v)v.setAttribute("aria-pressed",String(view==="radial"));
-  paint();centre();if(b)b.focus();
+  paint();if(b)b.focus();
 }
 if(typeof window!=="undefined"&&window.addEventListener){
   window.addEventListener("hashchange",()=>setFull(false));
   window.addEventListener("keydown",e=>{if(slot&&e.key==="Escape"){e.preventDefault();e.stopImmediatePropagation();setFull(false)}},true);
 }
+/* Bring the clicked topic (and the column it just opened) into view. */
+function reveal(id){
+  const box=host&&host.querySelector(".cm-canvas");if(!box||!model)return;
+  const p=layout(model.root).pos[id];if(!p)return;
+  box.scrollLeft=Math.max(0,(p.x-14)*zoom);box.scrollTop=Math.max(0,p.y*zoom-box.clientHeight/2);
+}
+/* Click on the tree: open or close the topic, and show its details. */
+function tapNode(id){
+  const n=model.flat.find(x=>x.id===id);if(!n)return;
+  const has=!!(n.kids&&n.kids.length),hiddenWord=recall&&n.depth>0&&!shown.has(id);
+  shown.add(id);sel=id;
+  if(has&&!hiddenWord){if(folded.has(id))folded.delete(id);else folded.add(id)}
+  paint();reveal(id);
+}
 function selectNode(id){
-  if(recall&&!shown.has(id)){shown.add(id);sel=id;paint();return}
-  if(sel===id){sel=null;const n=model.flat.find(x=>x.id===id);if(n&&n.kids&&n.kids.length)folded.add(id);}
-  else{
-    sel=id;
-    const n=model.flat.find(x=>x.id===id);
-    if(n){
-      // unfold ancestors so the selection is visible
-      let p=n.parent;
-      while(p){folded.delete(p);const pn=model.flat.find(x=>x.id===p);p=pn?pn.parent:null}
-      if(n.kids&&n.kids.length&&folded.has(id))folded.delete(id);
-    }
-  }
-  paint();
+  const n=model.flat.find(x=>x.id===id);if(!n)return;
+  sel=id;shown.add(id);
+  let p=n.parent;
+  while(p){folded.delete(p);const pn=model.flat.find(x=>x.id===p);p=pn?pn.parent:null}
+  folded.delete(id);
+  paint();reveal(id);
 }
 function wire(scope){
   if(!scope||!scope.querySelector)return;
@@ -591,17 +562,13 @@ function wire(scope){
   root.dataset.cmWired="1";host=root;
   root.addEventListener("click",e=>{
     if(e.target.closest("[data-cm-full]")){setFull(!slot);return}
-    const vb=e.target.closest("[data-cm-view]");
-    if(vb){view=view==="radial"?"tree":"radial";zoom=1;vb.setAttribute("aria-pressed",String(view==="radial"));paint();centre();return}
     const rc=e.target.closest("[data-cm-recall]");
     if(rc){recall=!recall;sel=null;shown=new Set();rc.setAttribute("aria-pressed",String(recall));paint();return}
     const zoomBtn=e.target.closest("[data-cm-zoom]");
-    if(zoomBtn){const z=zoomBtn.dataset.cmZoom,box=root.querySelector(".cm-canvas");
-      const fit=view==="radial"&&box&&box.clientWidth?Math.min(1,Math.min(box.clientWidth,box.clientHeight)/(1500*.62)*.97):1;
-      zoom=z==="in"?Math.min(2.2,zoom+.2):z==="out"?Math.max(.4,zoom-.2):fit;paint();if(z==="fit")centre();return}
+    if(zoomBtn){const z=zoomBtn.dataset.cmZoom;zoom=z==="in"?Math.min(2.2,zoom+.2):z==="out"?Math.max(.4,zoom-.2):1;paint();return}
     const tog=e.target.closest("[data-cm-toggle]");
     if(tog){
-      if(tog.dataset.cmToggle==="none"){folded=new Set(model.flat.filter(n=>n.kids&&n.kids.length).map(n=>n.id))}
+      if(tog.dataset.cmToggle==="none")foldAll()
       else folded=new Set();
       paint();return}
     const jump=e.target.closest("[data-cm-jump]");
@@ -612,7 +579,7 @@ function wire(scope){
     const act=e.target.closest("[data-cm-act]");
     if(act){runAction(act);return}
     const nd=e.target.closest("[data-cm-node]");
-    if(nd){selectNode(nd.dataset.cmNode)}
+    if(nd){tapNode(nd.dataset.cmNode)}
   });
   root.addEventListener("keydown",e=>{
     if(e.key!=="Enter"&&e.key!==" ")return;

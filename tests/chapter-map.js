@@ -98,7 +98,8 @@ assert(byId("b5").att.has3d, "joints node → 3D view");
 // ---------- render ----------
 const html = M.render(ch);
 assert(html.length > 10000, "render output substantial (" + html.length + ")");
-assert((html.match(/data-cm-node=/g) || []).length === m.flat.length, "every node rendered once");
+assert((html.match(/data-cm-node=/g) || []).length === d.book.length, "opens collapsed: only main sections shown");
+assert(!/data-cm-view|cm-radial/.test(html), "horizontal tree only, no wheel view");
 assert(/19 sections/.test(html) && /Fig 25/.test(html) && /Q 15/.test(html), "stats header shows chapter totals");
 assert(/data-cm-toggle="all"/.test(html) && /data-cm-toggle="none"/.test(html), "Expand all / Fold all controls");
 assert(/data-cm-zoom="fit"/.test(html), "fit control");
@@ -149,10 +150,15 @@ const s1 = m1.stats;
 assert(s1.sections === 10 && s1.activities === 5 && s1.figs === 22 && s1.tables === 2 && s1.exercises === 16,
   "ix1 totals 10 sections / 5 activities / 22 figures / 2 tables / Q1-16: " + [s1.sections, s1.activities, s1.figs, s1.tables, s1.exercises]);
 const html1 = M.render(ch1);
-assert((html1.match(/data-cm-node=/g) || []).length === m1.flat.length, "ix1 every node rendered once");
+assert((html1.match(/data-cm-node=/g) || []).length === d1.book.length, "ix1 opens collapsed");
 assert(/Chapter 2 “Cell/.test(html1) && !/Tissues in Action/.test(html1), "ix1 header names its own chapter");
-assert(/data-cm-view="radial"/.test(html1) && /data-cm-recall/.test(html1), "wheel view and self-test controls");
+assert(/data-cm-recall/.test(html1) && /data-cm-full/.test(html1), "self-test and full screen controls");
 assert(/cm-detail/.test(M.preview("ix1", ch1, "c21f")), "ix1 inspector shows the node explanation");
+
+// wire() runs on every chapter open; a missing helper here breaks the whole syllabus panel
+const stub = { dataset: {}, addEventListener: () => 0 };
+M.wire({ querySelector: () => stub });
+assert(stub.dataset.cmWired === "1", "wire() completes without throwing");
 
 console.log("Chapter map Ch1 OK · " + m1.flat.length + " nodes");
 console.log("Chapter map OK · Ch2 exemplar: " + s.sections + " sections, " + s.activities +
