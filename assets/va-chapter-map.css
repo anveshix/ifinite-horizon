@@ -11,7 +11,7 @@
 .cm-tools button:hover,.cm-tools button:focus-visible{border-color:#2f7d6d;color:#1d5b4f}
 .cm-body{display:grid;grid-template-columns:minmax(0,1fr) 296px;gap:10px;margin-top:9px}
 .cm-canvas{overflow:auto;border:1px solid #e2eae5;border-radius:11px;background:#fffdf9;padding:6px;min-height:320px;max-height:560px}
-.cm-svg{display:block;margin:0 auto}
+.cm-svg{display:block;margin:0}
 .cm-nd{cursor:pointer}
 .cm-nd rect:first-child{fill:#fffefb;stroke-width:1.4;stroke:#b9c7bf}
 .cm-nd .cm-t{font-size:13px;font-weight:650;fill:#1b2a24}
@@ -67,3 +67,19 @@
 .cm-pick .cm-a.ghost{font-size:.76em;padding:5px 8px}
 .cm-pick>div.cm-actions{gap:4px}
 @media (max-width:900px){.cm-body{grid-template-columns:1fr}.cm-info,.cm-canvas{max-height:none}}
+.cm-info small[lang=hi]{margin-top:2px}
+.cm-detail{background:#f6f8f7;border-left:3px solid #2f7d6d;border-radius:6px;padding:7px 9px}
+.cm-tools button[aria-pressed=true]{background:#2f7d6d;border-color:#26665a;color:#fff}
+.cm-recall .cm-d1:not(.shown) text,.cm-recall .cm-d2:not(.shown) text,.cm-recall .cm-d3:not(.shown) text{filter:blur(5px)}
+.cmap-int{container-type:inline-size}
+@container (max-width:700px){.cm-body{grid-template-columns:1fr}.cm-info{min-height:0;max-height:340px}}
+.cm-fullbtn{background:#233e34!important;color:#fff!important;border-color:#233e34!important}
+.cmap-int.cm-full{position:fixed;inset:0;z-index:1000;margin:0;border-radius:0;display:flex;flex-direction:column;overflow:auto}
+.cm-full .cm-body{flex:1;min-height:0}
+.cm-full .cm-canvas,.cm-full .cm-info{max-height:none;min-height:0}
+@media (max-width:700px){.cm-full .cm-body{display:block}.cm-full .cm-canvas{height:62vh;margin-bottom:8px}}
+.cm-chapter rect{fill:#233e34;stroke:#e7b45a;stroke-width:4}
+.cm-chapter text{fill:#f4fbf7;font-size:17px;font-weight:700}
+.cm-chapter .cm-s{fill:#bcd6cb;font-size:11px;font-weight:500}
+/* selected main section keeps its dark fill, or its white title disappears */
+.cm-nd.cm-d0.sel rect:first-child{fill:#233e34;stroke:#e7884a;stroke-width:3.5}

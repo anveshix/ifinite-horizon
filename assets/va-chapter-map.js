@@ -7,7 +7,125 @@
    ("Tissues in Action", pp. 28–47) — see docs/ch2-ncert-inventory.md. */
 (function(root,factory){const api=factory();if(typeof module==="object"&&module.exports)module.exports=api;if(root)root.VA_CHAPTER_MAPS=api})(typeof globalThis!=="undefined"?globalThis:this,function(){
 "use strict";
-const DATA={ix:{ix2:{
+const DATA={ix:{ix1:{
+  num:2,title:"Cell: The Building Block of Life",pages:"pp. 8–27",
+  lessonClass:"cell-lesson",sectionsClass:"cell-section",lessonGlobal:"VA_CELL_CONTENT",
+  book:[
+    {id:"c0",n:"Chapter opener (p.8)",h:"अध्याय परिचय",kind:"box",kids:[
+      {id:"c0a",n:"Think It Over · 4 big questions",h:"सोचिए",kind:"box",d:"Where does a cell come from? How did technology open the world beyond the naked eye? How is the cell the structural and functional unit of life? How does a cell multiply?"},
+      {id:"c0b",n:"Life's origin: Puga Valley hot springs",h:"जीवन की उत्पत्ति",kind:"point",d:"Ladakh's near-boiling springs resemble early Earth (about 3.5 billion years ago). Heat-loving unicellular bacteria (thermophiles) live there. Birbal Sahni Institute scientists found rapid calcium carbonate deposits that may have protected early molecules and helped form the first membrane."},
+      {id:"c0c",n:"Unicellular vs multicellular",h:"एककोशिकीय व बहुकोशिकीय",kind:"point",d:"Bacteria and yeast are one cell. Plants, fish, birds and humans are millions of cells working together."},
+      {id:"c0d",n:"Cell → tissue → organ → organ system",h:"संगठन के स्तर",kind:"point",d:"Example: nasal pores, nasal cavity, trachea and lungs form the respiratory system. The cell remains the basic unit."}]},
+    {id:"c1",n:"2.1 How to Study Cells? (pp.9–11)",s:"2.1 Studying cells",h:"कोशिका का अध्ययन",kind:"section",topic:"microscope",kids:[
+      {id:"c1a",n:"Limit of resolution of eye = 0.1 mm",h:"विभेदन सीमा",kind:"point",topic:"scale",d:"Seen from about 25 cm (near point), two points closer than 0.1 mm look like one."},
+      {id:"c1b",n:"Size scale: atom → rocket · Fig 2.1",h:"आकार का पैमाना",kind:"figure",topic:"scale",d:"Atoms ~0.1 nm · ribosomes ~10s of nm · most bacteria ~1 µm · plant and animal cells 10–100 µm · fish egg ~1 mm."},
+      {id:"c1c",n:"Robert Hooke, 1665 — cork 'cells'",h:"रॉबर्ट हुक",kind:"point",topic:"discovery",d:"His self-designed microscope (about 200–300×) showed small box-like compartments in cork; he named them cells."},
+      {id:"c1d",n:"Light microscope parts · Fig 2.2",h:"प्रकाश सूक्ष्मदर्शी",kind:"figure",d:"Eyepiece, body tube, coarse and fine adjustment knobs, objective lens, stage, mirror, handle, base. Total magnification = eyepiece × objective (10× × 10× = 100×)."},
+      {id:"c1e",n:"Electron microscope · Fig 2.3, Fig 2.4",h:"इलेक्ट्रॉन सूक्ष्मदर्शी",kind:"figure",d:"Uses an electron beam instead of light to show nanometre detail. Fig 2.4: Colocasia leaf stomata under a scanning electron microscope."},
+      {id:"c1f",n:"Activity 2.1 · estimate cell size",h:"कोशिका का आकार आँकना",kind:"activity",topic:"scale",d:"Cell size = field diameter (µm) ÷ number of cells across it. 1 mm = 1000 µm, so 5000 µm ÷ 25 cells = 200 µm."},
+      {id:"c1g",n:"Resolution · contrast · magnification",h:"विभेदन · विपर्यास · आवर्धन",kind:"point",topic:"scale",d:"The three features whose improvement made microscopes powerful. Resolution = clarity; contrast = difference in brightness between parts."}]},
+    {id:"c2",n:"2.2 Structure of a Cell (pp.11–14)",s:"2.2 Cell boundary",h:"कोशिका की संरचना",kind:"section",kids:[
+      {id:"c21",n:"2.2.1 Cell (plasma) membrane",h:"कोशिका झिल्ली",kind:"section",topic:"osmosis",kids:[
+        {id:"c21a",n:"Thin, selectively permeable boundary",h:"वर्णात्मक पारगम्य",kind:"point",d:"Every cell has it. It defines the cell, protects its contents and lets only some substances through."},
+        {id:"c21b",n:"Activity 2.2 · potato osmosis · Fig 2.5",h:"आलू परासरण प्रयोग",kind:"activity",d:"In plain water the potato piece swells and gains weight; in 20% salt or sugar solution it shrinks and loses weight."},
+        {id:"c21c",n:"Diffusion: high → low concentration",h:"विसरण",kind:"point",d:"Net movement of particles down a concentration gradient; needs no membrane."},
+        {id:"c21d",n:"Osmosis: water across a membrane",h:"परासरण",kind:"point",d:"Diffusion of water through a selectively permeable membrane, from dilute to concentrated solution. Roots take in soil water this way."},
+        {id:"c21e",n:"Isotonic · hypo · hyper · Fig 2.6",h:"समपरासारी · अल्प · अति",kind:"figure",d:"Isotonic: same outside and inside, no net change. Hypotonic (less solute outside): water enters, cell swells. Hypertonic (more solute outside): water leaves, cell shrinks."},
+        {id:"c21f",n:"Fluid-mosaic model · Fig 2.7",h:"तरल-मोज़ेक मॉडल",kind:"figure",d:"7–10 nm thick. Lipid bilayer (water-loving heads out, water-repelling tails in) with embedded gatekeeper proteins. Molecules move (fluid); arrangement is tile-like (mosaic)."}]},
+      {id:"c22",n:"2.2.2 Cell wall",h:"कोशिका भित्ति",kind:"section",topic:"osmosis",kids:[
+        {id:"c22a",n:"Activity 2.3 · onion & cheek · Fig 2.8",h:"प्याज व गाल कोशिकाएँ",kind:"activity",d:"Safranin for onion / Rhoeo peel, methylene blue for cheek cells. Plant cells are box-shaped and regular; cheek cells irregular."},
+        {id:"c22b",n:"20% sugar: plasmolysis · Fig 2.9",h:"जीवद्रव्यकुंचन",kind:"figure",d:"Plant cell keeps its outline while the membrane and contents shrink away from the wall (the term plasmolysis is extra to this text). The cheek cell, with no wall, shrinks."},
+        {id:"c22c",n:"Rigid yet permeable; made of cellulose",h:"सेल्युलोज़",kind:"point",d:"Withstands wind and rain, keeps plants upright, lets water and dissolved minerals pass. Dietary cellulose is roughage."},
+        {id:"c22d",n:"Also in fungi and bacteria",h:"कवक व जीवाणु",kind:"point",d:"Animal cells have no wall, so they can change shape."},
+        {id:"c22e",n:"Pause and Ponder 1–3",h:"रुकिए, सोचिए",kind:"box",d:"Why fixed plants need a wall; a plant cell with a flexible wall; why potato pieces must be equal in size and weighed first."}]}]},
+    {id:"c3",n:"2.3 The Cell Interior (p.15)",s:"2.3 Cell interior",h:"कोशिका का भीतरी भाग",kind:"section",topic:"cell",kids:[
+      {id:"c3a",n:"3 basics: membrane · cytoplasm · nucleus",h:"तीन मूल भाग",kind:"point",d:"Cytoplasm is the jelly-like substance holding organelles."},
+      {id:"c3b",n:"Activity 2.4 · Table 2.1 · Fig 2.10",h:"तीन कोशिकाओं की तुलना",kind:"activity",d:"Compare bacterial, plant and animal cells: membrane, wall, cytoplasm, nucleus or nucleoid, membrane-bound organelles."},
+      {id:"c3c",n:"Prokaryotic cell: 1–10 µm, nucleoid",h:"प्रोकैरियोटिक",kind:"point",d:"No membrane-bound nucleus or organelles; usually unicellular. DNA is a single circular molecule in the nucleoid."},
+      {id:"c3d",n:"Eukaryotic cell: 10–100 µm · Table 2.2",h:"यूकैरियोटिक",kind:"table",d:"Membrane-bound nucleus and organelles; unicellular or multicellular."},
+      {id:"c3e",n:"Cytoskeleton & cell inclusions",h:"कोशिका कंकाल",kind:"box",d:"Fibres give shape, movement and internal transport. Inclusions: starch, calcium oxalate or silica crystals."},
+      {id:"c3f",n:"Acellular: virus · viroid · prion",h:"अकोशिकीय",kind:"box",d:"Virus = genetic material + protein coat. Viroid = genetic material, no coat. Prion = misfolded protein, no genetic material."}]},
+    {id:"c4",n:"2.3.1 Organelles (pp.16–20)",s:"2.3.1 Organelles",h:"कोशिकांग",kind:"section",topic:"organelles",kids:[
+      {id:"c41",n:"Nucleus — coded instructions · Fig 2.11",h:"केन्द्रक",kind:"section",kids:[
+        {id:"c41a",n:"Double membrane with nuclear pores",h:"केन्द्रक झिल्ली",kind:"point",d:"Pores allow exchange between nucleus and cytoplasm."},
+        {id:"c41b",n:"Nucleolus makes ribosomal subunits",h:"केन्द्रिका",kind:"point",d:"One large and one small subunit join in the cytoplasm to make a ribosome."},
+        {id:"c41c",n:"Chromatin → chromosomes → DNA · Fig 2.12",h:"क्रोमैटिन · गुणसूत्र",kind:"figure",d:"Chromatin threads condense into chromosomes before division. Chromosomes = DNA + proteins. Genes are functional segments of DNA."},
+        {id:"c41d",n:"Mature RBC has no nucleus",h:"लाल रक्त कोशिका",kind:"box",d:"More room for haemoglobin; cannot repair or divide; lives about 120 days."},
+        {id:"c41e",n:"Venter 2010: synthetic DNA cell",h:"कृत्रिम डी.एन.ए.",kind:"box",d:"Lab-made copy of Mycoplasma mycoides DNA ran a related bacterium whose own DNA was removed. DNA controls the cell; only the DNA was synthetic."}]},
+      {id:"c42",n:"Ribosomes — protein factories",h:"राइबोसोम",kind:"point",d:"Free in cytoplasm or on the ER; site of protein synthesis. No membrane."},
+      {id:"c43",n:"Endoplasmic reticulum · Fig 2.13",h:"अन्तर्द्रव्यी जालिका",kind:"section",d:"Network continuous with the outer nuclear membrane; makes and transports proteins, lipids and some hormones.",kids:[
+        {id:"c43a",n:"RER: ribosomes → proteins",h:"खुरदरी ER",kind:"point",d:"Protein synthesis and secretion, e.g. pancreatic cells."},
+        {id:"c43b",n:"SER: no ribosomes → fats, hormones",h:"चिकनी ER",kind:"point",d:"Synthesis and storage of fats and hormones."}]},
+      {id:"c44",n:"Golgi apparatus — packaging centre",h:"गॉल्जी उपकरण",kind:"point",d:"Stacked flat sacs that modify, sort and pack proteins and lipids into vesicles for transport, secretion or lysosomes. Camillo Golgi saw it in 1898 in barn owl nerve cells."},
+      {id:"c45",n:"Lysosomes — clean-up system",h:"लाइसोसोम",kind:"point",d:"Single-membrane sacs of enzymes that digest waste and worn-out parts. Sperm enzymes help break the egg's outer layer."},
+      {id:"c46",n:"Mitochondria — powerhouse · Fig 2.14",h:"माइटोकॉन्ड्रिया",kind:"figure",d:"Smooth outer and folded inner membrane (cristae = more area). Cellular respiration releases energy stored as ATP."},
+      {id:"c47",n:"Plastids",h:"लवक",kind:"section",kids:[
+        {id:"c47a",n:"Chloroplast: stroma, chlorophyll · Fig 2.15",h:"हरितलवक",kind:"figure",d:"Double membrane; disc-shaped membranes hold chlorophyll for photosynthesis; sugars and starch stored in stroma."},
+        {id:"c47b",n:"Chromoplast: yellow, orange, red",h:"वर्णीलवक",kind:"point",d:"Colours flowers and fruits; attracts pollinators and seed dispersers."},
+        {id:"c47c",n:"Leucoplast: colourless storage",h:"अवर्णीलवक",kind:"point",d:"Stores starch, oils or proteins, e.g. potato and taro."},
+        {id:"c47d",n:"Own DNA + ribosomes (like mitochondria)",h:"अपना डी.एन.ए.",kind:"point",d:"Similarity to bacteria suggests a shared evolutionary history."}]},
+      {id:"c48",n:"Vacuoles — storage and support",h:"रसधानी",kind:"point",d:"Large central vacuole in mature plant cells holds cell sap and keeps the cell firm; water loss causes wilting. Animal vacuoles are small and temporary."},
+      {id:"c49",n:"Pause and Ponder 4–5",h:"रुकिए, सोचिए",kind:"box",d:"Do white flowers have pigment? Draw a plant or animal cell from the clues."}]},
+    {id:"c5",n:"2.4 How Cells Grow and Divide (p.21)",s:"2.4 Cell division",h:"कोशिका वृद्धि व विभाजन",kind:"section",topic:"division",kids:[
+      {id:"c5a",n:"Cells replace old and damaged cells",h:"मरम्मत व वृद्धि",kind:"point",d:"Growth happens mainly because cells divide, not only because they get bigger."},
+      {id:"c5b",n:"Activity 2.5 · onion root tip · Fig 2.16",h:"प्याज मूल शीर्ष",kind:"activity",d:"Aceto-alcohol (1:3) → 70% ethanol → dilute HCl → aceto-carmine → warm → squash → observe. Acids and flame: teacher supervision."},
+      {id:"c5c",n:"Stages seen in root tip · Fig 2.17",h:"विभाजन अवस्थाएँ",kind:"figure",d:"Hundreds of billions of body cells are replaced daily. Eukaryotes divide in an orderly cell cycle."},
+      {id:"c51",n:"2.4.1 Cell division",h:"कोशिका विभाजन",kind:"section",kids:[
+        {id:"c51a",n:"Mitosis: 2 identical cells · Fig 2.18",h:"समसूत्री",kind:"figure",d:"Same DNA and chromosome number as the parent. For growth, repair, maintenance and asexual reproduction."},
+        {id:"c51b",n:"Meiosis: 4 gametes, half set · Fig 2.19",h:"अर्धसूत्री",kind:"figure",d:"Two divisions, reproductive organs only (testes, ovaries, anthers). Creates variation; fertilisation restores the number."},
+        {id:"c51c",n:"Errors: tumours, genetic disorders",h:"विभाजन में त्रुटि",kind:"point",topic:"cancer",d:"Faulty mitosis: tumours, abnormal chromosome number. Faulty meiosis: genetic disorders, pregnancy loss, reduced fertility."},
+        {id:"c51d",n:"Cell culture",h:"कोशिका संवर्धन",kind:"box",d:"Growing cells in a sterile nutrient medium with controlled temperature and pH: research, medicines, vaccines, food."},
+        {id:"c51e",n:"Scientist: Arun Kumar Sharma",h:"अरुण कुमार शर्मा",kind:"box",d:"Indian botanist; methods to study plant chromosomes; Shanti Swarup Bhatnagar award and Padma Bhushan."},
+        {id:"c51f",n:"Pause and Ponder 6–7",h:"रुकिए, सोचिए",kind:"box",d:"Why many small mitochondria (surface area)? What if skin cells divided by meiosis?"}]}]},
+    {id:"c6",n:"2.5 Cell Theory (p.24)",s:"2.5 Cell theory",h:"कोशिका सिद्धान्त",kind:"section",topic:"discovery",kids:[
+      {id:"c6a",n:"Schleiden 1838 · Schwann 1839",h:"श्लाइडेन · श्वान",kind:"point",d:"All plants (Schleiden) and all animals (Schwann) are made of cells."},
+      {id:"c6b",n:"Virchow 1855: cells from cells",h:"विरचो",kind:"point",d:"New cells form only from pre-existing cells."},
+      {id:"c6c",n:"3 postulates of Cell Theory",h:"तीन अभिगृहीत",kind:"point",d:"1) All organisms are made of one or more cells. 2) The cell is the unit of structure and function. 3) All cells arise from pre-existing cells."},
+      {id:"c61",n:"2.5.1 Do cells live forever?",h:"कोशिका का जीवनकाल",kind:"section",topic:"cancer",kids:[
+        {id:"c61a",n:"Contact inhibition; lost in cancer",h:"संस्पर्श संदमन",kind:"point",d:"Animal cells usually stop dividing on contact. Cancer cells do not. Plant cells, with rigid walls, do not show contact inhibition."},
+        {id:"c61b",n:"Programmed cell death (PCD)",h:"नियोजित कोशिका मृत्यु",kind:"box",d:"Controlled self-destruction; separates the fingers in an embryo."},
+        {id:"c61c",n:"Benign vs malignant tumours",h:"अर्बुद",kind:"box",d:"Malignant tumours invade tissues and spread to other parts."},
+        {id:"c61d",n:"Haberlandt 1902: totipotency",h:"पूर्णशक्तता",kind:"box",d:"A living plant cell can grow into a whole plant: the basis of plant tissue culture."}]}]},
+    {id:"c7",n:"At a Glance · 11 takeaways",s:"At a Glance",h:"सारांश",kind:"box",kids:[
+      {id:"c7a",n:"Cell = unit of structure and function",h:"मूल इकाई",kind:"point"},
+      {id:"c7b",n:"Prokaryote vs eukaryote",h:"दो प्रकार",kind:"point",d:"Nucleoid and no membrane-bound organelles vs true nucleus and organelles."},
+      {id:"c7c",n:"Membrane in all; wall in some",h:"झिल्ली व भित्ति",kind:"point",d:"Wall: plants, fungi, bacteria."},
+      {id:"c7d",n:"Nucleus, cytoplasm, organelles, plastids",h:"कोशिकांग",kind:"point"},
+      {id:"c7e",n:"Mitosis 2 cells · meiosis 4 cells",h:"विभाजन",kind:"point"},
+      {id:"c7f",n:"Controlled growth vs cancer",h:"कैंसर",kind:"point"}]},
+    {id:"c8",n:"Revise, Reflect, Refine · Q1–Q16",s:"Exercises Q1–16",h:"अभ्यास",kind:"section",kids:[
+      {id:"c8a",n:"Q1–Q2 differences · cells X and Y",h:"अन्तर व परासरण",kind:"exercise",d:"Membrane/wall, RER/SER, chloroplast/chromoplast; why one animal cell swells and another shrinks."},
+      {id:"c8b",n:"Q3–Q5 · Fig 2.20 · pairs · plastids",h:"चित्र व लवक",kind:"exercise",d:"Fig 2.20 labelling, organelle pairs, Renu vs Rohit on plastids in roots."},
+      {id:"c8c",n:"Q6–Q7 organelles that carry DNA",h:"डी.एन.ए. वाले अंग",kind:"exercise",d:"Compare mitochondria and chloroplasts; choose the pair containing DNA."},
+      {id:"c8d",n:"Q8 carrot osmosis · Fig 2.21",h:"गाजर प्रयोग",kind:"exercise",d:"Hypothesis, improvement, and why one carrot turns limp."},
+      {id:"c8e",n:"Q9–Q10 table · potato cups · Fig 2.22",h:"आलू कप",kind:"exercise",d:"Bacterial vs animal structures; why water collects in raw but not boiled potato cups."},
+      {id:"c8f",n:"Q11–Q13 matching · mitochondria · tumours",h:"तर्क प्रश्न",kind:"exercise",d:"Wrong organelle–function pair; cell without mitochondria; can plants get tumours?"},
+      {id:"c8g",n:"Q14–Q16 membrane path · gametes · amla",h:"अनुप्रयोग",kind:"exercise",d:"ER → Golgi → membrane pathway; gametes by mitosis; preserving amla and lemon by osmosis."}]},
+    {id:"c9",n:"The Journey Beyond · 4 projects",s:"Journey Beyond",h:"आगे की यात्रा",kind:"box",kids:[
+      {id:"c9a",n:"Animate cell division digitally",h:"एनिमेशन",kind:"point"},
+      {id:"c9b",n:"Low-cost 'synthetic cell' model",h:"कोशिका मॉडल",kind:"point"},
+      {id:"c9c",n:"Mitosis / meiosis team model",h:"टीम मॉडल",kind:"point"},
+      {id:"c9d",n:"Nukkad natak on organelles",h:"नुक्कड़ नाटक",kind:"point"}]},
+    {id:"c10",n:"The Quest Continues…",h:"खोज जारी है",kind:"box",d:"Can a synthetic cell be built from non-living chemicals, and what ethical issues would follow?"},
+    {id:"cx",n:"Beyond the book · not for exams",s:"Beyond the book",h:"पुस्तक से आगे",kind:"box",d:"Enrichment from outside the textbook.",kids:[
+      {id:"cxa",n:"Aquaporins: water channels (Nobel 2003)",h:"जल चैनल",kind:"point",d:"Peter Agre: special membrane proteins speed up water movement in osmosis. nobelprize.org/prizes/chemistry/2003"},
+      {id:"cxb",n:"Ribosome structure (Nobel 2009)",h:"वेंकी रामकृष्णन",kind:"point",d:"India-born Venki Ramakrishnan shared the Chemistry Nobel for mapping the ribosome. nobelprize.org/prizes/chemistry/2009"},
+      {id:"cxc",n:"Autophagy: self-cleaning (Nobel 2016)",h:"स्वभक्षण",kind:"point",d:"Yoshinori Ohsumi showed how cells recycle their own parts using the lysosome-like vacuole. nobelprize.org/prizes/medicine/2016"},
+      {id:"cxd",n:"Cell-death genes (Nobel 2002)",h:"कोशिका मृत्यु जीन",kind:"point",d:"Brenner, Horvitz and Sulston: genes that control organ development and programmed cell death. nobelprize.org/prizes/medicine/2002"}]}
+  ],
+  xlinks:[
+    ["c21d","c8a","swell or shrink"],["c21d","c8d","carrot"],["c21d","c8e","potato cups"],["c21d","cxa","water channels"],
+    ["c22","c8a","membrane vs wall"],["c43","c8g","membrane path"],["c44","c8g","membrane path"],["c46","c47a","both double membrane, own DNA"],
+    ["c46","c8f","no mitochondria?"],["c47","c8b","plastids"],["c41c","c51a","chromosomes divide"],["c51b","c8g","gametes"],
+    ["c61a","c51c","tumours"],["c45","cxc","recycling"],["c42","cxb","ribosome"],["c61b","cxd","PCD"],["c1c","c6a","cells discovered → theory"]
+  ],
+  lesson:{0:["c1"],1:["c0","c6"],2:["c3","c3b"],3:["c21","c22"],4:["c4"],5:["c5","c51"],6:["c61"]},
+  kc:{0:["c1c"],1:["c3b"],2:["c3c","c3d"],3:["c4","c41","c46","c47a","c43","c48","c21","c22"],4:["c21","c21a"],5:["c51","c51c"],6:["c41e","c51d"]},
+  images:{"c6":["class9/biology/cell_discovery"],"c21f":["class9/biology/cell_membrane"],"c21e":["class9/biology/osmosis_tonicity"],"c41":["class9/biology/cell_nucleus"],"c46":["class9/biology/cell_mitochondria"],"c51":["class10/biology/cell_cycle_division"],"c1d":["class9/biology/compound_microscope"]},
+  prac:{nodes:["c22a"],items:[{act:"lab",n:4,label:"Practical 4 · stained mounts"},{act:"lab",n:"cell-osmosis",label:"Potato osmosis · record data"},{act:"lab",n:"cell-size",label:"Cell-size inquiry"}]}
+},
+ix2:{
+  num:3,title:"Tissues in Action",pages:"pp. 28–47",lessonGlobal:"VA_TISSUE_CONTENT",
   lessonClass:"tissue-lesson",sectionsClass:"tissue-section",
   book:[
     {id:"b0",n:"Chapter opener · Tissues in Action (p.28)",kind:"box",kids:[
@@ -115,33 +233,31 @@ const DATA={ix:{ix2:{
 const W=w=>typeof window!=="undefined"?window:globalThis;
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cut=(s,n)=>{s=String(s||"");return s.length>n?s.slice(0,n-1)+"…":s};
-let host=null,model=null,sel=null,zoom=1,folded=new Set();
+let host=null,model=null,sel=null,zoom=1,folded=new Set(),recall=false,shown=new Set();
 
 function has(kp){return !!(DATA.ix&&DATA.ix[kp])}
 function harvest(){
   const w=W();
   return {map2d:(w.__va2d&&w.__va2d.map)||{},sims:(w.VA_SIM_CORE&&w.VA_SIM_CORE.SIMS)||[],
-    lesson:w.VA_TISSUE_CONTENT||null,keys:(w.__atlas&&w.__atlas.keys&&w.__atlas.keys())||null};
+    keys:(w.__atlas&&w.__atlas.keys&&w.__atlas.keys())||null};
 }
 function flatten(nodes,depth,parent,out){
   out=out||[];
   (nodes||[]).forEach(n=>{n.depth=depth;n.parent=parent;out.push(n);if(n.kids)flatten(n.kids,depth+1,n.id,out)});
   return out;
 }
-function walkStats(nodes,s){
+function walkStats(nodes,s,num){
   (nodes||[]).forEach(n=>{
     if(n.kind==="box")s.boxes++;
     const t=String(n.n);
-    if(/^3\.\d/.test(t))s.sections++;
-    let m=t.match(/Activity ?3\.(\d+)/g);
-    if(m)m.forEach(x=>s.activities.add(+x.replace(/.*3\./,"")));
-    m=t.match(/Table ?3\.(\d+)/g);
-    if(m)m.forEach(x=>s.tables.add(+x.replace(/.*3\./,"")));
-    m=t.match(/Fig\.? ?3\.(\d+)(?:[–-]3\.(\d+))?/g);
-    if(m)m.forEach(x=>{const g=/3\.(\d+)(?:[–-]3\.(\d+))?/.exec(x);if(g){s.figs.add(+g[1]);if(g[2])s.figs.add(+g[2])}});
+    if(new RegExp("^"+num+"\\.\\d").test(t))s.sections++;
+    const grab=(word,set)=>{const re=new RegExp(word+" ?"+num+"\\.(\\d+)(?:[–-]"+num+"\\.(\\d+))?","g");let g;while((g=re.exec(t))){set.add(+g[1]);if(g[2])set.add(+g[2])}};
+    grab("Activity",s.activities);grab("Table",s.tables);grab("Fig\\.?",s.figs);
+    /* "Fig 2.3, Fig 2.4" lists are matched one by one */
+    let m;
     m=t.match(/Q(\d+)(?:[–-](?:Q)?(\d+))?/g);
     if(m)m.forEach(x=>{const g=/Q(\d+)(?:[–-](?:Q)?(\d+))?/.exec(x);if(!g)return;const a=+g[1],b=g[2]?+g[2]:a;for(let q=a;q<=b&&q-a<50;q++)s.exercises.add(q)});
-    if(n.kids)walkStats(n.kids,s);
+    if(n.kids)walkStats(n.kids,s,num);
   });
   return s;
 }
@@ -194,10 +310,11 @@ function build(kp,ch,rt){
   };
   decorate(d.book);
   const s={sections:0,activities:new Set(),tables:new Set(),exercises:new Set(),boxes:0,figs:new Set()};
-  walkStats(d.book,s);
+  walkStats(d.book,s,d.num);
   const flat=flatten(d.book,0,null,[]);
   const xlinks=(d.xlinks||[]).filter(l=>flat.some(n=>n.id===l[0])&&flat.some(n=>n.id===l[1]));
-  const lesson=((rt.lesson&&rt.lesson.sections)||[]).map((x,i)=>({i,title:x.title||"",hi:x.hi||"",pages:x.pages||""}));
+  const mod=rt.lesson||W()[d.lessonGlobal];
+  const lesson=((mod&&mod.sections)||[]).map((x,i)=>({i,title:x.title||"",hi:x.hi||"",pages:x.pages||""}));
   const imageSet=new Set();let simsN=0;
   flat.forEach(n=>{if(n.att){n.att.images.forEach(x=>imageSet.add(x));if(n.att.sim)simsN++}});
   return {kp,ch,d,root:d.book,flat,byId,xlinks,lesson,
@@ -206,7 +323,7 @@ function build(kp,ch,rt){
       prac:((d.prac&&d.prac.items)||[]).length}};
 }
 function branchColor(i){return ["#2f7d6d","#a95132","#4a67a8","#8a5a9e","#b08a1f","#2c8aa0","#a14d6c","#5f7f2c","#7a6a52","#c0622d","#54877e","#8a6d3b","#6b5b95","#3e7cb1"][i%14]}
-const COLX=[14,220,500,830],COLW=[176,252,300,300];
+const COLX=[190,410,700,1030],COLW=[176,252,300,300];
 function layout(root){
   let y=16;const pos={},order=[];
   const rowH=d=>d===1?60:d===2?56:44;
@@ -233,7 +350,9 @@ function layout(root){
     });
   };
   place(root,0,0);
-  const H=Math.max(y+20,160),Wd=COLX[3]+COLW[3]+40;
+  const H=Math.max(y+20,160);
+  /* canvas only as wide as the deepest open column */
+  const Wd=Math.max(...order.map(p=>p.x+p.w))+30;
   return {pos,order,H,W:Wd};
 }
 function edgePath(x1,y1,x2,y2,bend){const mx=(x1+x2)/2;return `M${x1} ${y1} C ${mx+(bend||0)} ${y1}, ${mx+(bend||0)} ${y2}, ${x2} ${y2}`}
@@ -244,13 +363,12 @@ function svgNode(p,extra){
     if(att.has3d)badges.push("🎲");if(att.sim)badges.push("⚗");if(att.prac&&att.prac.length)badges.push("🧪")}
   const kidsHidden=n.kids&&n.kids.length&&folded.has(n.id);
   const kidsShown=n.kids&&n.kids.length&&!folded.has(n.id);
-  const meta=p.depth===1?`${n.kids?n.kids.length:0} items${kidsHidden?" ⊕":kidsShown?" •":""}`
-    :p.depth===2&&n.kids?`${n.kids.length} ${kidsHidden?"⊕":"•"}`:"";
-  const sub=p.depth<=1?(n.kind==="section"||n.kind==="box"?kindTag(n.kind):""):"";
-  return `<g class="cm-nd cm-d${p.depth}${sel===n.id?" sel":""}${extra&&extra.near?" near":""}${extra&&extra.dim?" dim":""}" data-cm-node="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.n)}">
+  const meta=n.kids&&n.kids.length?`${n.kids.length} ${kidsHidden?"▸":"▾"}`:"";
+  const sub=n.h||(p.depth<=1?(n.kind==="section"||n.kind==="box"?kindTag(n.kind):""):"");
+  return `<g class="cm-nd cm-d${p.depth}${shown.has(n.id)?" shown":""}${sel===n.id?" sel":""}${extra&&extra.near?" near":""}${extra&&extra.dim?" dim":""}" data-cm-node="${esc(n.id)}" tabindex="0" role="button" aria-label="${recall&&p.depth>0&&!shown.has(n.id)?"Hidden topic, select to reveal":esc(n.n)}">
 <rect x="${p.x}" y="${p.y-p.h/2}" width="${p.w}" height="${p.h}" rx="12"/>
 <rect class="cm-stripe" x="${p.x}" y="${p.y-p.h/2}" width="6" height="${p.h}" rx="3" fill="${p.color}"/>
-<text class="cm-t" x="${p.x+14}" y="${p.y+(sub?-1:5)}">${esc(cut(n.n,p.depth===3?58:p.depth===2?44:36))}</text>
+<text class="cm-t" x="${p.x+14}" y="${p.y+(sub?-1:5)}">${esc(p.depth===0?cut(n.s||n.n,22):cut(n.n,p.depth===3?58:p.depth===2?44:36))}</text>
 ${sub?`<text class="cm-s" x="${p.x+14}" y="${p.y+16}">${esc(sub)}</text>`:""}
 ${badges.length?`<text class="cm-b" x="${p.x+p.w-10}" y="${p.y-8}" text-anchor="end">${esc(badges.join(" "))}</text>`:""}
 ${meta?`<text class="cm-m" x="${p.x+p.w-10}" y="${p.y+(sub?17:5)}" text-anchor="end">${esc(meta)}</text>`:""}
@@ -261,7 +379,9 @@ function canvasHtml(m,L){
   const near=new Set();
   if(sel)m.xlinks.forEach(l=>{if(l[0]===sel)near.add(l[1]);if(l[1]===sel)near.add(l[0])});
   let h=`<svg class="cm-svg" viewBox="0 0 ${L.W} ${L.H}" width="${Math.round(L.W*zoom)}" height="${Math.round(L.H*zoom)}" role="img" aria-label="Complete chapter mind map: ${esc(m.ch.title)}"><title>${esc(m.ch.title)} · complete NCERT chapter map</title>`;
+  const tops=m.root.map(n=>L.pos[n.id]).filter(Boolean),ry=(tops[0].y+tops[tops.length-1].y)/2;
   h+='<g class="cm-edges">';
+  tops.forEach(p=>{h+=`<path d="${edgePath(150,ry,p.x,p.y,0)}" stroke="${p.color==="#233e34"?"#54877e":p.color}" fill="none" stroke-width="2.4" stroke-opacity=".5"/>`});
   m.flat.forEach(n=>{const p=L.pos[n.id];if(!p||!n.parent)return;const pp=L.pos[n.parent];if(!pp)return;
     h+=`<path d="${edgePath(pp.x+pp.w,pp.y,p.x,p.y-p.h/2+8,12)}" stroke="${p.color}" fill="none" stroke-width="1.7" stroke-opacity=".5"/>`});
   h+='</g><g class="cm-x">';
@@ -276,9 +396,9 @@ function canvasHtml(m,L){
   h+='</g><g class="cm-nodes">';
   L.order.forEach(p=>{
     const n=p.node;
-    h+=svgNode(p,{near:near.has(n.id),dim:!!sel&&sel!==n.id&&!near.has(n.id)});
+    h+=svgNode(p,{near:near.has(n.id),dim:false});
   });
-  h+='</g></svg>';
+  h+=`</g><g class="cm-chapter"><rect x="14" y="${ry-32}" width="136" height="64" rx="18"/><text x="82" y="${ry-2}" text-anchor="middle">${esc(cut(m.ch.title,14))}</text>${m.ch.hi?`<text class="cm-s" x="82" y="${ry+18}" text-anchor="middle">${esc(cut(m.ch.hi,18))}</text>`:""}</g></svg>`;
   return h;
 }
 function actBtn(cls,label,attrs){return `<button type="button" class="cm-a ${cls||""}" ${attrs}>${label}</button>`}
@@ -289,14 +409,14 @@ function infoHtml(m){
     const prac=(m.d.prac&&m.d.prac.items)||[];
     return `<div class="cm-over"><span class="cm-kicker">COMPLETE NCERT CHAPTER MAP · पूरा अध्याय मानचित्र</span>
 <b>${esc(m.ch.title)}${m.ch.hi?" · "+esc(m.ch.hi):""}</b>
-<p>Printed Chapter 3 · “Tissues in Action” · pp. 28–47 — every section, subsection, activity, figure, table, box and exercise of the chapter, nothing skipped. Select any node for its contents and attachments.</p>
+<p>Printed Chapter ${m.d.num} · “${esc(m.d.title)}” · ${esc(m.d.pages)} — every section, subsection, activity, figure, table, box and exercise of the chapter, nothing skipped. Select any node for its contents and attachments.</p>
 <div class="cm-stats-list"><span>${s.sections} sections</span><span>${s.activities} activities</span><span>${s.figs} figures</span><span>${s.tables} tables</span><span>${s.exercises} exercises</span><span>${s.boxes} boxes</span><span>${s.nodes} nodes</span></div>
 <div class="cm-actions">
 ${actBtn("prim","📖 Read source-grounded lesson ("+m.lesson.length+" sections)",'data-cm-act="lessonall"')}
 ${prac.map(p=>actBtn("",p.act==="lab"?"🧪 "+esc(p.label):"🌱 "+esc(p.label),p.act==="lab"?`data-cm-act="lab" data-cm-n="${p.n}"`:'data-cm-act="inquiry"')).join("")}
-${simNode?actBtn("","⚗ "+esc(simNode.att.sim==="apical"?"Root-tip growth simulator":simNode.n),'data-cm-act="sim" data-cm-sim="'+esc(simNode.att.sim)+"\""):""}
+${simNode?actBtn("","⚗ "+esc(simNode.att.sim==="apical"?"Root-tip growth simulator":"Simulator · "+simNode.n),'data-cm-act="sim" data-cm-sim="'+esc(simNode.att.sim)+"\""):""}
 </div>
-<div class="cm-legend"><span>📖 lesson</span><span>📷 image</span><span>🎲 3D</span><span>⚗ simulator</span><span>🧪 practical</span><span>⊕ fold / • unfold</span></div></div>`;
+<div class="cm-legend"><span>📖 lesson</span><span>📷 image</span><span>🎲 3D</span><span>⚗ simulator</span><span>🧪 practical</span><span>▸ click to open · ▾ click to close</span></div></div>`;
   }
   const n=m.flat.find(x=>x.id===sel);
   if(!n)return "";
@@ -318,9 +438,9 @@ ${simNode?actBtn("","⚗ "+esc(simNode.att.sim==="apical"?"Root-tip growth simul
   if(att){if(att.images.length)chips.push("📷 "+att.images.length);if(att.lesson.length)chips.push("📖 "+att.lesson.length+" §");
     if(att.has3d)chips.push("🎲");if(att.sim)chips.push("⚗");if(att.prac&&att.prac.length)chips.push("🧪")}
   return `<div class="cm-pick"><span class="cm-kicker">${esc(kindTag(n.kind)||"NODE")}</span>
-<b>${esc(n.n)}</b>
+<b>${esc(n.n)}</b>${n.h?`<small lang="hi">(${esc(n.h)})</small>`:""}
 <div class="cm-chips">${chips.filter(Boolean).map(c=>`<span>${esc(c)}</span>`).join("")}</div>
-${n.kind==="box"||n.kind==="point"||n.kind==="exercise"?`<p>Part of the source chapter — open the lesson for the full text.</p>`:""}
+${n.d?`<p class="cm-detail">${esc(n.d)}</p>`:n.kind==="box"||n.kind==="point"||n.kind==="exercise"?`<p>Part of the source chapter — open the lesson for the full text.</p>`:""}
 ${acts.length?`<h4>Contents · सामग्री</h4><div class="cm-actions">${acts.join("")}</div>`:""}
 ${kcTexts.length?`<h4>Syllabus points</h4><ul class="cm-kc">${kcTexts.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}
 ${kids.length?`<h4>Subtopics (${kids.length})</h4><div class="cm-actions">${kids.join("")}</div>`:""}
@@ -329,21 +449,25 @@ ${connected.length?`<h4>Connected · जुड़े विषय</h4><div class
 }
 function bodyHtml(m){
   const L=layout(m.root);
-  return `<div class="cm-canvas" id="cmCanvas">${canvasHtml(m,L)}</div><aside class="cm-info" aria-live="polite">${infoHtml(m)}</aside>`;
+  return `<div class="cm-canvas${recall?" cm-recall":""}" id="cmCanvas">${canvasHtml(m,L)}</div><aside class="cm-info" aria-live="polite">${infoHtml(m)}</aside>`;
 }
 function statsHtml(m){const s=m.stats;
   return `<span>${s.sections} sections</span><span>${s.activities} acts</span><span>Fig ${s.figs}</span><span>Tbl ${s.tables}</span><span>Q ${s.exercises}</span><span>📷 ${s.images}</span><span>📖 ${s.lessons}</span>${s.sims?`<span>⚗ ${s.sims}</span>`:""}`;}
+function foldAll(){folded=new Set(model.flat.filter(n=>n.kids&&n.kids.length).map(n=>n.id))}
 function render(ch){
   if(!ch||!has(ch.kp))return "";
   model=build(ch.kp,ch,null);
   if(!model)return "";
-  sel=null;zoom=1;folded=new Set();
+  sel=null;zoom=1;folded=new Set();recall=false;shown=new Set();
   const m=model;
+  foldAll();
   m.kcTexts=(ch.kc||[]).slice();
   return `<section class="cmap-int" data-cm-chapter="${esc(m.kp)}" aria-label="Complete NCERT chapter mind map">
-<header class="cm-head"><div><b>Complete chapter mind map · पूरा अध्याय</b><small>NCERT printed Chapter 3 “Tissues in Action” · pp. 28–47 · every section, activity, figure, table &amp; exercise</small></div>
+<header class="cm-head"><div><b>Complete chapter mind map · पूरा अध्याय</b><small>NCERT printed Chapter ${m.d.num} “${esc(m.d.title)}” · ${esc(m.d.pages)} · every section, activity, figure, table &amp; exercise</small></div>
 <div class="cm-stats">${statsHtml(m)}</div>
 <div class="cm-tools">
+<button type="button" class="cm-fullbtn" data-cm-full="1" aria-pressed="false">⛶ Full screen (पूरी स्क्रीन)</button>
+<button type="button" data-cm-recall="1" aria-pressed="false">Self-test (स्व-परीक्षा)</button>
 <button type="button" data-cm-toggle="all">Expand all</button>
 <button type="button" data-cm-toggle="none">Fold all</button>
 <button type="button" data-cm-zoom="out" aria-label="Zoom out">−</button>
@@ -355,11 +479,14 @@ function render(ch){
 function paint(){
   if(!host||!model)return;
   const body=host.querySelector(".cm-body");
-  if(body)body.innerHTML=bodyHtml(model);
+  if(!body)return;
+  const old=body.querySelector(".cm-canvas"),x=old?old.scrollLeft:0,y=old?old.scrollTop:0;
+  body.innerHTML=bodyHtml(model);
+  const next=body.querySelector(".cm-canvas");if(next){next.scrollLeft=x;next.scrollTop=y}
 }
 function openLesson(i){
   if(!host||!model)return;
-  const sec=host.querySelectorAll("."+model.d.sectionsClass)[i];
+  const sec=document.querySelectorAll("."+model.d.sectionsClass)[i];
   if(!sec)return;
   sec.open=true;sec.classList.add("cm-flash");
   sec.scrollIntoView({block:"center",behavior:"smooth"});
@@ -367,7 +494,7 @@ function openLesson(i){
 }
 function openLessonAll(){
   if(!host||!model)return;
-  const el=host.querySelector("."+model.d.lessonClass);
+  const el=document.querySelector("."+model.d.lessonClass);
   if(el)el.scrollIntoView({block:"start",behavior:"smooth"});
 }
 function openImage(key,imgId){
@@ -382,39 +509,66 @@ function open3d(key){
 }
 function runAction(el){
   const w=W(),a=el.dataset.cmAct;
+  setFull(false); /* every action opens something in the page behind the map */
   if(a==="lesson")openLesson(+el.dataset.cmI);
   else if(a==="lessonall")openLessonAll();
   else if(a==="2d")openImage(el.dataset.cmKey,el.dataset.cmImg||null);
   else if(a==="3d")open3d(el.dataset.cmKey);
   else if(a==="sim"&&w.__vaSim&&w.__vaSim.open)w.__vaSim.open(el.dataset.cmSim);
-  else if(a==="lab"&&typeof openLab==="function")openLab(+el.dataset.cmN);
+  else if(a==="lab"&&typeof openLab==="function")openLab(/^\d+$/.test(el.dataset.cmN)?+el.dataset.cmN:el.dataset.cmN);
   else if(a==="inquiry"&&typeof openTissueInquiry==="function")openTissueInquiry();
 }
+/* Full screen: the side panel is too narrow for the map, so lift it to <body> and put it back on exit. */
+let slot=null;
+function setFull(on){
+  if(!host||typeof document==="undefined"||on===!!slot)return;
+  if(on){slot=document.createComment("cm");host.parentNode.insertBefore(slot,host);document.body.appendChild(host)}
+  else{if(slot.parentNode){slot.parentNode.insertBefore(host,slot);slot.remove()}else host.remove();slot=null}
+  host.classList.toggle("cm-full",on);
+  const b=host.querySelector("[data-cm-full]");if(b){b.setAttribute("aria-pressed",String(on));b.textContent=on?"✕ Close (बंद करें)":"⛶ Full screen (पूरी स्क्रीन)"}
+  paint();if(b)b.focus();
+}
+if(typeof window!=="undefined"&&window.addEventListener){
+  window.addEventListener("hashchange",()=>setFull(false));
+  window.addEventListener("keydown",e=>{if(slot&&e.key==="Escape"){e.preventDefault();e.stopImmediatePropagation();setFull(false)}},true);
+}
+/* Bring the clicked topic (and the column it just opened) into view. */
+function reveal(id){
+  const box=host&&host.querySelector(".cm-canvas");if(!box||!model)return;
+  const p=layout(model.root).pos[id];if(!p)return;
+  box.scrollLeft=Math.max(0,(p.x-14)*zoom);box.scrollTop=Math.max(0,p.y*zoom-box.clientHeight/2);
+}
+/* Click on the tree: open or close the topic, and show its details. */
+function tapNode(id){
+  const n=model.flat.find(x=>x.id===id);if(!n)return;
+  const has=!!(n.kids&&n.kids.length),hiddenWord=recall&&n.depth>0&&!shown.has(id);
+  shown.add(id);sel=id;
+  if(has&&!hiddenWord){if(folded.has(id))folded.delete(id);else folded.add(id)}
+  paint();reveal(id);
+}
 function selectNode(id){
-  if(sel===id){sel=null;const n=model.flat.find(x=>x.id===id);if(n&&n.kids&&n.kids.length)folded.add(id);}
-  else{
-    sel=id;
-    const n=model.flat.find(x=>x.id===id);
-    if(n){
-      // unfold ancestors so the selection is visible
-      let p=n.parent;
-      while(p){folded.delete(p);const pn=model.flat.find(x=>x.id===p);p=pn?pn.parent:null}
-      if(n.kids&&n.kids.length&&folded.has(id))folded.delete(id);
-    }
-  }
-  paint();
+  const n=model.flat.find(x=>x.id===id);if(!n)return;
+  sel=id;shown.add(id);
+  let p=n.parent;
+  while(p){folded.delete(p);const pn=model.flat.find(x=>x.id===p);p=pn?pn.parent:null}
+  folded.delete(id);
+  paint();reveal(id);
 }
 function wire(scope){
   if(!scope||!scope.querySelector)return;
+  setFull(false);
   const root=scope.querySelector(".cmap-int");
   if(!root||root.dataset.cmWired)return;
   root.dataset.cmWired="1";host=root;
   root.addEventListener("click",e=>{
+    if(e.target.closest("[data-cm-full]")){setFull(!slot);return}
+    const rc=e.target.closest("[data-cm-recall]");
+    if(rc){recall=!recall;sel=null;shown=new Set();rc.setAttribute("aria-pressed",String(recall));paint();return}
     const zoomBtn=e.target.closest("[data-cm-zoom]");
     if(zoomBtn){const z=zoomBtn.dataset.cmZoom;zoom=z==="in"?Math.min(2.2,zoom+.2):z==="out"?Math.max(.4,zoom-.2):1;paint();return}
     const tog=e.target.closest("[data-cm-toggle]");
     if(tog){
-      if(tog.dataset.cmToggle==="none"){folded=new Set(model.flat.filter(n=>n.kids&&n.kids.length).map(n=>n.id))}
+      if(tog.dataset.cmToggle==="none")foldAll()
       else folded=new Set();
       paint();return}
     const jump=e.target.closest("[data-cm-jump]");
@@ -425,7 +579,7 @@ function wire(scope){
     const act=e.target.closest("[data-cm-act]");
     if(act){runAction(act);return}
     const nd=e.target.closest("[data-cm-node]");
-    if(nd){selectNode(nd.dataset.cmNode)}
+    if(nd){tapNode(nd.dataset.cmNode)}
   });
   root.addEventListener("keydown",e=>{
     if(e.key!=="Enter"&&e.key!==" ")return;
