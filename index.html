@@ -9653,6 +9653,7 @@ three/build/three.module.js:
 <script src="assets/va-mixture-content.js"></script>
 <script src="assets/va-force-content.js"></script>
 <script src="assets/va-chapter-map.js"></script>
+<script src="assets/va-chapter-map-more.js"></script>
 <script>
 /* Class X chapter map (every NCERT sub-topic) */
 (()=>{"use strict";const $=s=>document.querySelector(s),A=()=>window.__atlas;const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -9772,11 +9773,13 @@ function drawMap(key){
   const ch=+(/^ch(\d+)\//.exec(key)||[])[1],rows=MAP[ch],box=$("#cmap");
   if(!rows){box.innerHTML="";$("#secMap").hidden=true;return}
   $("#secMap").hidden=false;
-  box.innerHTML=`<p class="cmh">${bi("Tap a sub-topic: “3D” opens its model, the arrow opens a short note.","उप-विषय पर टैप करो: “3D” से मॉडल खुलेगा, तीर से संक्षिप्त नोट।")}</p><ol class="cm">`+rows.map(([no,en,hi,k,nEn,nHi])=>{
+  const t=A().topic(key),kp="ch"+ch,M=window.VA_CHAPTER_MAPS,cmap=M&&M.has(kp)&&t&&t.ch?M.render(Object.assign({},t.ch,{kp})):"";
+  box.innerHTML=cmap+`<p class="cmh">${bi("Tap a sub-topic: “3D” opens its model, the arrow opens a short note.","उप-विषय पर टैप करो: “3D” से मॉडल खुलेगा, तीर से संक्षिप्त नोट।")}</p><ol class="cm">`+rows.map(([no,en,hi,k,nEn,nHi])=>{
     const live=k&&A().keys().includes(k),head=`<span class="no">${esc(no)}</span><span class="tx">${bi(en,hi)}</span>`;
     if(!nEn)return live?`<li><a class="cmi${k===key?" cur":""}" href="#${k}">${head}<span class="go">3D ▶</span></a></li>`:`<li><span class="cmi">${head}</span></li>`;
     return `<li><details class="cmn"><summary>${head}</summary><div class="cmb"><div class="bi">${bi(nEn,nHi,"p")}</div>${live&&k!==key?`<a class="cml" href="#${k}">▶ ${bi("Open the related 3D model","संबंधित 3D मॉडल खोलो")}</a>`:""}</div></details></li>`;
   }).join("")+"</ol>";
+  if(cmap)M.wire(box);
 }
 
 window.__X10=drawMap;})();
