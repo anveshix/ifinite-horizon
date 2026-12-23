@@ -236,6 +236,79 @@ ix2:{
   kc:{0:["r1","r1b","r1c"],1:["r2"],2:["r3"],3:["r5"],4:["r6","r6a"],5:["r6d"]},
   images:{"r2a":["class10/biology/binary_fission"],"r2b":["class10/biology/budding_hydra"],"r2c":["class10/biology/spore_formation"],"r2d":["class10/biology/vegetative_propagation"],"r3a":["class9/biology/flower"],"r5":["class10/biology/reproductive_system"],"r6":["class9/biology/reproductive_health"]},
   prac:{nodes:["r2b","r2c","r3a"],items:[{act:"lab",n:6,label:"Practical 6 · budding & spore slides"},{act:"lab",n:7,label:"Practical 7 · parts of a flower"}]}
+},ix4:{
+  num:12,title:"Patterns in Life: Diversity and Classification",pages:"pp. 228–251",
+  book:[
+    {id:"d1",n:"Why study diversity",s:"1 · Diversity",h:"विविधता क्यों",kind:"section",kids:[
+      {id:"d1a",n:"Biodiversity: variety of life",h:"जैव विविधता",kind:"point",d:"All the kinds of living things; we depend on it for food, medicine, shelter and livelihoods."},
+      {id:"d1b",n:"India: hotspots and endemic species",h:"हॉटस्पॉट व स्थानिक प्रजाति",kind:"point",d:"Endemic: found nowhere else (Nilgiri tahr). Hotspot: many endemics plus heavy habitat loss (Western Ghats, Himalayas)."},
+      {id:"d1c",n:"Why classify",h:"वर्गीकरण क्यों",kind:"point",d:"Makes study systematic, shows relationships, helps name new species and protect threatened ones."},
+      {id:"d1d",n:"Criteria used",h:"आधार",kind:"point",d:"Body form, nutrition, internal structure, cell type and number, ecological role, reproduction, DNA."},
+      {id:"d1e",n:"Fossils: evidence of change",h:"जीवाश्म",kind:"point",d:"Older rock layers hold simpler forms. India: Birbal Sahni studied fossil plants."},
+      {id:"d1f",n:"Threats to biodiversity",h:"खतरे",kind:"point",d:"Pollution, deforestation, overuse and climate change; losing one species affects others that depend on it."}]},
+    {id:"d2",n:"How classification changed",s:"2 · Systems",h:"वर्गीकरण का विकास",kind:"section",kids:[
+      {id:"d2a",n:"Aristotle: land, water, air",h:"अरस्तू",kind:"point",d:"Grouped animals by habitat and appearance, which was too superficial."},
+      {id:"d2b",n:"2 kingdoms: Linnaeus",h:"दो जगत",kind:"point",d:"Plantae and Animalia; could not place Amoeba or bacteria."},
+      {id:"d2c",n:"3, then 4 kingdoms",h:"तीन व चार जगत",kind:"point",d:"Haeckel added Protista; Copeland added Monera for cells without a true nucleus."},
+      {id:"d2d",n:"5 kingdoms: Whittaker, 1969",h:"पाँच जगत",kind:"point",d:"Monera, Protista, Fungi, Plantae, Animalia. Based on cell type, cell number, nutrition and ecological role."},
+      {id:"d2e",n:"3 domains: Woese, 1977",h:"तीन डोमेन",kind:"point",d:"Bacteria, Archaea, Eukarya, based on genetic (molecular) comparison."}]},
+    {id:"d3",n:"Monera, Protista, Fungi",s:"3 · Microbes",h:"सूक्ष्मजीव व कवक",kind:"section",topic:"kingdoms",kids:[
+      {id:"d3a",n:"Monera: one cell, no true nucleus",h:"मोनेरा",kind:"section",kids:[
+        {id:"d3b",n:"Bacteria",h:"जीवाणु",kind:"point",d:"Lactobacillus and Rhizobium are useful; some cause disease; gut bacteria of cattle give biogas."},
+        {id:"d3c",n:"Cyanobacteria",h:"नील-हरित शैवाल",kind:"point",d:"Photosynthetic; among the first organisms to release oxygen."}]},
+      {id:"d3d",n:"Protista: one cell, true nucleus",h:"प्रोटिस्टा",kind:"point",d:"Amoeba, Paramecium, Euglena. Live in water or moist places; some make food, some do not."},
+      {id:"d3e",n:"Fungi: absorb food, chitin wall",h:"कवक",kind:"section",kids:[
+        {id:"d3f",n:"Decomposers (saprophytes)",h:"अपघटक",kind:"point",d:"Digest dead matter through a mycelium and return minerals to soil."},
+        {id:"d3g",n:"Yeast · Aspergillus · mushroom",h:"उदाहरण",kind:"point",d:"Yeast is one-celled; the others are many-celled. Some give antibiotics and enzymes; some cause disease."}]}]},
+    {id:"d4",n:"Plant kingdom: five groups",s:"4 · Plants",h:"पादप जगत",kind:"section",topic:"kingdoms",kids:[
+      {id:"d4a",n:"Thallophyta (algae): Spirogyra",h:"थैलोफाइटा",kind:"point",d:"Simple thallus, no root, stem or leaf; mostly in water."},
+      {id:"d4b",n:"Bryophyta: moss, Marchantia",h:"ब्रायोफाइटा",kind:"point",d:"Rhizoids, no vascular tissue; need water to reproduce: 'amphibians of plants'."},
+      {id:"d4c",n:"Pteridophyta: ferns",h:"टेरिडोफाइटा",kind:"point",d:"True roots, stem, leaves and xylem-phloem; no seeds; still need water to reproduce."},
+      {id:"d4d",n:"Gymnosperms: pine, cycas",h:"अनावृतबीजी",kind:"point",d:"Naked seeds on cones; needle leaves; no water needed for fertilisation."},
+      {id:"d4e",n:"Angiosperms: flowering plants",h:"आवृतबीजी",kind:"point",d:"Seeds inside fruits; flowers attract pollinators; the most diverse plants."},
+      {id:"d4f",n:"The trend on land",h:"विकास क्रम",kind:"point",d:"Body parts → transport tissue → seeds → flowers and fruits."}]},
+    {id:"d5",n:"Animal kingdom",s:"5 · Animals",h:"जंतु जगत",kind:"section",topic:"kingdoms",kids:[
+      {id:"d5a",n:"Key test: notochord",h:"नोटोकॉर्ड",kind:"point",d:"A flexible rod. Absent: invertebrates. Present: chordates. All animals are many-celled and eat other organisms."},
+      {id:"d5b",n:"Invertebrates: simpler phyla",h:"अकशेरुकी (सरल)",kind:"section",kids:[
+        {id:"d5c",n:"Porifera: sponges, pores",h:"पोरीफेरा",kind:"point",d:"Cellular level, no tissues; fixed; water flows through pores."},
+        {id:"d5d",n:"Cnidaria: Hydra, jellyfish",h:"निडेरिया",kind:"point",d:"Tissue level; tentacles; one opening for food and waste."},
+        {id:"d5e",n:"Platyhelminthes: flatworms",h:"चपटे कृमि",kind:"point",d:"Bilateral symmetry, organ level, one opening; many parasites, e.g. tapeworm."},
+        {id:"d5f",n:"Nematoda: roundworms",h:"गोल कृमि",kind:"point",d:"Cylindrical; mouth and anus; males and females distinct, e.g. Ascaris."}]},
+      {id:"d5g",n:"Invertebrates: complex phyla",h:"अकशेरुकी (जटिल)",kind:"section",kids:[
+        {id:"d5h",n:"Annelida: earthworm, segments",h:"एनेलिडा",kind:"point",d:"Segmented body with a body cavity; organ-system level."},
+        {id:"d5i",n:"Arthropoda: jointed legs",h:"आर्थ्रोपोडा",kind:"point",d:"Insects, spiders, crabs; hard exoskeleton."},
+        {id:"d5j",n:"Mollusca: snail, octopus",h:"मोलस्का",kind:"point",d:"Soft, unsegmented body; muscular foot; often a shell."},
+        {id:"d5k",n:"Echinodermata: starfish",h:"एकाइनोडर्मेटा",kind:"point",d:"Spiny skin, internal calcium carbonate skeleton; marine."}]},
+      {id:"d5l",n:"Protochordates: Amphioxus",h:"प्रोटोकॉर्डेटा",kind:"point",d:"Have a notochord at some stage but no backbone."},
+      {id:"d5m",n:"Vertebrates: backbone",h:"कशेरुकी",kind:"section",kids:[
+        {id:"d5n",n:"Fish: fins and gills",h:"मछली",kind:"point",d:"Aquatic; mostly scales; mostly lay eggs."},
+        {id:"d5o",n:"Amphibians: frog",h:"उभयचर",kind:"point",d:"Moist skin; young breathe by gills, adults mostly by lungs and skin."},
+        {id:"d5p",n:"Reptiles: lizard, snake",h:"सरीसृप",kind:"point",d:"Dry scaly skin; mostly lay eggs on land."},
+        {id:"d5q",n:"Birds: feathers, hollow bones",h:"पक्षी",kind:"point",d:"Lay eggs; bodies adapted for flight."},
+        {id:"d5r",n:"Mammals: hair and milk",h:"स्तनधारी",kind:"point",d:"Mammary glands feed the young; most give birth to them."}]}]},
+    {id:"d6",n:"Viruses and partnerships",s:"6 · Viruses",h:"वायरस व सहजीवन",kind:"section",topic:"acellular",kids:[
+      {id:"d6a",n:"Virus: not a cell",h:"वायरस",kind:"point",d:"Genetic material in a protein coat; multiplies only inside a host cell."},
+      {id:"d6b",n:"Why viruses are in no kingdom",h:"किसी जगत में क्यों नहीं",kind:"point",d:"Kingdoms are built on cells, and viruses have none."},
+      {id:"d6c",n:"Lichen: alga + fungus",h:"लाइकेन",kind:"point",d:"Alga makes food, fungus protects. Sensitive to air pollution, so a bioindicator."},
+      {id:"d6d",n:"Ecological roles",h:"पारिस्थितिक भूमिका",kind:"point",d:"Producers make food, consumers eat, decomposers recycle."}]},
+    {id:"d7",n:"Naming and levels",s:"7 · Naming",h:"नामकरण व पदानुक्रम",kind:"section",kids:[
+      {id:"d7a",n:"Seven levels",h:"वर्गीकरण पदानुक्रम",kind:"point",d:"Kingdom → Phylum → Class → Order → Family → Genus → Species; going down, members share more."},
+      {id:"d7b",n:"Binomial name: Linnaeus",h:"द्विनाम पद्धति",kind:"point",d:"Genus + species, one Latinised name used worldwide."},
+      {id:"d7c",n:"Three writing rules",h:"लिखने के नियम",kind:"point",d:"Genus starts with a capital, species is lower case; italics in print, underlined by hand."},
+      {id:"d7d",n:"Examples to remember",h:"उदाहरण",kind:"point",d:"Tiger: Panthera tigris. Lion: Panthera leo. Mango: Mangifera indica. Pea: Pisum sativum."}]},
+    {id:"d8",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
+      {id:"d8a",n:"Monera or Protista? Check nucleus",h:"केंद्रक देखें",kind:"point",d:"Both can be one-celled; only protists have a membrane-bound nucleus."},
+      {id:"d8b",n:"Yeast is one-celled but a fungus",h:"यीस्ट",kind:"point",d:"It has a chitin wall and absorbs food."},
+      {id:"d8c",n:"Ferns have no seeds",h:"बीज नहीं",kind:"point",d:"Vascular tissue separates them from mosses; neither group makes seeds."},
+      {id:"d8d",n:"Chordate is not always vertebrate",h:"रज्जुकी ≠ कशेरुकी",kind:"point",d:"Amphioxus has a notochord but no backbone."},
+      {id:"d8e",n:"Molluscs are not segmented",h:"खंड रहित",kind:"point",d:"The textbook page calls the body segmented; molluscs are unsegmented."},
+      {id:"d8f",n:"Genus is narrower than class",h:"वंश बनाम वर्ग",kind:"point",d:"A genus has fewer members with more features in common."}]}
+  ],
+  xlinks:[["d2d","d8a","kingdom test"],["d3a","d8a","compare"],["d3g","d8b","one-celled fungus"],["d4c","d8c","compare"],["d5l","d8d","compare"],["d5j","d8e","textbook correction"],["d7a","d8f","levels"],["d6a","d6b","acellular"],["d3f","d6d","decomposers"],["d2e","d1d","DNA evidence"],["d5h","d5i","both segmented"]],
+  lesson:{},
+  kc:{0:["d1","d1c"],1:["d2d","d3","d4","d5"],2:["d4","d5"],3:["d7b","d7c"],4:["d6a","d6b"]},
+  images:{"d2d":["class9/biology/five_kingdoms"],"d3e":["class9/biology/fungi_structure"],"d6a":["class9/biology/bacteriophage_virus"],"d4":["class9/biology/specimen_identification"]},
+  prac:{nodes:["d4","d5"],items:[{act:"lab",n:8,label:"Practical 8 · identify specimens"}]}
 }}};
 const W=w=>typeof window!=="undefined"?window:globalThis;
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
