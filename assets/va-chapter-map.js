@@ -816,6 +816,92 @@ ix2:{
   kc:{"0":["r1"],"1":["r2"],"2":["r3","r4"],"3":["r5"],"4":["r6"],"5":["r7"]},
   images:{},
   prac:{nodes:[],items:[]}
+},ix12:{
+  num:10,title:"Sound Waves: Characteristics and Applications",short:"Sound",shortHi:"ध्वनि",pages:"pp. 185–207",
+  book:[
+    {id:"s1",n:"Production of sound",s:"1 · Production",h:"ध्वनि का उत्पादन",kind:"section",topic:"source",kids:[
+      {id:"s1a",n:"Vibration",h:"कंपन",kind:"point",d:"Periodic to-and-fro motion of an object. Sound is produced by vibrating objects and stops when vibration stops."},
+      {id:"s1b",n:"Source of sound",h:"ध्वनि स्रोत",kind:"point",d:"The vibrating object that produces the sound."},
+      {id:"s1c",n:"What can vibrate",h:"क्या-क्या कंपन करता है",kind:"section",d:"Different sources, same cause.",kids:[
+        {id:"s1ca",n:"Strings and membranes",h:"तार और झिल्ली",kind:"point",d:"Stretched strings and drum skins."},
+        {id:"s1cb",n:"Air columns",h:"वायु स्तंभ",kind:"point",d:"Air inside a hollow pipe, as in a bansuri."},
+        {id:"s1cc",n:"Struck solids",h:"आघात वाले ठोस",kind:"point",d:"Metals that ring when hit."}]},
+      {id:"s1d",n:"Living sources",h:"जीवों में ध्वनि",kind:"section",d:"Animals make sound in different ways.",kids:[
+        {id:"s1da",n:"Vocal cords",h:"स्वर-रज्जु",kind:"point",d:"Stretched flaps in the larynx vibrate; tongue, lips, mouth and nose shape speech."},
+        {id:"s1db",n:"Insects",h:"कीट",kind:"point",d:"Grasshoppers and crickets rub wings or legs."}]},
+      {id:"s1e",n:"Tuning fork",h:"स्वरित्र",kind:"point",d:"U-shaped steel or aluminium bar with a stem and two prongs; gives nearly a single frequency."}]},
+    {id:"s2",n:"Sound needs a medium",s:"2 · Medium",h:"ध्वनि को माध्यम चाहिए",kind:"section",kids:[
+      {id:"s2a",n:"Medium",h:"माध्यम",kind:"point",d:"The material through which sound travels."},
+      {id:"s2b",n:"Solids, liquids, gases",h:"ठोस, द्रव, गैस",kind:"point",d:"Sound travels through all three."},
+      {id:"s2c",n:"Not through vacuum",h:"निर्वात में नहीं",kind:"section",d:"No particles, so no sound.",kids:[
+        {id:"s2ca",n:"Bell-jar experiment",h:"बेलजार प्रयोग",kind:"point",d:"As air is pumped out, the ringing bell grows faint, then almost silent, though it is seen ringing."},
+        {id:"s2cb",n:"Space",h:"अंतरिक्ष",kind:"point",d:"Near vacuum: astronauts talk through devices in their suits."}]},
+      {id:"s2d",n:"Mechanical wave",h:"यांत्रिक तरंग",kind:"point",d:"A wave that needs a material medium; sound is one."}]},
+    {id:"s3",n:"How sound travels as a wave",s:"3 · Sound wave",h:"ध्वनि तरंग",kind:"section",topic:"wave",kids:[
+      {id:"s3a",n:"Sound wave",h:"ध्वनि तरंग की परिभाषा",kind:"point",d:"Alternate compressions and rarefactions moving through a medium, without the medium itself flowing."},
+      {id:"s3b",n:"Compression (C)",h:"संपीडन",kind:"point",d:"Region of higher than average density, made as the source moves forward."},
+      {id:"s3c",n:"Rarefaction (R)",h:"विरलन",kind:"point",d:"Region of lower than average density, made as the source moves back."},
+      {id:"s3d",n:"Motion of particles",h:"कणों की गति",kind:"point",d:"Each particle only oscillates about its mean position and passes the disturbance on by collision."},
+      {id:"s3e",n:"Energy, not matter",h:"ऊर्जा का स्थानांतरण",kind:"point",d:"The wave carries energy from source to listener; particles do not travel with it."},
+      {id:"s3f",n:"Longitudinal wave",h:"अनुदैर्ध्य तरंग",kind:"section",d:"Particles vibrate parallel to the direction of propagation.",kids:[
+        {id:"s3fa",n:"Transverse wave",h:"अनुप्रस्थ तरंग",kind:"point",d:"Contrast: vibration is perpendicular to propagation, as in light, which needs no medium."}]},
+      {id:"s3g",n:"Spreading out",h:"सभी दिशाओं में फैलाव",kind:"point",d:"A small source sends spherical waves in all directions."}]},
+    {id:"s4",n:"Graph of a sound wave",s:"4 · Wave graph",h:"ध्वनि तरंग का आलेख",kind:"section",kids:[
+      {id:"s4a",n:"Axes",h:"अक्ष",kind:"point",d:"Distance on x-axis, density of the medium on y-axis."},
+      {id:"s4b",n:"Average density line",h:"औसत घनत्व रेखा",kind:"point",d:"Dashed line; the curve rises above and falls below it."},
+      {id:"s4c",n:"Crest",h:"शीर्ष",kind:"point",d:"Highest point: maximum density, the middle of a compression."},
+      {id:"s4d",n:"Trough",h:"गर्त",kind:"point",d:"Lowest point: minimum density, the middle of a rarefaction."}]},
+    {id:"s5",n:"Wavelength, frequency and time period",s:"5 · λ, ν, T",h:"तरंगदैर्घ्य, आवृत्ति, आवर्तकाल",kind:"section",kids:[
+      {id:"s5a",n:"Wavelength (λ)",h:"तरंगदैर्घ्य",kind:"point",d:"Distance between two consecutive crests or troughs; unit metre."},
+      {id:"s5b",n:"One oscillation",h:"एक दोलन",kind:"point",d:"At a fixed point, density goes maximum → minimum → maximum."},
+      {id:"s5c",n:"Frequency (ν)",h:"आवृत्ति",kind:"point",d:"Oscillations per unit time; unit hertz (Hz) or s⁻¹."},
+      {id:"s5d",n:"Time period (T)",h:"आवर्तकाल",kind:"point",d:"Time for one complete oscillation; unit second."},
+      {id:"s5e",n:"T and ν",h:"T और ν का संबंध",kind:"point",d:"T × ν = 1: higher frequency means shorter time period."}]},
+    {id:"s6",n:"Amplitude and intensity",s:"6 · Loud and strong",h:"आयाम और तीव्रता",kind:"section",kids:[
+      {id:"s6a",n:"Amplitude",h:"आयाम",kind:"point",d:"Maximum change in density from the average, in a compression or rarefaction."},
+      {id:"s6b",n:"Amplitude and energy",h:"आयाम और ऊर्जा",kind:"point",d:"Larger amplitude carries more energy; a harder strike gives it."},
+      {id:"s6c",n:"Intensity",h:"तीव्रता",kind:"point",d:"Sound energy crossing unit area, held perpendicular to the wave, in unit time."},
+      {id:"s6d",n:"Fall with distance",h:"दूरी के साथ कमी",kind:"point",d:"The same energy spreads over a larger area, so intensity decreases."}]},
+    {id:"s7",n:"Speed of sound",s:"7 · Speed",h:"ध्वनि की चाल",kind:"section",kids:[
+      {id:"s7a",n:"Meaning",h:"अर्थ",kind:"point",d:"Distance a crest or trough travels in unit time."},
+      {id:"s7b",n:"v = νλ",h:"v = νλ",kind:"point",d:"In one period T the wave moves one wavelength: v = λ / T = νλ."},
+      {id:"s7c",n:"Depends on medium",h:"माध्यम पर निर्भर",kind:"section",d:"Fastest in solids, slower in liquids, slowest in gases.",kids:[
+        {id:"s7ca",n:"Typical values",h:"सामान्य मान",kind:"point",d:"At 15 °C: steel 5000, water 1500, air 340 m s⁻¹."}]},
+      {id:"s7d",n:"Temperature and humidity",h:"ताप और आर्द्रता",kind:"point",d:"Speed in air rises with both: about 331 m s⁻¹ at 0 °C, 344 m s⁻¹ at 22 °C."},
+      {id:"s7e",n:"Not on frequency",h:"आवृत्ति पर नहीं",kind:"point",d:"In air, changing frequency changes the wavelength, not the speed."}]},
+    {id:"s8",n:"Human perception of sound",s:"8 · Hearing",h:"ध्वनि की अनुभूति",kind:"section",kids:[
+      {id:"s8a",n:"Pitch",h:"तारत्व",kind:"point",d:"How we sense frequency: high frequency sounds shrill, low frequency deep."},
+      {id:"s8b",n:"Loudness",h:"प्रबलता",kind:"point",d:"How we sense amplitude; it falls as we move away."},
+      {id:"s8c",n:"Loudness is not intensity",h:"प्रबलता और तीव्रता",kind:"point",d:"Intensity can be measured; loudness depends on the listener."},
+      {id:"s8d",n:"Frequency ranges",h:"आवृत्ति परास",kind:"section",d:"Grouped by what humans can hear.",kids:[
+        {id:"s8da",n:"Audible: 20 Hz–20 kHz",h:"श्रव्य",kind:"point",d:"Human range; it varies and shrinks with age."},
+        {id:"s8db",n:"Infrasonic: below 20 Hz",h:"अवश्रव्य",kind:"point",d:"Elephants can detect it."},
+        {id:"s8dc",n:"Ultrasonic: above 20 kHz",h:"पराश्रव्य",kind:"point",d:"Dogs, cats, bats and dolphins can detect it."}]},
+      {id:"s8e",n:"How the ear hears",h:"कान कैसे सुनता है",kind:"point",d:"Eardrum vibrates → tiny bones amplify → cochlea makes electrical signals → brain."},
+      {id:"s8f",n:"Two ears",h:"दो कान",kind:"point",d:"The tiny time gap between them tells the direction of the source."},
+      {id:"s8g",n:"Noise",h:"शोर",kind:"point",d:"Unwanted or harmful sound; loudness is measured in decibels (dB) and long loud exposure harms hearing."}]},
+    {id:"s9",n:"Reflection of sound",s:"9 · Reflection",h:"ध्वनि का परावर्तन",kind:"section",topic:"echo",kids:[
+      {id:"s9a",n:"Laws of reflection",h:"परावर्तन के नियम",kind:"point",d:"Incident and reflected directions make equal angles with the normal; all three lie in one plane."},
+      {id:"s9b",n:"Echo",h:"प्रतिध्वनि",kind:"section",d:"The reflected sound heard separately after the original.",kids:[
+        {id:"s9ba",n:"0.1 s condition",h:"0.1 s की शर्त",kind:"point",d:"Two sounds are heard separately only if at least 0.1 s apart."},
+        {id:"s9bb",n:"Minimum distance 17 m",h:"न्यूनतम दूरी",kind:"point",d:"At 340 m s⁻¹ sound goes 34 m in 0.1 s: there and back."},
+        {id:"s9bc",n:"Surfaces",h:"परावर्तक सतह",kind:"point",d:"Hard smooth surfaces reflect well; soft ones absorb; rough ones scatter."}]},
+      {id:"s9c",n:"Reverberation",h:"अनुरणन",kind:"section",d:"Sound persisting due to repeated reflections arriving too close together to separate.",kids:[
+        {id:"s9ca",n:"Control in halls",h:"सभागार में नियंत्रण",kind:"point",d:"Panels, curtains, soft seats absorb extra reflections so speech stays clear."}]}]},
+    {id:"s10",n:"Uses of ultrasonic and infrasonic waves",s:"10 · Ultra and infra",h:"पराश्रव्य व अवश्रव्य के उपयोग",kind:"section",kids:[
+      {id:"s10a",n:"Infrasonic uses",h:"अवश्रव्य के उपयोग",kind:"point",d:"Detecting earthquakes, volcanic eruptions and severe storms."},
+      {id:"s10b",n:"Ultrasonic uses",h:"पराश्रव्य के उपयोग",kind:"section",d:"Medicine and industry.",kids:[
+        {id:"s10ba",n:"Medical",h:"चिकित्सा",kind:"point",d:"Ultrasonography images internal organs; breaking kidney stones."},
+        {id:"s10bb",n:"Industrial",h:"उद्योग",kind:"point",d:"Welding, cleaning delicate parts, finding flaws inside metal blocks."}]},
+      {id:"s10c",n:"Echolocation",h:"प्रतिध्वनि-निर्धारण",kind:"point",d:"Locating objects from reflected sound: bats, dolphins, whales, some birds."},
+      {id:"s10d",n:"Sonar",h:"सोनार",kind:"section",d:"Sound navigation and ranging: ultrasonic echoes give distance, direction and speed under water.",kids:[
+        {id:"s10da",n:"Distance from echo time",h:"गहराई का सूत्र",kind:"point",d:"d = v × t / 2, since the signal goes and returns."}]}]}
+  ],
+  xlinks:[["s5c","s8a","heard as"],["s6a","s8b","heard as"],["s9b","s10d","used in"]],
+  lesson:{},
+  kc:{"0":["s1"],"1":["s3"],"2":["s4"],"3":["s5","s6"],"4":["s8"],"5":["s2","s7"],"6":["s9"]},
+  images:{},
+  prac:{nodes:[],items:[]}
 }}};
 const W=w=>typeof window!=="undefined"?window:globalThis;
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
