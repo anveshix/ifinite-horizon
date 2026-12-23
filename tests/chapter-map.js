@@ -137,6 +137,27 @@ for (const kp of Object.keys(M.DATA.ix)) {
   assert(!g.includes("…"), kp + " centre label is not cut off");
 }
 
+// ---------- Class X maps and IX Earth system (va-chapter-map-more.js) ----------
+const more = fs.readFileSync(path.join(__dirname, "..", "assets", "va-chapter-map-more.js"), "utf8");
+assert(!more.includes("\uFFFD"), "no U+FFFD in the added maps");
+const before = Object.keys(M.DATA.ix);
+require(path.join(__dirname, "..", "assets", "va-chapter-map-more.js"));
+const added = Object.keys(M.DATA.ix).filter(k => !before.includes(k));
+assert(added.join() === "ch1,ch2,ch3,ch4,ch5,ch6,ch7,ch8,ch9,ch10,ch11,ch12,ch13,ix8", "added chapters: " + added);
+for (const kp of added) {
+  const data = M.DATA.ix[kp], all = [];
+  (function wf(ns) { ns.forEach(n => { all.push(n); if (n.kids) wf(n.kids); }); })(data.book);
+  assert(new Set(all.map(n => n.id)).size === all.length, kp + " node ids unique");
+  assert(all.every(n => n.n && n.h && (n.d || n.kids)), kp + " every node is bilingual and says something");
+  assert(!all.some(n => /\bactivity\b(?! series)|exam trap|solved|worked (example|problem)|numerical|practice|practise|practical/i.test(n.n)), kp + " textbook content only");
+  assert(all.length <= 140, kp + " stays revisable");
+  const g = M.render({ kp, title: data.title, hi: data.shortHi, topics: [] });
+  assert((g.match(/data-cm-node=/g) || []).length === data.book.length, kp + " opens collapsed");
+  assert(!g.split('class="cm-chapter"')[1].split("</g>")[0].includes("\u2026"), kp + " centre label is not cut off");
+  console.log("Chapter map " + kp + " OK \u00b7 " + data.book.length + " branches, " + all.length + " topics");
+}
+assert(htmlPage.includes("va-chapter-map-more.js"), "added maps script tag present");
+
 // wire() runs on every chapter open; a missing helper here breaks the whole syllabus panel
 const stub = { dataset: {}, addEventListener: () => 0 };
 M.wire({ querySelector: () => stub });
