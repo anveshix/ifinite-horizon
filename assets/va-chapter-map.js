@@ -310,7 +310,7 @@ ix2:{
   images:{"d2d":["class9/biology/five_kingdoms"],"d3e":["class9/biology/fungi_structure"],"d6a":["class9/biology/bacteriophage_virus"],"d4":["class9/biology/specimen_identification"]},
   prac:{nodes:["d4","d5"],items:[{act:"lab",n:8,label:"Practical 8 · identify specimens"}]}
 },ix5:{
-  num:5,title:"Exploring Mixtures and their Separation",pages:"pp. 72–93",
+  num:5,title:"Exploring Mixtures and their Separation",short:"Mixtures",shortHi:"मिश्रण",pages:"pp. 72–93",
   book:[
     {id:"m1",n:"Kinds of mixtures",s:"1 · Mixtures",h:"मिश्रण के प्रकार",kind:"section",topic:"types",kids:[
       {id:"m1a",n:"Homogeneous: uniform throughout",h:"समांगी",kind:"point",d:"A solution, e.g. salt water, vinegar, soda."},
@@ -331,13 +331,13 @@ ix2:{
       {id:"m3b",n:"Solids: more when hot",h:"ठोस",kind:"point",d:"Solubility of most solids rises with temperature; common salt changes very little."},
       {id:"m3c",n:"Gases: less when hot",h:"गैस",kind:"point",d:"Solubility of gases in liquids falls as temperature rises."},
       {id:"m3d",n:"Reading a solubility curve",h:"विलेयता वक्र",kind:"point",d:"Steeper curve: more crystals on cooling. Potassium nitrate: 62 g per 100 g water at 40 °C, so 31 g in 50 g."}]},
-    {id:"m4",n:"Separating homogeneous mixtures",s:"4 · Homogeneous",h:"समांगी का पृथक्करण",kind:"section",topic:"lab",kids:[
+    {id:"m4",n:"Separating homogeneous mixtures",s:"4 · Uniform",h:"समांगी का पृथक्करण",kind:"section",topic:"lab",kids:[
       {id:"m4a",n:"Evaporation: keep the solid",h:"वाष्पीकरण",kind:"point",d:"The solvent escapes and is lost, e.g. salt from sea water."},
       {id:"m4b",n:"Crystallisation: pure crystals",h:"क्रिस्टलीकरण",kind:"point",d:"Cool a hot saturated solution; slow cooling gives bigger crystals. E.g. copper sulfate."},
       {id:"m4c",n:"Distillation: get the liquid back",h:"आसवन",kind:"point",d:"Boil, then condense. For liquids whose boiling points differ by 25 °C or more, e.g. acetone (56 °C) and water."},
       {id:"m4d",n:"Fractional distillation",h:"प्रभाजी आसवन",kind:"point",d:"For boiling points closer than 25 °C; separates petroleum into gas, petrol, kerosene, diesel."},
       {id:"m4e",n:"Paper chromatography",h:"पेपर क्रोमैटोग्राफी",kind:"point",d:"Dyes move at different speeds up the paper. Draw the line in pencil; keep the solvent below the spot."}]},
-    {id:"m5",n:"Separating heterogeneous mixtures",s:"5 · Heterogeneous",h:"विषमांगी का पृथक्करण",kind:"section",topic:"lab",kids:[
+    {id:"m5",n:"Separating heterogeneous mixtures",s:"5 · Non-uniform",h:"विषमांगी का पृथक्करण",kind:"section",topic:"lab",kids:[
       {id:"m5a",n:"Filtration and decantation",h:"छानना व निथारना",kind:"point",d:"Remove large insoluble particles; fine ones may pass through."},
       {id:"m5b",n:"Separating funnel",h:"पृथक्कारी कीप",kind:"point",d:"Immiscible liquids form layers by density; drain the lower one. Water below, oil above."},
       {id:"m5c",n:"Sublimation",h:"ऊर्ध्वपातन",kind:"point",d:"Camphor or naphthalene goes solid → vapour and deposits back as solid; sand stays."},
@@ -518,7 +518,7 @@ function canvasHtml(m,L){
     const n=p.node;
     h+=svgNode(p,{near:near.has(n.id),dim:false});
   });
-  h+=`</g><g class="cm-chapter"><rect x="14" y="${ry-32}" width="136" height="64" rx="18"/><text x="82" y="${ry-2}" text-anchor="middle">${esc(cut(m.ch.title,14))}</text>${m.ch.hi?`<text class="cm-s" x="82" y="${ry+18}" text-anchor="middle">${esc(cut(m.ch.hi,18))}</text>`:""}</g></svg>`;
+  h+=`</g><g class="cm-chapter"><rect x="14" y="${ry-32}" width="136" height="64" rx="18"/><text x="82" y="${ry-2}" text-anchor="middle">${esc(cut(m.d.short||m.ch.title,14))}</text>${m.ch.hi?`<text class="cm-s" x="82" y="${ry+18}" text-anchor="middle">${esc(cut(m.d.shortHi||m.ch.hi,18))}</text>`:""}</g></svg>`;
   return h;
 }
 function actBtn(cls,label,attrs){return `<button type="button" class="cm-a ${cls||""}" ${attrs}>${label}</button>`}
