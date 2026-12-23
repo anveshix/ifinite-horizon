@@ -12,8 +12,7 @@ const DATA={ix:{ix1:{
         {id:"c1d_0",n:"Parts of the microscope",h:"सूक्ष्मदर्शी के भाग",kind:"point",d:"Eyepiece, body tube, objective lens, stage, mirror, coarse and fine adjustment knobs, arm and base."},
         {id:"c1d_1",n:"Three things to improve",h:"तीन विशेषताएँ",kind:"point",d:"Resolution (clarity), contrast (difference in brightness) and magnification."}]},
       {id:"c1e",n:"Electron microscope",h:"इलेक्ट्रॉन सूक्ष्मदर्शी",kind:"point",d:"Uses an electron beam to show detail at nanometre scale."},
-      {id:"c1g",n:"Resolution ≠ magnification",h:"विभेदन व आवर्धन",kind:"point",d:"Magnification enlarges; resolution separates two close points; contrast makes parts stand out."},
-      {id:"c1f",n:"Numerical: estimate cell size",h:"कोशिका का आकार निकालना",kind:"point",d:"Field diameter ÷ cells across it: 5000 µm ÷ 25 = 200 µm (1 mm = 1000 µm)."}]},
+      {id:"c1g",n:"Resolution ≠ magnification",h:"विभेदन व आवर्धन",kind:"point",d:"Magnification enlarges; resolution separates two close points; contrast makes parts stand out."}]},
     {id:"c6",n:"Cell theory",s:"2 · Theory",h:"कोशिका सिद्धांत",kind:"section",topic:"discovery",kids:[
       {id:"c6a",n:"Schleiden 1838 · Schwann 1839",h:"श्लाइडेन व श्वान",kind:"point",d:"All plants and all animals are made of cells."},
       {id:"c6b",n:"Virchow 1855: cells from cells",h:"विरचो",kind:"point",d:"New cells form only from pre-existing cells."},
@@ -33,13 +32,11 @@ const DATA={ix:{ix1:{
         {id:"c21e",n:"Isotonic · hypotonic · hypertonic",h:"समपरासारी · अल्प · अति",kind:"section",d:"Isotonic: no net change. Hypotonic outside: cell swells. Hypertonic outside: cell shrinks.",kids:[
         {id:"c21e_0",n:"Isotonic: no net change",h:"समपरासारी",kind:"point",d:"Same solute concentration inside and outside."},
         {id:"c21e_1",n:"Hypotonic: cell swells",h:"अल्पपरासारी",kind:"point",d:"Outside is more dilute, so water enters."},
-        {id:"c21e_2",n:"Hypertonic: cell shrinks",h:"अतिपरासारी",kind:"point",d:"Outside is more concentrated, so water leaves."},
-        {id:"c21e_3",n:"Potato test",h:"आलू का प्रयोग",kind:"point",d:"Gains weight in plain water, loses weight in 20% salt or sugar solution."}]}]},
+        {id:"c21e_2",n:"Hypertonic: cell shrinks",h:"अतिपरासारी",kind:"point",d:"Outside is more concentrated, so water leaves."}]}]},
       {id:"c22",n:"Cell wall",h:"कोशिका भित्ति",kind:"section",topic:"osmosis",kids:[
         {id:"c22c",n:"Cellulose: support, yet permeable",h:"सेल्युलोस",kind:"point",d:"Keeps plants upright; lets water and dissolved substances through."},
         {id:"c22d",n:"Plants, fungi, bacteria — not animals",h:"किनमें होती है",kind:"point",d:"Without a wall, animal cells can change shape."},
-        {id:"c22b",n:"Plasmolysis",h:"जीवद्रव्य कुंचन",kind:"point",d:"In strong sugar solution the membrane and contents shrink away from the wall."},
-        {id:"c22a",n:"Stain to see: onion and cheek",h:"अभिरंजन",kind:"point",d:"Safranin for onion peel, methylene blue for cheek cells. Onion cells are box-shaped; cheek cells irregular."}]}]},
+        {id:"c22b",n:"Plasmolysis",h:"जीवद्रव्य कुंचन",kind:"point",d:"In strong sugar solution the membrane and contents shrink away from the wall."}]}]},
     {id:"c3",n:"Kinds of cells",s:"4 · Cell types",h:"कोशिकाओं के प्रकार",kind:"section",topic:"cell",kids:[
       {id:"c3a",n:"Membrane · cytoplasm · nucleus",h:"कोशिका के मूल भाग",kind:"point",d:"Cytoplasm is the jelly-like substance that holds the organelles."},
       {id:"c3b",n:"Plant vs animal cell",h:"पादप व जंतु कोशिका",kind:"point",d:"Plant: cell wall, chloroplasts, large central vacuole. Animal: none of the first two; vacuoles small or absent."},
@@ -62,8 +59,7 @@ const DATA={ix:{ix1:{
         {id:"c43_1",n:"Smooth ER",h:"चिकनी ER",kind:"point",d:"No ribosomes; makes and stores fats and hormones."},
         {id:"c43_2",n:"Joined to nucleus",h:"केन्द्रक से जुड़ी",kind:"point",d:"Continuous with the outer nuclear membrane."}]},
       {id:"c44",n:"Golgi: packs and dispatches",h:"गॉल्जी उपकरण",kind:"section",d:"Modifies, sorts and packs proteins and lipids.",kids:[
-        {id:"c44_0",n:"Vesicles",h:"पुटिकाएँ",kind:"point",d:"Carry products for secretion or form lysosomes."},
-        {id:"c44_1",n:"Camillo Golgi, 1898",h:"कैमिलो गॉल्जी",kind:"point",d:"Saw it in barn owl nerve cells; confirmed later by electron microscope."}]},
+        {id:"c44_0",n:"Vesicles",h:"पुटिकाएँ",kind:"point",d:"Carry products for secretion or form lysosomes."}]},
       {id:"c45",n:"Lysosomes: clean-up",h:"लाइसोसोम",kind:"section",d:"Enzyme sacs that digest waste and worn-out parts.",kids:[
         {id:"c45_0",n:"Single membrane, many enzymes",h:"एकल झिल्ली",kind:"point",d:"Break down proteins, carbohydrates, fats and worn-out parts; products are reused."},
         {id:"c45_1",n:"Role in fertilisation",h:"निषेचन में भूमिका",kind:"point",d:"Enzymes in sperm help break the egg's outer layer."}]},
@@ -87,8 +83,7 @@ const DATA={ix:{ix1:{
     {id:"c5",n:"Cell division",s:"6 · Division",h:"कोशिका विभाजन",kind:"section",topic:"division",kids:[
       {id:"c5a",n:"Why cells divide",h:"विभाजन क्यों",kind:"section",d:"For growth, repair and replacing old or damaged cells.",kids:[
         {id:"c5a_0",n:"Cell cycle",h:"कोशिका चक्र",kind:"point",d:"Eukaryotes divide in a controlled, orderly way."},
-        {id:"c5a_1",n:"Daily replacement",h:"प्रतिदिन नवीनीकरण",kind:"point",d:"Hundreds of billions of cells, about 1%, are replaced each day."},
-        {id:"c5a_2",n:"Seeing division",h:"विभाजन देखना",kind:"point",d:"Onion root tips divide continuously; soften with HCl, stain with aceto-carmine."}]},
+        {id:"c5a_1",n:"Daily replacement",h:"प्रतिदिन नवीनीकरण",kind:"point",d:"Hundreds of billions of cells, about 1%, are replaced each day."}]},
       {id:"c51",n:"Mitosis and meiosis",h:"समसूत्री व अर्धसूत्री",kind:"section",topic:"division",kids:[
         {id:"c51a",n:"Mitosis: 2 identical cells",h:"समसूत्री विभाजन",kind:"section",d:"Same chromosome number; for growth and repair.",kids:[
         {id:"c51a_0",n:"Where and why",h:"कहाँ व क्यों",kind:"point",d:"Body cells: growth, repair and asexual reproduction."},
@@ -102,23 +97,13 @@ const DATA={ix:{ix1:{
       {id:"c61a",n:"Contact inhibition, lost in cancer",h:"संपर्क अवरोध",kind:"point",d:"Normal animal cells stop dividing on contact; cancer cells do not."},
       {id:"c61b",n:"Programmed cell death",h:"नियोजित कोशिका मृत्यु",kind:"point",d:"Controlled self-destruction, e.g. it separates the fingers of an embryo."},
       {id:"c61c",n:"Benign vs malignant tumour",h:"अर्बुद",kind:"point",d:"Malignant tumours invade tissues and spread; benign ones do not."},
-      {id:"c61d",n:"Totipotency and cell culture",h:"पूर्णशक्तता व संवर्धन",kind:"point",d:"A living plant cell can grow into a whole plant (Haberlandt 1902); cells are grown in sterile medium."},
-      {id:"c41e",n:"Synthetic DNA cell, 2010",h:"कृत्रिम डीएनए",kind:"point",d:"Venter's team ran a bacterium on a lab-made copy of DNA."},
-      {id:"c51e",n:"India: Arun Kumar Sharma",h:"भारत का योगदान",kind:"point",d:"Developed methods to study plant chromosomes."},
-      {id:"c4m",n:"Case: Leigh syndrome",h:"लीघ सिंड्रोम",kind:"point",d:"A serious inherited disorder in which mitochondria cannot supply enough energy; nerve cells are hit hardest."}]},
-    {id:"c8",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
-      {id:"c8a",n:"Membrane is not the wall",h:"झिल्ली ≠ भित्ति",kind:"point",d:"All cells have a membrane; only some have a wall."},
-      {id:"c8b",n:"Osmosis: follow the water",h:"पानी की दिशा",kind:"point",d:"Water moves towards the more concentrated solution: raisins swell in water, grapes shrink in syrup."},
-      {id:"c8c",n:"DNA outside the nucleus",h:"केंद्रक के बाहर डीएनए",kind:"point",d:"Mitochondria and chloroplasts carry their own DNA."},
-      {id:"c8d",n:"Boiled potato does not do osmosis",h:"उबला आलू",kind:"point",d:"Boiling destroys the living membrane, so it is no longer selectively permeable."},
-      {id:"c8g",n:"Path: ER → Golgi → membrane",h:"मार्ग",kind:"point",d:"Proteins and lipids are made on the ER, packed by the Golgi, then delivered."},
-      {id:"c8e",n:"Gametes come from meiosis",h:"युग्मक",kind:"point",d:"Not from mitosis: the number must be halved."}]}
+      {id:"c61d",n:"Totipotency and cell culture",h:"पूर्णशक्तता व संवर्धन",kind:"point",d:"A living plant cell can grow into a whole plant (Haberlandt 1902); cells are grown in sterile medium."}]}
   ],
-  xlinks:[["c21d","c8b","water direction"],["c21","c8a","membrane vs wall"],["c22","c8a","membrane vs wall"],["c46","c8c","own DNA"],["c47a","c8c","own DNA"],["c22b","c21e","hypertonic"],["c43","c8g","membrane path"],["c44","c8g","membrane path"],["c41c","c51a","chromosomes divide"],["c51b","c8e","gametes"],["c61a","c51c","tumours"],["c46","c4m","energy failure"],["c1c","c6a","discovery → theory"]],
+  xlinks:[["c22b","c21e","hypertonic"],["c41c","c51a","chromosomes divide"],["c61a","c51c","tumours"],["c1c","c6a","discovery → theory"]],
   lesson:{0:["c1"],1:["c6"],2:["c3","c3b"],3:["c21","c22"],4:["c4"],5:["c5","c51"],6:["c61"]},
-  kc:{0:["c1c"],1:["c3b"],2:["c3c","c3d"],3:["c4","c41","c46","c47a","c43","c48","c21","c22"],4:["c21","c21a"],5:["c51","c51c"],6:["c41e","c61d"]},
+  kc:{0:["c1c"],1:["c3b"],2:["c3c","c3d"],3:["c4","c41","c46","c47a","c43","c48","c21","c22"],4:["c21","c21a"],5:["c51","c51c"],6:["c61d"]},
   images:{"c6":["class9/biology/cell_discovery"],"c21f":["class9/biology/cell_membrane"],"c21e":["class9/biology/osmosis_tonicity"],"c41":["class9/biology/cell_nucleus"],"c46":["class9/biology/cell_mitochondria"],"c51":["class10/biology/cell_cycle_division"],"c1d":["class9/biology/compound_microscope"]},
-  prac:{nodes:["c22a"],items:[{act:"lab",n:4,label:"Practical 4 · stained mounts"},{act:"lab",n:"cell-osmosis",label:"Potato osmosis · record data"},{act:"lab",n:"cell-size",label:"Cell-size inquiry"}]}
+  prac:{nodes:[],items:[]}
 },
 ix2:{
   num:3,title:"Tissues in Action",pages:"pp. 28–47",lessonGlobal:"VA_TISSUE_CONTENT",
@@ -190,8 +175,7 @@ ix2:{
       {id:"b6",n:"Skeleton",h:"कंकाल",kind:"section",topic:"joint",kids:[
         {id:"b6a",n:"Skull, backbone, rib cage",h:"खोपड़ी · मेरुदंड · पसली पिंजर",kind:"point",d:"They protect the brain, spinal cord, heart and lungs."},
         {id:"b6b",n:"12 pairs of ribs",h:"पसलियाँ",kind:"point",d:"The cage moves as we breathe."},
-        {id:"b6_0",n:"Vertebral column",h:"कशेरुक दंड",kind:"point",d:"Vertebrae with cartilage discs: support, cushion and bending; protects spinal cord."},
-        {id:"b6_1",n:"Share of body weight",h:"शरीर भार में अंश",kind:"point",d:"Adult skeleton is about 12–15%."}]}]},
+        {id:"b6_0",n:"Vertebral column",h:"कशेरुक दंड",kind:"point",d:"Vertebrae with cartilage discs: support, cushion and bending; protects spinal cord."}]}]},
     {id:"b6h",n:"Care and recovery",s:"6 · Care",h:"देखभाल",kind:"section",topic:"joint",kids:[
       {id:"b6c",n:"Posture, yoga, exercise",h:"मुद्रा व योग",kind:"point",d:"Sit and lift straight; regular activity keeps muscles and bones strong."},
       {id:"b6n",n:"Food for bones and muscles",h:"पोषण",kind:"point",d:"Protein, calcium and vitamin D."},
@@ -200,21 +184,13 @@ ix2:{
       {id:"b7a",n:"Totipotency: Steward's carrot",h:"पूर्णशक्तता",kind:"point",d:"In 1958 single carrot phloem cells grew into whole plants."},
       {id:"b7b",n:"De- and re-differentiation",h:"निर्विभेदन व पुनर्विभेदन",kind:"section",d:"Cells start dividing again, form a mass, then roots and shoots.",kids:[
         {id:"b7b_0",n:"Haberlandt, 1902",h:"हैबरलैंड्ट",kind:"point",d:"Proposed that any living plant cell can form a whole plant; basis of tissue culture."},
-        {id:"b7b_1",n:"Conditions needed",h:"आवश्यक दशाएँ",kind:"point",d:"Nutrient medium with sugars and hormones, suitable light and air."}]},
-      {id:"b31b",n:"India: Guha Mukherjee, Maheshwari",h:"भारत का योगदान",kind:"point",d:"Grew a whole plant from anthers, a landmark in tissue culture."},
-      {id:"b8",n:"Agrobacterium: a gene carrier",h:"क्राउन गॉल",kind:"point",d:"It causes crown gall; scientists use its gene transfer to add genes to plants."}]},
-    {id:"b10",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
-      {id:"b10a",n:"Tendon vs ligament",h:"कंडरा ≠ स्नायु",kind:"point",d:"Tendon joins muscle to bone; ligament joins bone to bone."},
-      {id:"b10b",n:"Cardiac is striated but involuntary",h:"हृद पेशी",kind:"point",d:"Stripes do not mean voluntary."},
-      {id:"b10c",n:"Debarking can kill a tree",h:"छाल हटाना",kind:"point",d:"Phloem lies in the bark, so food stops reaching the roots."},
-      {id:"b10d",n:"Collenchyma vs sclerenchyma",h:"लचीलापन",kind:"point",d:"Choose by living or dead, and flexible or hard."},
-      {id:"b10e",n:"Meristem cells have no vacuole",h:"रसधानी नहीं",kind:"point",d:"They are busy dividing, not storing."}]}
+        {id:"b7b_1",n:"Conditions needed",h:"आवश्यक दशाएँ",kind:"point",d:"Nutrient medium with sugars and hormones, suitable light and air."}]}]}
   ],
-  xlinks:[["b22","b31c","older stems"],["b24y","b10c","food in bark"],["b32c","b10a","compare"],["b33c","b10b","compare"],["b24c","b10d","compare"],["b23c","b10e","compare"],["b5","b4a","movement"],["b33","b34","muscles follow nerves"],["b23d","b7b","reversed in culture"],["b31b","b7a","tissue culture"],["b6c","b6i","prevent injury"]],
+  xlinks:[["b22","b31c","older stems"],["b5","b4a","movement"],["b33","b34","muscles follow nerves"],["b23d","b7b","reversed in culture"],["b6c","b6i","prevent injury"]],
   lesson:{0:["b0","b1"],1:["b21","b23"],2:["b24"],3:["b24d"],4:["b31","b32"],5:["b33","b34"],6:["b4","b5"],7:["b7"]},
   kc:{0:["b0","b0b"],1:["b0a"],2:["b1"],3:["b2","b24"],4:["b2","b21"],5:["b24"],6:["b3"],7:["b31","b32","b33","b34"],8:["b4"],9:["b6h"]},
   images:{"b24c":["class9/biology/plant_tissues_schematic"],"b33":["class9/biology/tissue_muscular","class9/biology/tissue_nervous"],"b4":["class9/biology/musculoskeletal_care"],"b5":["class9/biology/skeleton_joint"]},
-  prac:{nodes:["b21"],items:[{act:"lab",n:5,label:"Practical 5 · onion-root slides"},{act:"inquiry",label:"Record root growth & graph"}]}
+  prac:{nodes:[],items:[]}
 },ix3:{
   num:11,title:"Reproduction: How Life Continues",pages:"pp. 208–227",
   book:[
@@ -281,23 +257,13 @@ ix2:{
         {id:"r6f",n:"Hormonal: oral pills",h:"गोलियाँ",kind:"point",d:"Change egg release; may have side effects; do not protect against STIs."},
         {id:"r6g",n:"IUD: Copper-T",h:"कॉपर-टी",kind:"point",d:"Placed in the uterus by a health worker; may irritate it."},
         {id:"r6h",n:"Surgical: tubes blocked",h:"शल्य विधि",kind:"point",d:"Vas deferens in males or fallopian tubes in females."}]},
-      {id:"r6i",n:"Sex determination is illegal",h:"लिंग जाँच अपराध",kind:"point",d:"Prenatal sex determination is banned in India, to stop sex-selective abortion and protect the sex ratio."},
-      {id:"r6j",n:"India's contributions",h:"भारत का योगदान",kind:"point",d:"P. Maheshwari: test-tube fertilisation in flowering plants. Subhash Mukhopadhyay: India's first test-tube baby, 1978. CDRI Lucknow: a once-a-week non-hormonal pill."}]},
-    {id:"r7",n:"Exam traps — check yourself",s:"7 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
-      {id:"r7a",n:"Pollination is not fertilisation",h:"परागण ≠ निषेचन",kind:"point",d:"Pollination moves pollen to the stigma. Fertilisation is fusion of gametes, and comes after."},
-      {id:"r7b",n:"Zygote does not implant at once",h:"रोपण तुरंत नहीं",kind:"point",d:"It first divides while travelling from the oviduct to the uterus."},
-      {id:"r7c",n:"Next period: count the cycle length",h:"अगली तारीख",kind:"point",d:"28-day cycle, last period 5 March → next about 2 April."},
-      {id:"r7d",n:"Who makes male hormone? Testes",h:"पुरुष हार्मोन",kind:"point",d:"The book's summary also names seminal vesicles and prostate, but the male hormone comes from the testes; those glands add fluid."},
-      {id:"r7e",n:"Why night flowers are white",h:"रात के फूल सफ़ेद",kind:"point",d:"Pale colour and scent are easier for night pollinators to find."}]}
+      {id:"r6i",n:"Sex determination is illegal",h:"लिंग जाँच अपराध",kind:"point",d:"Prenatal sex determination is banned in India, to stop sex-selective abortion and protect the sex ratio."}]}
   ],
-  xlinks:[
-    ["r1b","r2j","clones"],["r1d","r5g","gametes"],["r3e","r7a","order of events"],["r3k","r7a","fertilisation"],
-    ["r5m","r7b","implantation"],["r5j","r5i","cycle"],["r5h","r7c","dates"],["r5b","r7d","hormone"],["r6e","r6c","also stops STIs"],["r4a","r4b","compare"]
-  ],
+  xlinks:[["r1b","r2j","clones"],["r1d","r5g","gametes"],["r5j","r5i","cycle"],["r6e","r6c","also stops STIs"],["r4a","r4b","compare"]],
   lesson:{},
   kc:{0:["r1","r1b","r1c"],1:["r2"],2:["r3"],3:["r5"],4:["r6","r6a"],5:["r6d"]},
   images:{"r2a":["class10/biology/binary_fission"],"r2b":["class10/biology/budding_hydra"],"r2c":["class10/biology/spore_formation"],"r2d":["class10/biology/vegetative_propagation"],"r3a":["class9/biology/flower"],"r5":["class10/biology/reproductive_system"],"r6":["class9/biology/reproductive_health"]},
-  prac:{nodes:["r2b","r2c","r3a"],items:[{act:"lab",n:6,label:"Practical 6 · budding & spore slides"},{act:"lab",n:7,label:"Practical 7 · parts of a flower"}]}
+  prac:{nodes:[],items:[]}
 },ix4:{
   num:12,title:"Patterns in Life: Diversity and Classification",pages:"pp. 228–251",
   book:[
@@ -357,20 +323,13 @@ ix2:{
       {id:"d7a",n:"Seven levels",h:"वर्गीकरण पदानुक्रम",kind:"point",d:"Kingdom → Phylum → Class → Order → Family → Genus → Species; going down, members share more."},
       {id:"d7b",n:"Binomial name: Linnaeus",h:"द्विनाम पद्धति",kind:"point",d:"Genus + species, one Latinised name used worldwide."},
       {id:"d7c",n:"Three writing rules",h:"लिखने के नियम",kind:"point",d:"Genus starts with a capital, species is lower case; italics in print, underlined by hand."},
-      {id:"d7d",n:"Examples to remember",h:"उदाहरण",kind:"point",d:"Tiger: Panthera tigris. Lion: Panthera leo. Mango: Mangifera indica. Pea: Pisum sativum."}]},
-    {id:"d8",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
-      {id:"d8a",n:"Monera or Protista? Check nucleus",h:"केंद्रक देखें",kind:"point",d:"Both can be one-celled; only protists have a membrane-bound nucleus."},
-      {id:"d8b",n:"Yeast is one-celled but a fungus",h:"यीस्ट",kind:"point",d:"It has a chitin wall and absorbs food."},
-      {id:"d8c",n:"Ferns have no seeds",h:"बीज नहीं",kind:"point",d:"Vascular tissue separates them from mosses; neither group makes seeds."},
-      {id:"d8d",n:"Chordate is not always vertebrate",h:"रज्जुकी ≠ कशेरुकी",kind:"point",d:"Amphioxus has a notochord but no backbone."},
-      {id:"d8e",n:"Molluscs are not segmented",h:"खंड रहित",kind:"point",d:"The textbook page calls the body segmented; molluscs are unsegmented."},
-      {id:"d8f",n:"Genus is narrower than class",h:"वंश बनाम वर्ग",kind:"point",d:"A genus has fewer members with more features in common."}]}
+      {id:"d7d",n:"Examples to remember",h:"उदाहरण",kind:"point",d:"Tiger: Panthera tigris. Lion: Panthera leo. Mango: Mangifera indica. Pea: Pisum sativum."}]}
   ],
-  xlinks:[["d2d","d8a","kingdom test"],["d3a","d8a","compare"],["d3g","d8b","one-celled fungus"],["d4c","d8c","compare"],["d5l","d8d","compare"],["d5j","d8e","textbook correction"],["d7a","d8f","levels"],["d6a","d6b","acellular"],["d3f","d6d","decomposers"],["d2e","d1d","DNA evidence"],["d5h","d5i","both segmented"]],
+  xlinks:[["d6a","d6b","acellular"],["d3f","d6d","decomposers"],["d2e","d1d","DNA evidence"],["d5h","d5i","both segmented"]],
   lesson:{},
   kc:{0:["d1","d1c"],1:["d2d","d3","d4","d5"],2:["d4","d5"],3:["d7b","d7c"],4:["d6a","d6b"]},
   images:{"d2d":["class9/biology/five_kingdoms"],"d3e":["class9/biology/fungi_structure"],"d6a":["class9/biology/bacteriophage_virus"],"d4":["class9/biology/specimen_identification"]},
-  prac:{nodes:["d4","d5"],items:[{act:"lab",n:8,label:"Practical 8 · identify specimens"}]}
+  prac:{nodes:[],items:[]}
 },ix5:{
   num:5,title:"Exploring Mixtures and their Separation",short:"Mixtures",shortHi:"मिश्रण",pages:"pp. 72–93",
   book:[
@@ -391,8 +350,7 @@ ix2:{
         {id:"m2a_0",n:"Why it matters",h:"महत्त्व",kind:"point",d:"ORS, saline and pesticide sprays need the right proportion; too little or too much fails or harms."}]},
       {id:"m2b",n:"% m/m: g in 100 g solution",h:"द्रव्यमान प्रतिशत",kind:"point",d:"Solute mass ÷ solution mass × 100. 10 g salt + 90 g water: 10 ÷ 100 × 100 = 10% m/m. Solution mass = solute + solvent."},
       {id:"m2c",n:"% m/v: g in 100 mL solution",h:"द्रव्यमान/आयतन प्रतिशत",kind:"point",d:"Solute mass (g) ÷ solution volume (mL) × 100. 5 g glucose made up to 100 mL = 5% m/v. Saline drip is 0.9% m/v."},
-      {id:"m2d",n:"% v/v: mL in 100 mL solution",h:"आयतन प्रतिशत",kind:"point",d:"Solute volume ÷ solution volume × 100. 1 mL pesticide made up to 100 mL = 1% v/v. Vinegar is 5% acetic acid."},
-      {id:"m2e",n:"Practice: solve it",h:"अभ्यास",kind:"point",d:"Zinc oxide in 300 g of 4% talc = 12 g. Two 15 mL spoons of juice in 150 mL = 20% v/v."}]},
+      {id:"m2d",n:"% v/v: mL in 100 mL solution",h:"आयतन प्रतिशत",kind:"point",d:"Solute volume ÷ solution volume × 100. 1 mL pesticide made up to 100 mL = 1% v/v. Vinegar is 5% acetic acid."}]},
     {id:"m3",n:"Solubility",s:"3 · Solubility",h:"विलेयता",kind:"section",topic:"conc",kids:[
       {id:"m3a",n:"Saturated solution",h:"संतृप्त विलयन",kind:"point",d:"Cannot dissolve more solute at that temperature."},
       {id:"m3b",n:"Solids: more when hot",h:"ठोस",kind:"point",d:"Solubility of most solids rises with temperature; common salt changes very little."},
@@ -431,26 +389,13 @@ ix2:{
       {id:"m6a",n:"Particles scatter light",h:"प्रकाश का प्रकीर्णन",kind:"point",d:"The beam becomes visible in colloids and suspensions, not in true solutions."},
       {id:"m6b",n:"Seen around us",h:"दैनिक उदाहरण",kind:"point",d:"Sunbeam through leaves, stadium floodlights in dust, hazy city air."},
       {id:"m6c",n:"Dispersed phase and medium",h:"परिक्षिप्त प्रावस्था व माध्यम",kind:"point",d:"Particles are the dispersed phase; what holds them is the dispersion medium."},
-      {id:"m6d",n:"Emulsions: liquid in liquid",h:"पायस",kind:"point",d:"Oil-in-water: milk. Water-in-oil: butter, cold cream. An emulsifier keeps them mixed."}]},
-    {id:"m7",n:"Daily life and India",s:"7 · Daily life",h:"जीवन में उपयोग",kind:"section",kids:[
-      {id:"m7a",n:"ORS: Dilip Mahalanabis",h:"ओ.आर.एस.",kind:"point",d:"Fixed amounts of salt and sugar in water treat dehydration; it has saved millions of lives."},
-      {id:"m7b",n:"Traditional salt and perfume",h:"पारंपरिक विधियाँ",kind:"point",d:"Panga salt by boiling brine, karkatch by sun evaporation; Kannauj ittar by Deg-Bhapka distillation."},
-      {id:"m7c",n:"Blood components",h:"रक्त के घटक",kind:"point",d:"Centrifuging donated blood gives plasma, platelets, white and red cells."},
-      {id:"m7d",n:"Paperfuge",h:"पेपरफ्यूज",kind:"point",d:"A hand-spun paper disc works as a cheap centrifuge for blood tests."},
-      {id:"m7e",n:"Water, sewage and waste",h:"जल व कचरा प्रबंधन",kind:"point",d:"Sewage: sedimentation, coagulation, filtration. Segregate dry and wet waste at home."}]},
-    {id:"m8",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
-      {id:"m8a",n:"Divide by solution, not solvent",h:"विलयन से भाग",kind:"point",d:"20 g sugar + 80 g water is 20%, not 25%."},
-      {id:"m8b",n:"Milk looks uniform but is a colloid",h:"दूध कोलॉइड है",kind:"point",d:"The Tyndall effect shows it; it is heterogeneous."},
-      {id:"m8c",n:"Colloids pass through filter paper",h:"छानने से अलग नहीं",kind:"point",d:"Use centrifugation or coagulation, not filtration."},
-      {id:"m8d",n:"Sublimation is not evaporation",h:"ऊर्ध्वपातन ≠ वाष्पीकरण",kind:"point",d:"Sublimation starts from a solid; evaporation from a liquid."},
-      {id:"m8e",n:"Order for sand, salt, naphthalene",h:"पृथक्करण क्रम",kind:"point",d:"Sublime naphthalene, add water, filter off sand, then evaporate or crystallise salt."},
-      {id:"m8f",n:"Condenser water: in low, out high",h:"संघनित्र",kind:"point",d:"So the jacket stays full of cold water."}]}
+      {id:"m6d",n:"Emulsions: liquid in liquid",h:"पायस",kind:"point",d:"Oil-in-water: milk. Water-in-oil: butter, cold cream. An emulsifier keeps them mixed."}]}
   ],
-  xlinks:[["m1d","m6a","no scattering"],["m1e","m8b","milk"],["m1e","m8c","filtration"],["m2b","m8a","common mistake"],["m3b","m4b","why it works"],["m4a","m4b","compare"],["m4c","m4d","boiling points"],["m5c","m8d","compare"],["m5c","m8e","first step"],["m4c","m8f","apparatus"],["m5d","m7c","used on blood"],["m5e","m7e","water treatment"]],
+  xlinks:[["m1d","m6a","no scattering"],["m3b","m4b","why it works"],["m4a","m4b","compare"],["m4c","m4d","boiling points"]],
   lesson:{},
   kc:{0:["m1a","m1b"],1:["m1c","m6"],2:["m2"],3:["m4","m5"]},
   images:{},
-  prac:{nodes:["m1c","m4","m5"],items:[{act:"lab",n:1,label:"Practical 1 · solution, suspension, colloid"},{act:"lab",n:2,label:"Practical 2 · separation"}]}
+  prac:{nodes:[],items:[]}
 },ix6:{
   num:8,title:"Journey Inside the Atom",short:"Atom",shortHi:"परमाणु",pages:"pp. 140–161",
   book:[
@@ -496,12 +441,9 @@ ix2:{
       {id:"a3f",n:"Bohr, 1913: fixed energy shells",h:"बोर का मॉडल",kind:"section",d:"Electrons move in shells K, L, M, N without losing energy. Energy rises away from the nucleus.",kids:[
         {id:"a3f_0",n:"Stationary orbits",h:"स्थिर कक्षाएँ",kind:"point",d:"Fixed circular paths with definite energy; no energy is lost while in one."},
         {id:"a3f_1",n:"Shell names",h:"कक्ष के नाम",kind:"point",d:"K, L, M, N for n = 1, 2, 3, 4. K is nearest and lowest in energy."},
-        {id:"a3f_2",n:"Why K, not A",h:"K से आरम्भ क्यों",kind:"point",d:"Barkla named the first X-ray line K, leaving room for earlier ones; Bohr reused it."},
         {id:"a3f_3",n:"How it fixed Rutherford",h:"कमी कैसे दूर हुई",kind:"point",d:"An allowed orbit does not radiate energy, so the electron does not spiral in."}]},
       {id:"a3g",n:"Jumping between shells",h:"कोश परिवर्तन",kind:"point",d:"An electron absorbs or releases exactly the energy difference between two shells; never stays in between."},
-      {id:"a3h",n:"Today: electron cloud",h:"इलेक्ट्रॉन अभ्र",kind:"section",d:"Bohr is not fully correct. The quantum model gives only regions where an electron is likely to be.",kids:[
-        {id:"a3h_0",n:"STM and TEM",h:"इलेक्ट्रॉन सूक्ष्मदर्शी",kind:"point",d:"STM images atoms on surfaces; TEM shows their arrangement in very thin samples."},
-        {id:"a3h_1",n:"Models kept changing",h:"मॉडल क्यों बदले",kind:"point",d:"Dalton → Thomson → Rutherford → Bohr → quantum: each new experiment exposed a gap."}]}]},
+      {id:"a3h",n:"Today: electron cloud",h:"इलेक्ट्रॉन अभ्र",kind:"section",d:"Bohr is not fully correct. The quantum model gives only regions where an electron is likely to be."}]},
     {id:"a4",n:"Electrons in shells",s:"4 · Shells",h:"इलेक्ट्रॉनिक विन्यास",kind:"section",topic:"atom",kids:[
       {id:"a4a",n:"Maximum in a shell: 2n²",h:"अधिकतम क्षमता",kind:"section",d:"Bohr–Bury rule: K = 2, L = 8, M = 18.",kids:[
         {id:"a4a_0",n:"K, L, M by 2n²",h:"K, L, M की क्षमता",kind:"point",d:"n = 1: 2×1² = 2; n = 2: 2×2² = 8; n = 3: 2×3² = 18."},
@@ -541,7 +483,6 @@ ix2:{
         {id:"a7b_0",n:"H, He, Li",h:"H, He, Li",kind:"point",d:"A = 1 (1p, 0n), 4 (2p, 2n), 7 (3p, 4n)."},
         {id:"a7b_1",n:"Electron mass ignored",h:"इलेक्ट्रॉन द्रव्यमान नगण्य",kind:"point",d:"So A counts only nucleons."}]},
       {id:"a7c",n:"Notation: A above, Z below",h:"संकेतन",kind:"point",d:"Written left of the symbol: carbon has A = 12 on top, Z = 6 below."},
-      {id:"a7d",n:"Solve: find p, n, e",h:"अभ्यास",kind:"point",d:"Neutrons = A − Z. For Na, A = 23, Z = 11: 11 protons, 11 electrons, 12 neutrons."},
         {id:"a7_0",n:"Unified atomic mass unit (u)",h:"एकीकृत परमाणु द्रव्यमान इकाई",kind:"point",d:"Unit for tiny atomic masses, since the kilogram is too large. Older name: amu."}]},
     {id:"a8",n:"Isotopes and isobars",s:"8 · Isotopes",h:"समस्थानिक व समभारिक",kind:"section",topic:"atom",kids:[
       {id:"a8a",n:"Isotopes: same Z, different A",h:"समस्थानिक",kind:"section",d:"Protium, deuterium, tritium (0, 1, 2 neutrons); C-12, C-13, C-14.",kids:[
@@ -550,28 +491,13 @@ ix2:{
         {id:"a8a_2",n:"Dalton corrected",h:"डाल्टन में सुधार",kind:"point",d:"Atoms of one element need not have the same mass."}]},
       {id:"a8b",n:"Same chemistry, different physics",h:"गुणधर्म",kind:"point",d:"Same electrons, so same chemical properties; mass, melting and boiling points differ."},
       {id:"a8c",n:"Average atomic mass",h:"औसत परमाणु द्रव्यमान",kind:"section",d:"Weighted by abundance. Cl: 35 × 75% + 37 × 25% = 35.5 u. No single atom weighs 35.5 u.",kids:[
-        {id:"a8c_0",n:"Simple mean is wrong",h:"साधारण औसत गलत",kind:"point",d:"(35 + 37) ÷ 2 = 36 u ignores how common each isotope is."},
         {id:"a8c_1",n:"Weighted mean",h:"भारित औसत",kind:"point",d:"Σ (isotope mass × % abundance ÷ 100)."},
-        {id:"a8c_2",n:"Meaning of 35.5 u",h:"35.5 u का अर्थ",kind:"point",d:"In 10 lakh Cl atoms, about 7.5 lakh are Cl-35 and 2.5 lakh Cl-37."},
-        {id:"a8c_3",n:"Solve: bromine",h:"हल करें: ब्रोमीन",kind:"point",d:"79 × 49.7% + 81 × 50.3% = 80.006, about 80 u."}]},
+        {id:"a8c_2",n:"Meaning of 35.5 u",h:"35.5 u का अर्थ",kind:"point",d:"In 10 lakh Cl atoms, about 7.5 lakh are Cl-35 and 2.5 lakh Cl-37."}]},
       {id:"a8d",n:"Uses of isotopes",h:"उपयोग",kind:"point",d:"U-235: reactor fuel · Co-60: cancer treatment · I-131: goitre and thyroid cancer · C-14: dating fossils."},
       {id:"a8e",n:"Isobars: same A, different Z",h:"समभारिक",kind:"section",d:"Argon (18), potassium (19) and calcium (20), each with mass number 40.",kids:[
-        {id:"a8e_0",n:"Different elements",h:"अलग तत्व",kind:"point",d:"Different protons and chemistry, but the same total number of nucleons."}]}]},
-    {id:"a9",n:"India and atomic science",s:"9 · India",h:"भारत का योगदान",kind:"section",kids:[
-      {id:"a9a",n:"Homi J. Bhabha",h:"होमी भाभा",kind:"point",d:"Father of the Indian nuclear programme; founded TIFR and BARC for peaceful use of atomic energy."},
-      {id:"a9b",n:"BARC neutron scattering",h:"बार्क अनुसंधान",kind:"point",d:"Reactors such as Dhruva help study superconductors, battery materials and drug molecules."},
-        {id:"a9_0",n:"Raja Ramanna",h:"राजा रमन्ना",kind:"point",d:"Key contributor to India's peaceful nuclear energy programme (Chapter 9 of the book)."}]},
-    {id:"a10",n:"Exam traps — check yourself",s:"10 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
-      {id:"a10a",n:"Gold foil did not find neutrons",h:"न्यूट्रॉन नहीं खोजे",kind:"point",d:"It showed the nucleus. Chadwick found the neutron 21 years later."},
-      {id:"a10b",n:"Mass number is not atomic mass",h:"A ≠ परमाणु द्रव्यमान",kind:"point",d:"A is a whole count of one atom; atomic mass is a weighted average in u."},
-      {id:"a10c",n:"M shell capacity is not octet",h:"18 बनाम 8",kind:"point",d:"M can hold 18, but as the outermost shell it holds at most 8."},
-      {id:"a10d",n:"Helium is stable with 2",h:"हीलियम",kind:"point",d:"Its only shell K is full, so valency is 0."},
-      {id:"a10e",n:"Isotope or isobar?",h:"पहचानें",kind:"point",d:"Same proton number: isotopes. Same mass number: isobars."},
-      {id:"a10f",n:"Electrons do not add to A",h:"इलेक्ट्रॉन का द्रव्यमान",kind:"point",d:"Heavier electrons would change atomic mass, but not Z, A or charge."},
-        {id:"a10_0",n:"Orbit is not a cloud",h:"कक्षा और अभ्र",kind:"point",d:"Bohr gives fixed paths; the modern model gives only probable regions."},
-        {id:"a10_1",n:"Why electrons do not fly off",h:"इलेक्ट्रॉन छिटकते क्यों नहीं",kind:"point",d:"Attraction between the negative electron and the positive nucleus holds it."}]}
+        {id:"a8e_0",n:"Different elements",h:"अलग तत्व",kind:"point",d:"Different protons and chemistry, but the same total number of nucleons."}]}]}
   ],
-  xlinks:[["a1c","a8a","later corrected"],["a3a","a3b","tested by"],["a3b","a3c","conclusion"],["a3e","a3f","solved by"],["a2a","a3a","led to"],["a2c","a10a","not from gold foil"],["a2d","a7b","mass"],["a4d","a5c","gives valency"],["a4b","a10c","common mistake"],["a7b","a10b","compare"],["a8a","a8e","compare"],["a8c","a10b","average"],["a9a","a8d","peaceful use"]],
+  xlinks:[["a1c","a8a","later corrected"],["a3a","a3b","tested by"],["a3b","a3c","conclusion"],["a3e","a3f","solved by"],["a2a","a3a","led to"],["a2d","a7b","mass"],["a4d","a5c","gives valency"],["a8a","a8e","compare"]],
   lesson:{},
   kc:{0:["a1"],1:["a2"],2:["a3"],3:["a4"],4:["a6"],5:["a5"],6:["a7"],7:["a8"]},
   images:{},
@@ -579,30 +505,19 @@ ix2:{
 },ix7:{
   num:9,title:"Atomic Foundations of Matter",short:"Molecules",shortHi:"अणु",pages:"pp. 162–183",
   book:[
-    {id:"m1",n:"Is mass lost in a change?",s:"1 · Mass in changes",h:"क्या परिवर्तन में द्रव्यमान घटता है?",kind:"section",kids:[
-      {id:"m1a",n:"Physical change",h:"भौतिक परिवर्तन",kind:"point",d:"Salt dissolving or paper tearing: total mass stays the same."},
-      {id:"m1b",n:"Chemical change, open vessel",h:"खुले पात्र में",kind:"point",d:"Vinegar + baking soda: CO₂ escapes, so the reading falls."},
-      {id:"m1c",n:"Chemical change, closed vessel",h:"बंद पात्र में",kind:"point",d:"A balloon traps the CO₂: the reading does not change."},
-      {id:"m1d",n:"No gas, open is fine",h:"गैस न बने तो",kind:"point",d:"Sodium sulfate + barium chloride → barium sulfate (white precipitate) + sodium chloride."},
-      {id:"m1e",n:"Balance uncertainty",h:"तुला की अनिश्चितता",kind:"point",d:"±1 in the last digit is experimental error, not a change in mass."}]},
-    {id:"m2",n:"Law of conservation of mass",s:"2 · Mass law",h:"द्रव्यमान संरक्षण नियम",kind:"section",topic:"conserve",kids:[
+    {id:"m2",n:"Law of conservation of mass",s:"1 · Mass law",h:"द्रव्यमान संरक्षण नियम",kind:"section",topic:"conserve",kids:[
       {id:"m2a",n:"Statement",h:"कथन",kind:"point",d:"Matter is neither created nor destroyed in a chemical reaction."},
       {id:"m2b",n:"Lavoisier, 1789",h:"लवॉज़िए",kind:"point",d:"Proposed the law; called the father of modern chemistry."},
-      {id:"m2c",n:"Mass balance",h:"द्रव्यमान संतुलन",kind:"point",d:"Total mass of reactants = total mass of products."},
-      {id:"m2d",n:"Solved: CaCO₃ + HCl",h:"हल: CaCO₃ + HCl",kind:"point",d:"4.0 + 2.92 = 6.92 g; CO₂ 1.76 + water 0.72 + CaCl₂ 4.44 = 6.92 g."},
-      {id:"m2e",n:"Solved: carbon burning",h:"हल: कार्बन का दहन",kind:"point",d:"12 g C + 32 g O → 44 g CO₂, so 2.4 g C gives 8.8 g CO₂."},
-      {id:"m2f",n:"Test it: Zn + dilute HCl",h:"परीक्षण: Zn + HCl",kind:"point",d:"Hydrogen is formed, so use a closed set-up such as a balloon on the flask."}]},
-    {id:"m3",n:"Law of constant proportion",s:"3 · Fixed ratio",h:"स्थिर अनुपात नियम",kind:"section",kids:[
+      {id:"m2c",n:"Mass balance",h:"द्रव्यमान संतुलन",kind:"point",d:"Total mass of reactants = total mass of products. Weigh in a closed system if a gas is formed."}]},
+    {id:"m3",n:"Law of constant proportion",s:"2 · Fixed ratio",h:"स्थिर अनुपात नियम",kind:"section",kids:[
       {id:"m3a",n:"Statement (Proust)",h:"कथन (प्राउस्ट)",kind:"point",d:"A compound always has its elements in a fixed ratio by mass, whatever its source or method."},
       {id:"m3b",n:"Also called",h:"अन्य नाम",kind:"point",d:"Law of definite proportions, or Proust's law."},
       {id:"m3c",n:"Water 1 : 8",h:"जल 1 : 8",kind:"point",d:"9 g of pure water from any source gives 1 g hydrogen and 8 g oxygen."},
       {id:"m3d",n:"Other examples",h:"अन्य उदाहरण",kind:"section",d:"Evidence from natural and prepared samples.",kids:[
         {id:"m3da",n:"Copper carbonate",h:"कॉपर कार्बोनेट",kind:"point",d:"Proust: same copper, carbon, oxygen proportion however prepared or found."},
-        {id:"m3db",n:"Cinnabar (hingula)",h:"सिनेबार (हिंगुल)",kind:"point",d:"Red pigment: mercury 86.22%, sulfur 13.78%; heating splits it, grinding the two rebuilds it."},
-        {id:"m3dc",n:"Carbon monoxide 3 : 4",h:"कार्बन मोनोऑक्साइड",kind:"point",d:"9 g carbon combines with 12 g oxygen."}]},
-      {id:"m3e",n:"Solved: NaCl",h:"हल: NaCl",kind:"point",d:"Na : Cl = 23 : 35.5, so 46 g Na needs 71 g Cl."},
+        {id:"m3db",n:"Cinnabar (hingula)",h:"सिनेबार (हिंगुल)",kind:"point",d:"Red pigment: mercury 86.22%, sulfur 13.78%; heating splits it, grinding the two rebuilds it."}]},
       {id:"m3f",n:"Compounds, not mixtures",h:"मिश्रण पर लागू नहीं",kind:"point",d:"A mixture can be made in any ratio; a compound cannot."}]},
-    {id:"m4",n:"Dalton's atomic theory",s:"4 · Dalton's theory",h:"डाल्टन का परमाणु सिद्धांत",kind:"section",kids:[
+    {id:"m4",n:"Dalton's atomic theory",s:"3 · Dalton's theory",h:"डाल्टन का परमाणु सिद्धांत",kind:"section",kids:[
       {id:"m4a",n:"John Dalton, 1808",h:"जॉन डाल्टन, 1808",kind:"point",d:"English teacher-scientist in Manchester; built the theory on the two mass laws."},
       {id:"m4b",n:"Postulate: meaning",h:"अभिगृहीत का अर्थ",kind:"point",d:"A basic assumption accepted without formal proof, from which ideas are built."},
       {id:"m4c",n:"The postulates",h:"मुख्य अभिगृहीत",kind:"section",d:"Five statements about atoms.",kids:[
@@ -613,7 +528,7 @@ ix2:{
         {id:"m4ce",n:"Simple whole-number ratio",h:"सरल पूर्णांक अनुपात",kind:"point",d:"Atoms combine so; kind and relative number are constant in a given compound."}]},
       {id:"m4d",n:"What it explains",h:"क्या समझाता है",kind:"point",d:"Rearranged atoms keep mass; fixed atom ratios give fixed mass ratios."},
       {id:"m4e",n:"Where it was later revised",h:"बाद में सुधार",kind:"point",d:"Atoms have subatomic particles, and isotopes differ in mass (Chapter 8)."}]},
-    {id:"m5",n:"Molecules and covalent bond",s:"5 · Molecules",h:"अणु और सहसंयोजक बंध",kind:"section",topic:"molecules",kids:[
+    {id:"m5",n:"Molecules and covalent bond",s:"4 · Molecules",h:"अणु और सहसंयोजक बंध",kind:"section",topic:"molecules",kids:[
       {id:"m5a",n:"Molecule",h:"अणु",kind:"point",d:"Neutral unit of two or more atoms that exists independently and shows the substance's properties."},
       {id:"m5b",n:"Why atoms combine",h:"परमाणु क्यों जुड़ते हैं",kind:"section",d:"To reach 8 valence electrons (2 for K shell); total energy falls, so it is more stable.",kids:[
         {id:"m5ba",n:"Chemical bond",h:"रासायनिक बंध",kind:"point",d:"The force that holds atoms together."},
@@ -626,7 +541,7 @@ ix2:{
         {id:"m5cd",n:"N₂: triple bond",h:"N₂: त्रिबंध",kind:"point",d:"Each N (2,5) shares 3: N≡N."},
         {id:"m5ce",n:"F₂: single bond",h:"F₂: एकल बंध",kind:"point",d:"Each F (2,7) shares 1: F—F."}]},
       {id:"m5d",n:"Electron-dot drawing",h:"इलेक्ट्रॉन-बिंदु संरचना",kind:"point",d:"Show only valence electrons; each shared pair sits between the two symbols."}]},
-    {id:"m6",n:"Covalent compounds and their names",s:"6 · Covalent",h:"सहसंयोजक यौगिक",kind:"section",topic:"covalent",kids:[
+    {id:"m6",n:"Covalent compounds and their names",s:"5 · Covalent",h:"सहसंयोजक यौगिक",kind:"section",topic:"covalent",kids:[
       {id:"m6a",n:"Molecules of compounds",h:"यौगिक के अणु",kind:"section",d:"Atoms of different elements share electrons.",kids:[
         {id:"m6aa",n:"HCl",h:"HCl",kind:"point",d:"One shared pair: H—Cl."},
         {id:"m6ab",n:"H₂O",h:"H₂O",kind:"point",d:"O shares one pair with each of two H atoms."},
@@ -636,13 +551,8 @@ ix2:{
         {id:"m6ba",n:"Prefixes",h:"उपसर्ग",kind:"point",d:"mono 1, di 2, tri 3, tetra 4, penta 5, hexa 6."},
         {id:"m6bb",n:"Order and ending",h:"क्रम और अंत",kind:"point",d:"First element keeps its name; the second ends in -ide."},
         {id:"m6bc",n:"Mono and vowels",h:"mono और स्वर",kind:"point",d:"No mono on the first element; drop a/o before a vowel (monoxide, pentoxide), keep i (dioxide)."},
-        {id:"m6bd",n:"Hydrogen first",h:"हाइड्रोजन पहले हो",kind:"point",d:"No prefix: H₂S is hydrogen sulfide."}]},
-      {id:"m6c",n:"Names to practise",h:"नामों का अभ्यास",kind:"section",d:"Formula and name pairs.",kids:[
-        {id:"m6ca",n:"CO, CO₂, CS₂",h:"CO, CO₂, CS₂",kind:"point",d:"Carbon monoxide, carbon dioxide, carbon disulfide."},
-        {id:"m6cb",n:"PCl₃, SF₆",h:"PCl₃, SF₆",kind:"point",d:"Phosphorus trichloride, sulfur hexafluoride."},
-        {id:"m6cc",n:"N₂O₄, N₂O₅, NO₂",h:"नाइट्रोजन के ऑक्साइड",kind:"point",d:"Dinitrogen tetroxide, dinitrogen pentoxide, nitrogen dioxide."},
-        {id:"m6cd",n:"Common names",h:"प्रचलित नाम",kind:"point",d:"H₂O is water and NH₃ is ammonia."}]}]},
-    {id:"m7",n:"Ionic bond by electron transfer",s:"7 · Ionic bond",h:"आयनिक बंध",kind:"section",topic:"ionic",kids:[
+        {id:"m6bd",n:"Hydrogen first",h:"हाइड्रोजन पहले हो",kind:"point",d:"No prefix: H₂S is hydrogen sulfide. Some keep common names: water (H₂O), ammonia (NH₃)."}]}]},
+    {id:"m7",n:"Ionic bond by electron transfer",s:"6 · Ionic bond",h:"आयनिक बंध",kind:"section",topic:"ionic",kids:[
       {id:"m7a",n:"Lose, gain or share",h:"कौन देता, कौन लेता",kind:"point",d:"Fewer than 4 valence electrons: usually donate. More than 4: gain or share."},
       {id:"m7b",n:"Sodium becomes Na⁺",h:"सोडियम से Na⁺",kind:"point",d:"2,8,1 loses 1 electron: 11 protons, 10 electrons; a cation."},
       {id:"m7c",n:"Chlorine becomes Cl⁻",h:"क्लोरीन से Cl⁻",kind:"point",d:"2,8,7 gains 1 electron: 17 protons, 18 electrons; a chloride anion."},
@@ -651,7 +561,7 @@ ix2:{
       {id:"m7f",n:"Crystal, not molecules",h:"क्रिस्टल, अणु नहीं",kind:"section",d:"Ions repeat in three dimensions.",kids:[
         {id:"m7fa",n:"Six neighbours",h:"छह पड़ोसी",kind:"point",d:"In NaCl each Na⁺ has 6 Cl⁻ around it and each Cl⁻ has 6 Na⁺."},
         {id:"m7fb",n:"Structure and lattice",h:"संरचना और जालक",kind:"point",d:"A lattice shows the ions as points, to see the arrangement."}]}]},
-    {id:"m8",n:"Naming ions and ionic compounds",s:"8 · Ions",h:"आयनों के नाम और संयोजकता",kind:"section",kids:[
+    {id:"m8",n:"Naming ions and ionic compounds",s:"7 · Ions",h:"आयनों के नाम और संयोजकता",kind:"section",kids:[
       {id:"m8a",n:"Naming rule",h:"नामकरण नियम",kind:"point",d:"Cation first, then anion; simple anions end in -ide (calcium oxide)."},
       {id:"m8b",n:"Cations",h:"धनायन",kind:"section",d:"Usually from metals.",kids:[
         {id:"m8ba",n:"Valency 1",h:"संयोजकता 1",kind:"point",d:"Na⁺, K⁺, Li⁺, Ag⁺, Cu⁺ (cuprous)."},
@@ -664,19 +574,15 @@ ix2:{
         {id:"m8da",n:"Charge 1−",h:"आवेश 1−",kind:"point",d:"Hydroxide OH⁻, nitrate NO₃⁻, hydrogencarbonate HCO₃⁻."},
         {id:"m8db",n:"Charge 2−",h:"आवेश 2−",kind:"point",d:"Carbonate CO₃²⁻, sulfate SO₄²⁻."},
         {id:"m8dc",n:"Ammonium, 1+",h:"अमोनियम",kind:"point",d:"NH₄⁺, the common polyatomic cation."}]}]},
-    {id:"m9",n:"Writing chemical formulae",s:"9 · Writing formulae",h:"रासायनिक सूत्र लिखना",kind:"section",kids:[
+    {id:"m9",n:"Writing chemical formulae",s:"8 · Writing formulae",h:"रासायनिक सूत्र लिखना",kind:"section",kids:[
       {id:"m9a",n:"Covalent compounds",h:"सहसंयोजक सूत्र",kind:"section",d:"Symbols, valencies, then criss-cross as subscripts.",kids:[
         {id:"m9aa",n:"Do not write 1",h:"1 नहीं लिखते",kind:"point",d:"H and Cl give HCl."},
         {id:"m9ab",n:"Examples",h:"उदाहरण",kind:"point",d:"H₂S, CCl₄, SO₂."}]},
       {id:"m9b",n:"Ionic compounds",h:"आयनिक सूत्र",kind:"section",d:"Cation first; criss-cross the charge numbers.",kids:[
         {id:"m9ba",n:"Simplest ratio",h:"सरलतम अनुपात",kind:"point",d:"Divide by the common factor: Mg₂O₂ → MgO; Ca₂(CO₃)₂ → CaCO₃."},
         {id:"m9bb",n:"No charges in formula",h:"सूत्र में आवेश नहीं",kind:"point",d:"CaCl₂, Al₂O₃; total positive equals total negative."},
-        {id:"m9bc",n:"Brackets",h:"कोष्ठक",kind:"point",d:"Needed for two or more polyatomic ions: Mg(OH)₂, Al(OH)₃, Al₂(SO₄)₃."}]},
-      {id:"m9c",n:"Practise",h:"अभ्यास",kind:"section",d:"Write, then check that the charges balance.",kids:[
-        {id:"m9ca",n:"Nitrides and sulfide",h:"नाइट्राइड, सल्फाइड",kind:"point",d:"Mg₃N₂, Li₃N, Na₂S."},
-        {id:"m9cb",n:"With groups",h:"समूह वाले",kind:"point",d:"Al(NO₃)₃, K₂SO₄, NH₄Cl, Al₂(CO₃)₃."},
-        {id:"m9cc",n:"Ferric and cuprous",h:"फेरिक, क्यूप्रस",kind:"point",d:"FeCl₃, Fe₂O₃, Cu₂O."}]}]},
-    {id:"m10",n:"Properties of ionic and covalent compounds",s:"10 · Ionic vs covalent",h:"आयनिक व सहसंयोजक गुण",kind:"section",kids:[
+        {id:"m9bc",n:"Brackets",h:"कोष्ठक",kind:"point",d:"Needed for two or more polyatomic ions: Mg(OH)₂, Al(OH)₃, Al₂(SO₄)₃."}]}]},
+    {id:"m10",n:"Properties of ionic and covalent compounds",s:"9 · Ionic vs covalent",h:"आयनिक व सहसंयोजक गुण",kind:"section",kids:[
       {id:"m10a",n:"Solubility",h:"घुलनशीलता",kind:"section",d:"Which liquid dissolves it.",kids:[
         {id:"m10aa",n:"Ionic",h:"आयनिक",kind:"point",d:"NaCl, copper sulfate: generally dissolve in water, not in kerosene or petrol."},
         {id:"m10ab",n:"Covalent",h:"सहसंयोजक",kind:"point",d:"Camphor, naphthalene: not in water, but in kerosene or petrol."}]},
@@ -685,31 +591,16 @@ ix2:{
         {id:"m10bb",n:"Ionic in water: yes",h:"जलीय विलयन: हाँ",kind:"point",d:"Ions become free to move; the bulb glows."},
         {id:"m10bc",n:"Sugar: soluble, no",h:"शक्कर: घुले पर नहीं",kind:"point",d:"Covalent; dissolves but gives no ions."}]},
       {id:"m10c",n:"Melting and boiling points",h:"गलनांक, क्वथनांक",kind:"point",d:"Ionic high (strong forces between ions); covalent usually low."}]},
-    {id:"m11",n:"Molecular and formula-unit mass",s:"11 · Formula mass",h:"आणविक व सूत्र इकाई द्रव्यमान",kind:"section",kids:[
-      {id:"m11a",n:"Molecular mass",h:"आणविक द्रव्यमान",kind:"section",d:"Sum of atomic masses of all atoms in one molecule.",kids:[
-        {id:"m11aa",n:"H₂O = 18 u",h:"H₂O = 18 u",kind:"point",d:"2 × 1 + 16."},
-        {id:"m11ab",n:"CO₂ = 44 u",h:"CO₂ = 44 u",kind:"point",d:"12 + 2 × 16."},
-        {id:"m11ac",n:"HNO₃ = 63 u, CH₄ = 16 u",h:"HNO₃, CH₄",kind:"point",d:"1 + 14 + 48; 12 + 4."}]},
+    {id:"m11",n:"Molecular and formula-unit mass",s:"10 · Formula mass",h:"आणविक व सूत्र इकाई द्रव्यमान",kind:"section",kids:[
+      {id:"m11a",n:"Molecular mass",h:"आणविक द्रव्यमान",kind:"section",d:"Sum of atomic masses of all atoms in one molecule, e.g. H₂O = 2 × 1 + 16 = 18 u."},
       {id:"m11b",n:"Formula unit",h:"सूत्र इकाई",kind:"point",d:"Simplest whole-number ratio of ions in an ionic compound."},
-      {id:"m11c",n:"Formula-unit mass",h:"सूत्र इकाई द्रव्यमान",kind:"section",d:"Sum of atomic masses in one formula unit.",kids:[
-        {id:"m11ca",n:"Na₂O = 62 u",h:"Na₂O = 62 u",kind:"point",d:"2 × 23 + 16."},
-        {id:"m11cb",n:"Ca(NO₃)₂ = 164 u",h:"Ca(NO₃)₂ = 164 u",kind:"point",d:"40 + 2 × (14 + 3 × 16)."},
-        {id:"m11cc",n:"KCl 74.5 u, Mg(OH)₂ 58 u",h:"KCl, Mg(OH)₂",kind:"point",d:"39 + 35.5; 24 + 2 × (16 + 1)."},
-        {id:"m11cd",n:"NH₄NO₃ 80 u, NaHCO₃ 84 u",h:"NH₄NO₃, NaHCO₃",kind:"point",d:"N 14, H 1, O 16, Na 23, C 12."}]}]},
-    {id:"m12",n:"Exam traps and applications",s:"12 · Exam traps",h:"परीक्षा की चूक और उपयोग",kind:"section",kids:[
-      {id:"m12a",n:"Lower reading is not lost mass",h:"कम पाठ का अर्थ",kind:"point",d:"A gas escaped; the law still holds."},
-      {id:"m12b",n:"Ratio by number or mass?",h:"संख्या या द्रव्यमान?",kind:"point",d:"Dalton's simple ratio is of atoms, not of masses."},
-      {id:"m12c",n:"AlOH₃ is wrong",h:"AlOH₃ गलत है",kind:"point",d:"Three hydroxide ions need brackets: Al(OH)₃."},
-      {id:"m12d",n:"Atom, molecule, ion",h:"परमाणु, अणु, आयन",kind:"point",d:"O is an atom, O₂ a molecule, O²⁻ an ion."},
-      {id:"m12e",n:"Na⁺ with 12 neutrons",h:"Na⁺ की गणना",kind:"point",d:"11 protons, 10 electrons: Z = 11, A = 23, configuration 2,8."},
-      {id:"m12f",n:"Bonds and society",h:"बंध और समाज",kind:"point",d:"Sharing builds stability, in atoms as among people."},
-      {id:"m12g",n:"Nuclear energy",h:"नाभिकीय ऊर्जा",kind:"point",d:"Splitting or joining nuclei gives power and helps medicine; Raja Ramanna served India's programme."}]}
+      {id:"m11c",n:"Formula-unit mass",h:"सूत्र इकाई द्रव्यमान",kind:"section",d:"Sum of atomic masses in one formula unit, e.g. Na₂O = 2 × 23 + 16 = 62 u."}]}
   ],
   xlinks:[["m2a","m4d","explained by"],["m3a","m4d","explained by"],["m7d","m10b","free ions conduct"]],
   lesson:{},
   kc:{"0":["m2"],"1":["m3"],"2":["m4"],"3":["m5"],"4":["m6"],"5":["m7","m8"],"6":["m9"],"7":["m11"]},
   images:{},
-  prac:{nodes:["m2"],items:[{act:"lab",n:3,label:"Practical 3 · conservation of mass"}]}
+  prac:{nodes:[],items:[]}
 },ix9:{
   num:4,title:"Describing Motion Around Us",short:"Motion",shortHi:"गति",pages:"pp. 48–71",
   lessonClass:"motion-lesson",sectionsClass:"motion-section",lessonGlobal:"VA_MOTION_CONTENT",
@@ -726,8 +617,7 @@ ix2:{
       {id:"p2b",n:"Displacement",h:"विस्थापन",kind:"point",d:"Net change in position, from first position towards the second. Needs magnitude and direction."},
       {id:"p2c",n:"Compare the two",h:"तुलना",kind:"section",kids:[
         {id:"p2ca",n:"Equal only without turning back",h:"कब समान",kind:"point",d:"In one direction, distance = magnitude of displacement; otherwise displacement is smaller, never larger."},
-        {id:"p2cb",n:"Displacement can be zero",h:"शून्य विस्थापन",kind:"point",d:"Return to the start: displacement 0, distance not 0."},
-        {id:"p2cc",n:"Athlete: 160 m vs 40 m",h:"उदाहरण",kind:"point",d:"Runs 100 m out and 60 m back: distance 160 m, displacement 40 m forward."}]}]},
+        {id:"p2cb",n:"Displacement can be zero",h:"शून्य विस्थापन",kind:"point",d:"Return to the start: displacement 0, distance not 0."}]}]},
     {id:"p3",n:"Speed and velocity",s:"3 · Velocity",h:"चाल व वेग",kind:"section",topic:"line",kids:[
       {id:"p3a",n:"Average speed",h:"औसत चाल",kind:"point",d:"Total distance ÷ time interval. No direction."},
       {id:"p3b",n:"Average velocity",h:"औसत वेग",kind:"point",d:"Displacement ÷ time interval (s/t). Has the direction of displacement."},
@@ -735,10 +625,7 @@ ix2:{
         {id:"p3ca",n:"Uniform: equal distances",h:"एकसमान",kind:"point",d:"Equal distances in all equal time intervals; constant speed."},
         {id:"p3cb",n:"Non-uniform: unequal",h:"असमान",kind:"point",d:"Unequal distances in equal intervals; speed increasing or decreasing."}]},
       {id:"p3d",n:"Unit and rate of change",h:"मात्रक व परिवर्तन दर",kind:"point",d:"m s⁻¹ (also km h⁻¹). Velocity is the rate of change of position. 1 km h⁻¹ = 5/18 m s⁻¹."},
-      {id:"p3e",n:"Velocity at an instant",h:"तात्क्षणिक वेग",kind:"point",d:"Speedometer reading is nearly its magnitude; wheel direction gives the direction."},
-      {id:"p3f",n:"Worked examples",h:"हल उदाहरण",kind:"section",kids:[
-        {id:"p3fa",n:"Swimmer: there and back",h:"तैराक",kind:"point",d:"50 m total in 50 s: average speed 1 m s⁻¹, average velocity 0."},
-        {id:"p3fb",n:"Two postmen meet",h:"दो डाकिए",kind:"point",d:"210 yojanas, 9 + 5 per day: 15 days (Ganitakaumudi). Aryabhatiya used speed = distance ÷ time."}]}]},
+      {id:"p3e",n:"Velocity at an instant",h:"तात्क्षणिक वेग",kind:"point",d:"Speedometer reading is nearly its magnitude; wheel direction gives the direction."}]},
     {id:"p4",n:"Average acceleration",s:"4 · Acceleration",h:"त्वरण",kind:"section",topic:"line",kids:[
       {id:"p4a",n:"Definition: a = (v − u)/t",h:"परिभाषा",kind:"point",d:"Change in velocity ÷ time interval. SI unit m s⁻²."},
       {id:"p4b",n:"Direction of acceleration",h:"त्वरण की दिशा",kind:"section",kids:[
@@ -746,8 +633,7 @@ ix2:{
         {id:"p4bb",n:"Slowing down: opposite",h:"चाल घटने पर",kind:"point",d:"Acceleration is opposite to velocity; shown by a minus sign."},
         {id:"p4bc",n:"Turning also accelerates",h:"दिशा बदलने पर",kind:"point",d:"Change in magnitude, direction or both is acceleration."}]},
       {id:"p4c",n:"Constant acceleration",h:"एकसमान त्वरण",kind:"point",d:"Velocity changes by equal amounts in equal intervals."},
-      {id:"p4d",n:"Free fall: g = 9.8 m s⁻²",h:"मुक्त पतन",kind:"point",d:"Dropped object: 0, 9.8, 19.6, 29.4 m s⁻¹ at successive seconds."},
-      {id:"p4e",n:"Bus example",h:"बस का उदाहरण",kind:"point",d:"36 to 54 km h⁻¹ in 10 s: +0.5 m s⁻². Brakes, 15 m s⁻¹ to 0 in 5 s: −3 m s⁻²."}]},
+      {id:"p4d",n:"Free fall: g = 9.8 m s⁻²",h:"मुक्त पतन",kind:"point",d:"Dropped object: 0, 9.8, 19.6, 29.4 m s⁻¹ at successive seconds."}]},
     {id:"p5",n:"Plotting graphs",s:"5 · Graphs",h:"आलेख बनाना",kind:"section",topic:"line",kids:[
       {id:"p5a",n:"Axes and origin",h:"अक्ष व मूलबिंदु",kind:"point",d:"Time on X-axis, position or velocity on Y-axis; they meet at origin O."},
       {id:"p5b",n:"Scale, plot, join",h:"पैमाना",kind:"point",d:"Choose a convenient scale, mark each (time, value) pair, then join the points."},
@@ -783,19 +669,13 @@ ix2:{
       {id:"p9c",n:"Uniform circular motion",h:"एकसमान वृत्तीय गति",kind:"section",kids:[
         {id:"p9ca",n:"Speed constant, velocity not",h:"चाल स्थिर, वेग नहीं",kind:"point",d:"Direction of velocity changes at every point, so the motion is accelerated."},
         {id:"p9cb",n:"Direction: along the tangent",h:"स्पर्श रेखा",kind:"point",d:"A released marble moves straight along the tangent."},
-        {id:"p9cc",n:"An idealised model",h:"आदर्श मॉडल",kind:"point",d:"Useful for planets and turning vehicles."}]}]},
-    {id:"p10",n:"Exam traps — check yourself",s:"10 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
-      {id:"p10a",n:"Displacement is not distance",h:"विस्थापन ≠ दूरी",kind:"point",d:"Ball up and down again: displacement 0."},
-      {id:"p10b",n:"Fast need not accelerate",h:"तेज़ ≠ त्वरण",kind:"point",d:"Constant velocity on a highway: acceleration 0."},
-      {id:"p10c",n:"Flat line meaning differs",h:"सपाट रेखा",kind:"point",d:"On x–t it means rest; on v–t it means constant velocity."},
-      {id:"p10d",n:"Convert km h⁻¹ first",h:"मात्रक बदलें",kind:"point",d:"54 km h⁻¹ = 15 m s⁻¹; 72 km h⁻¹ = 20 m s⁻¹."},
-      {id:"p10e",n:"Negative acceleration sign",h:"ऋण चिह्न",kind:"point",d:"It gives direction opposite to the chosen positive, not a smaller value."}]}
+        {id:"p9cc",n:"An idealised model",h:"आदर्श मॉडल",kind:"point",d:"Useful for planets and turning vehicles."}]}]}
   ],
-  xlinks:[["p2a","p3a","gives speed"],["p2b","p3b","gives velocity"],["p3b","p4a","rate of change"],["p6b","p3b","slope"],["p7b","p4a","slope"],["p7cb","p8b","derivation"],["p4a","p8a","rearranged"],["p9cb","p4bc","direction change"],["p2cb","p10a","trap"],["p8c","p8fa","used in"]],
+  xlinks:[["p2a","p3a","gives speed"],["p2b","p3b","gives velocity"],["p3b","p4a","rate of change"],["p6b","p3b","slope"],["p7b","p4a","slope"],["p7cb","p8b","derivation"],["p4a","p8a","rearranged"],["p9cb","p4bc","direction change"],["p8c","p8fa","used in"]],
   lesson:{"0":["p1"],"1":["p2"],"2":["p3"],"3":["p4"],"4":["p5"],"5":["p6","p7"],"6":["p8"],"7":["p9"]},
   kc:{"0":["p2","p3","p4"],"1":["p6","p7"],"2":["p8"],"3":["p9"]},
   images:{},
-  prac:{nodes:["p5"],items:[{act:"lab",n:13,label:"Practical 13 · motion graphs"}]}
+  prac:{nodes:[],items:[]}
 },ix10:{
   num:6,title:"How Forces Affect Motion",short:"Forces",shortHi:"बल",pages:"pp. 94–115",
   lessonClass:"force-lesson",sectionsClass:"force-section",lessonGlobal:"VA_FORCE_CONTENT",
@@ -826,8 +706,7 @@ ix2:{
       {id:"q4b",n:"Inertia",h:"जड़त्व",kind:"point",d:"Tendency to resist a change in state of rest or uniform motion."},
       {id:"q4c",n:"Net force zero",h:"शून्य परिणामी बल",kind:"section",kids:[
         {id:"q4ca",n:"At rest: flat x–t graph",h:"विराम",kind:"point",d:"Position constant, velocity 0."},
-        {id:"q4cb",n:"Moving: straight x–t line",h:"एकसमान गति",kind:"point",d:"Velocity–time graph is a flat line; acceleration 0."}]},
-      {id:"q4d",n:"Box pushed against equal friction",h:"उदाहरण",kind:"point",d:"Forces balance, so it keeps moving at constant velocity."}]},
+        {id:"q4cb",n:"Moving: straight x–t line",h:"एकसमान गति",kind:"point",d:"Velocity–time graph is a flat line; acceleration 0."}]}]},
     {id:"q5",n:"Newton's second law",s:"5 · Second law",h:"गति का द्वितीय नियम",kind:"section",topic:"trolley",kids:[
       {id:"q5a",n:"Statement",h:"कथन",kind:"point",d:"Acceleration is along the net force, proportional to it and inversely proportional to mass."},
       {id:"q5b",n:"F = ma",h:"सूत्र",kind:"section",kids:[
@@ -837,25 +716,19 @@ ix2:{
       {id:"q5c",n:"Weight: F = mg",h:"भार",kind:"point",d:"g = 9.8 m s⁻² (about 10); it does not depend on the object's mass."},
       {id:"q5d",n:"Momentum form",h:"संवेग",kind:"section",kids:[
         {id:"q5da",n:"Momentum = mass × velocity",h:"संवेग",kind:"point",d:"Same direction as velocity."},
-        {id:"q5db",n:"Force = rate of change",h:"परिवर्तन की दर",kind:"point",d:"Net force is proportional to the rate of change of momentum. Enrichment."}]},
-      {id:"q5e",n:"Why measured values differ",h:"प्रायोगिक अंतर",kind:"point",d:"Wheel friction and measurement error reduce the acceleration."}]},
+        {id:"q5db",n:"Force = rate of change",h:"परिवर्तन की दर",kind:"point",d:"Net force is proportional to the rate of change of momentum. Enrichment."}]}]},
     {id:"q6",n:"Second law in daily life",s:"6 · Applications",h:"द्वितीय नियम के उपयोग",kind:"section",topic:"trolley",kids:[
       {id:"q6a",n:"More time, less force",h:"अधिक समय, कम बल",kind:"section",kids:[
         {id:"q6aa",n:"Catching a cricket ball",h:"कैच",kind:"point",d:"Pull the hands back with the ball."},
         {id:"q6ab",n:"Airbag and seat belt",h:"एयरबैग",kind:"point",d:"Stretch the stopping time, reducing injury."},
         {id:"q6ac",n:"Packing and landing mats",h:"पैकिंग",kind:"point",d:"Bubble wrap, hay, sand bed protect the same way."}]},
-      {id:"q6b",n:"Less time, more force",h:"कम समय, अधिक बल",kind:"point",d:"A coconut stops suddenly on hard ground and cracks."},
-      {id:"q6c",n:"Worked problems",h:"हल प्रश्न",kind:"section",kids:[
-        {id:"q6ca",n:"Barbell of 30 kg",h:"भारोत्तोलक",kind:"point",d:"30 × 9.8 = 294 N upward to hold it."},
-        {id:"q6cb",n:"25 kg block, friction 50 N",h:"गुटका",kind:"point",d:"50 N push: stays. 55 N: net 5 N, a = 0.2 m s⁻², 0.4 m in 2 s."},
-        {id:"q6cc",n:"1500 kg car from v–t graph",h:"कार",kind:"point",d:"a = 2, 0, −2 m s⁻² gives F = 3000 N, 0, −3000 N."}]}]},
+      {id:"q6b",n:"Less time, more force",h:"कम समय, अधिक बल",kind:"point",d:"A coconut stops suddenly on hard ground and cracks."}]},
     {id:"q7",n:"Newton's third law",s:"7 · Third law",h:"गति का तृतीय नियम",kind:"section",topic:"forces",kids:[
       {id:"q7a",n:"Statement",h:"कथन",kind:"point",d:"If one object exerts a force on a second, the second exerts an equal and opposite force on the first, at the same time."},
       {id:"q7b",n:"Features of the pair",h:"क्रिया-प्रतिक्रिया युग्म",kind:"section",kids:[
         {id:"q7ba",n:"Act on two objects",h:"दो वस्तुओं पर",kind:"point",d:"So they never cancel each other."},
         {id:"q7bb",n:"Equal force, unequal acceleration",h:"असमान त्वरण",kind:"point",d:"Masses differ, so accelerations differ."},
         {id:"q7bc",n:"Contact and non-contact",h:"सम्पर्क व असम्पर्क",kind:"point",d:"Holds for magnets, charges and gravity too."}]},
-      {id:"q7c",n:"Proof with two spring balances",h:"सत्यापन",kind:"point",d:"Both show the same reading for any pull."},
       {id:"q7d",n:"Examples",h:"उदाहरण",kind:"section",kids:[
         {id:"q7da",n:"Rowing and climbing",h:"नाव व पेड़",kind:"point",d:"Paddle pushes water back, water pushes boat forward; feet push the trunk down."},
         {id:"q7db",n:"Balloon and rocket",h:"गुब्बारा व रॉकेट",kind:"point",d:"Gas goes one way, body the other. Chandrayaan-3 Vikram braked by firing along its motion."},
@@ -864,19 +737,13 @@ ix2:{
     {id:"q8",n:"Forces on a system of objects",s:"8 · Systems",h:"वस्तुओं का निकाय",kind:"section",topic:"trolley",kids:[
       {id:"q8a",n:"Internal and external forces",h:"आंतरिक व बाह्य बल",kind:"point",d:"Forces inside the system cancel; only external forces change its motion."},
       {id:"q8b",n:"Tension in a string",h:"तनाव",kind:"point",d:"Pulls Box 1 back and Box 2 forward with equal magnitude."},
-      {id:"q8c",n:"a = F / (m₁ + m₂)",h:"निकाय का त्वरण",kind:"point",d:"Treat connected boxes as one object on a frictionless surface."}]},
-    {id:"q9",n:"Exam traps — check yourself",s:"9 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
-      {id:"q9a",n:"Motion does not need force",h:"गति हेतु बल नहीं",kind:"point",d:"Force is needed to change velocity, not to keep it."},
-      {id:"q9b",n:"Third-law pair ≠ balanced pair",h:"संतुलित नहीं",kind:"point",d:"Balanced: same object. Action–reaction: different objects."},
-      {id:"q9c",n:"Constant velocity on a rough floor",h:"घर्षण",kind:"point",d:"Friction equals the applied force; net force 0."},
-      {id:"q9d",n:"Colliding carts feel equal force",h:"बराबर बल",kind:"point",d:"Loaded and empty carts push each other equally."},
-      {id:"q9e",n:"Mass is not weight",h:"द्रव्यमान ≠ भार",kind:"point",d:"Mass in kg; weight mg in newton."}]}
+      {id:"q8c",n:"a = F / (m₁ + m₂)",h:"निकाय का त्वरण",kind:"point",d:"Treat connected boxes as one object on a frictionless surface."}]}
   ],
-  xlinks:[["q2b","q5a","quantified by"],["q3f","q4a","led to"],["q4d","q9c","same idea"],["q2a","q9b","compare"],["q7ba","q9b","common mistake"],["q5a","q6a","applied"],["q3ea","q7a","interaction"],["q7db","q5a","uses F = ma"],["q8a","q7a","why they cancel"],["q5c","q9e","compare"]],
-  lesson:{"0":["q1"],"1":["q1c"],"2":["q2"],"3":["q3"],"4":["q4"],"5":["q5"],"6":["q6"],"7":["q7"],"8":["q8"],"9":["q9"]},
+  xlinks:[["q2b","q5a","quantified by"],["q3f","q4a","led to"],["q5a","q6a","applied"],["q3ea","q7a","interaction"],["q7db","q5a","uses F = ma"],["q8a","q7a","why they cancel"]],
+  lesson:{"0":["q1"],"1":["q1c"],"2":["q2"],"3":["q3"],"4":["q4"],"5":["q5"],"6":["q6"],"7":["q7"],"8":["q8"],"9":[]},
   kc:{"0":["q1","q2"],"1":["q3"],"2":["q4"],"3":["q5","q6"],"4":["q7"]},
   images:{},
-  prac:{nodes:["q5"],items:[{act:"lab",n:12,label:"Practical 12 · verify F = ma"}]}
+  prac:{nodes:[],items:[]}
 },ix11:{
   num:7,title:"Work, Energy, and Simple Machines",short:"Work · Energy",shortHi:"कार्य व ऊर्जा",pages:"pp. 116–139",
   book:[
@@ -889,8 +756,7 @@ ix2:{
         {id:"r1db",n:"Force perpendicular to motion",h:"लम्बवत बल",kind:"point",d:"Carrying a box while walking level."}]},
       {id:"r1e",n:"Positive and negative work",h:"धनात्मक व ऋणात्मक",kind:"section",kids:[
         {id:"r1ea",n:"Positive: same direction",h:"धनात्मक",kind:"point",d:"Pushing a wheelchair; lifting a dumbbell."},
-        {id:"r1eb",n:"Negative: opposite direction",h:"ऋणात्मक",kind:"point",d:"Goalkeeper stopping a ball; lowering a dumbbell; friction."},
-        {id:"r1ec",n:"Goalkeeper: −30 J",h:"उदाहरण",kind:"point",d:"200 N × (−0.15 m)."}]}]},
+        {id:"r1eb",n:"Negative: opposite direction",h:"ऋणात्मक",kind:"point",d:"Goalkeeper stopping a ball; lowering a dumbbell; friction."}]}]},
     {id:"r2",n:"Work–energy theorem",s:"2 · Theorem",h:"कार्य–ऊर्जा प्रमेय",kind:"section",topic:"energy",kids:[
       {id:"r2a",n:"Energy",h:"ऊर्जा",kind:"point",d:"Capacity to do work; unit joule."},
       {id:"r2b",n:"Statement",h:"कथन",kind:"point",d:"Work done on an object = change in its energy. Holds for systems and varying forces."},
@@ -906,10 +772,7 @@ ix2:{
       {id:"r3a",n:"Energy of motion",h:"गति की ऊर्जा",kind:"point",d:"Every moving object has it; an object at rest has none."},
       {id:"r3b",n:"K = ½mv²",h:"सूत्र",kind:"section",kids:[
         {id:"r3ba",n:"Derivation",h:"व्युत्पत्ति",kind:"point",d:"W = ma × s with v² = u² + 2as gives W = ½m(v² − u²)."},
-        {id:"r3bb",n:"Speed doubles, K four times",h:"चार गुनी",kind:"point",d:"K depends on v²."}]},
-      {id:"r3c",n:"Worked examples",h:"हल उदाहरण",kind:"section",kids:[
-        {id:"r3ca",n:"Cricket ball: 184.9 J",h:"गेंद",kind:"point",d:"0.2 kg at 43 m s⁻¹."},
-        {id:"r3cb",n:"Jet stopped by a wire",h:"विमान",kind:"point",d:"15000 kg, 367500 N over 100 m: speed was 70 m s⁻¹."}]}]},
+        {id:"r3bb",n:"Speed doubles, K four times",h:"चार गुनी",kind:"point",d:"K depends on v²."}]}]},
     {id:"r4",n:"Potential energy",s:"4 · Potential",h:"स्थितिज ऊर्जा",kind:"section",topic:"energy",kids:[
       {id:"r4a",n:"Stored by shape or position",h:"विकृति या स्थिति से",kind:"section",kids:[
         {id:"r4aa",n:"Deformation",h:"विकृति",kind:"point",d:"Stretched gulel, bent bow, compressed spring."},
@@ -918,8 +781,7 @@ ix2:{
         {id:"r4ba",n:"From work done in lifting",h:"व्युत्पत्ति",kind:"point",d:"W = mg × h. Ground is taken as zero."},
         {id:"r4bb",n:"Higher means more",h:"ऊँचाई",kind:"point",d:"A ball dropped higher makes a deeper pit in sand."},
         {id:"r4bc",n:"Path does not matter",h:"पथ पर निर्भर नहीं",kind:"point",d:"Lift or stairs to the same height: same gain."},
-        {id:"r4bd",n:"Valid near Earth only",h:"सीमा",kind:"point",d:"g decreases far from the surface."},
-        {id:"r4be",n:"Ball at 10 m: 20 J",h:"उदाहरण",kind:"point",d:"0.2 kg × 10 × 10."}]}]},
+        {id:"r4bd",n:"Valid near Earth only",h:"सीमा",kind:"point",d:"g decreases far from the surface."}]}]},
     {id:"r5",n:"Conservation of mechanical energy",s:"5 · Conservation",h:"यांत्रिक ऊर्जा संरक्षण",kind:"section",topic:"energy",kids:[
       {id:"r5a",n:"Mechanical energy = K + U",h:"कुल यांत्रिक ऊर्जा",kind:"point",d:"Sum of kinetic and potential energy."},
       {id:"r5b",n:"Free fall",h:"मुक्त पतन",kind:"section",kids:[
@@ -928,15 +790,10 @@ ix2:{
         {id:"r5bc",n:"At the bottom: all kinetic",h:"तल पर",kind:"point",d:"K = mgh."}]},
       {id:"r5c",n:"Pendulum",h:"लोलक",kind:"point",d:"Height to speed to height again; friction and air finally stop it."},
       {id:"r5d",n:"Applications",h:"उपयोग",kind:"section",kids:[
-        {id:"r5da",n:"Slide: v = √(2gh)",h:"फिसलपट्टी",kind:"point",d:"Independent of mass and shape (no friction)."},
-        {id:"r5db",n:"Escape ramp: 20 m",h:"बचाव ढाल",kind:"point",d:"10000 kg truck at 20 m s⁻¹, sand force 50000 N, 30° ramp."},
         {id:"r5dc",n:"Watermill and dams",h:"घराट व बाँध",kind:"point",d:"Potential to kinetic to useful work."}]}]},
     {id:"r6",n:"Power",s:"6 · Power",h:"शक्ति",kind:"section",topic:"energy",kids:[
       {id:"r6a",n:"Rate of doing work",h:"कार्य की दर",kind:"point",d:"P = W/t. Same work in less time needs more power."},
-      {id:"r6b",n:"Unit: watt",h:"वाट",kind:"point",d:"1 W = 1 J s⁻¹; 1 horsepower = 746 W."},
-      {id:"r6c",n:"Worked examples",h:"हल उदाहरण",kind:"section",kids:[
-        {id:"r6ca",n:"Weightlifter: 300 W",h:"भारोत्तोलक",kind:"point",d:"75 kg raised 2 m in 5 s = 1500 J ÷ 5 s."},
-        {id:"r6cb",n:"Car engine: 20000 W",h:"कार",kind:"point",d:"1000 kg to 20 m s⁻¹ in 10 s = 200000 J ÷ 10 s."}]}]},
+      {id:"r6b",n:"Unit: watt",h:"वाट",kind:"point",d:"1 W = 1 J s⁻¹; 1 horsepower = 746 W."}]},
     {id:"r7",n:"Simple machines",s:"7 · Machines",h:"सरल मशीनें",kind:"section",topic:"machines",kids:[
       {id:"r7a",n:"What a machine does",h:"मशीन का कार्य",kind:"point",d:"Changes the size or direction of force; never reduces total work."},
       {id:"r7b",n:"Effort, load, advantage",h:"आयास, भार, यांत्रिक लाभ",kind:"point",d:"Mechanical advantage = load ÷ effort."},
@@ -945,28 +802,20 @@ ix2:{
         {id:"r7cb",n:"Movable and block systems",h:"चल घिरनी",kind:"point",d:"MA more than 1; lifts and cranes."}]},
       {id:"r7d",n:"Inclined plane",h:"आनत तल",kind:"section",kids:[
         {id:"r7da",n:"MA = L / h",h:"यांत्रिक लाभ",kind:"point",d:"F′ × L = mgh, ignoring friction."},
-        {id:"r7db",n:"Gentler slope, less effort",h:"कम ढाल",kind:"point",d:"But over a longer distance: winding hill roads, ladders."},
-        {id:"r7dc",n:"Ramp: MA = 1.67",h:"उदाहरण",kind:"point",d:"h 30 cm, base 40 cm, so L = 50 cm."}]},
+        {id:"r7db",n:"Gentler slope, less effort",h:"कम ढाल",kind:"point",d:"But over a longer distance: winding hill roads, ladders."}]},
       {id:"r7e",n:"Lever",h:"उत्तोलक",kind:"section",kids:[
         {id:"r7ea",n:"Fulcrum, load, effort",h:"आलम्ब",kind:"point",d:"A rigid bar turning about the fulcrum; each force has its arm."},
         {id:"r7eb",n:"Principle",h:"सिद्धांत",kind:"point",d:"Effort × effort arm = load × load arm; MA = effort arm ÷ load arm."},
         {id:"r7ec",n:"Class I: fulcrum in middle",h:"प्रथम श्रेणी",kind:"point",d:"Scissors, seesaw, crowbar, pliers, balance."},
         {id:"r7ed",n:"Class II: load in middle",h:"द्वितीय श्रेणी",kind:"point",d:"Wheelbarrow, bottle opener, lemon squeezer."},
-        {id:"r7ee",n:"Class III: effort in middle",h:"तृतीय श्रेणी",kind:"point",d:"Tongs, tweezers, broom, oar, hammer."},
-        {id:"r7ef",n:"Seesaw: 15 kg and 30 kg",h:"उदाहरण",kind:"point",d:"15 kg at 2 m balances 30 kg at 1 m."}]},
-      {id:"r7f",n:"No perpetual machine",h:"सतत मशीन असम्भव",kind:"point",d:"Friction takes energy away; machines cannot create it."}]},
-    {id:"r8",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
-      {id:"r8a",n:"Holding still is zero work",h:"कार्य शून्य",kind:"point",d:"A weightlifter holding a barbell does no work on it."},
-      {id:"r8b",n:"At the highest point",h:"उच्चतम बिंदु पर",kind:"point",d:"K = 0 and U maximum, but gravity and g are not zero."},
-      {id:"r8c",n:"MA > 1 saves force, not work",h:"बल बचता है, कार्य नहीं",kind:"point",d:"Smaller effort moves a larger distance."},
-      {id:"r8d",n:"Work and power differ",h:"कार्य ≠ शक्ति",kind:"point",d:"Running or walking upstairs: same work, different power."},
-      {id:"r8e",n:"Use the sign of work",h:"चिह्न",kind:"point",d:"Gravity: negative going up, positive coming down."}]}
+        {id:"r7ee",n:"Class III: effort in middle",h:"तृतीय श्रेणी",kind:"point",d:"Tongs, tweezers, broom, oar, hammer."}]},
+      {id:"r7f",n:"No perpetual machine",h:"सतत मशीन असम्भव",kind:"point",d:"Friction takes energy away; machines cannot create it."}]}
   ],
-  xlinks:[["r1a","r2b","transfers energy"],["r2b","r3ba","derives"],["r2b","r4ba","derives"],["r3a","r5a","part of"],["r4b","r5a","part of"],["r6a","r8d","compare"],["r7a","r8c","common mistake"],["r1db","r8a","holding still"],["r7a","r2b","work conserved"],["r7f","r5c","friction"],["r1ec","r2cb","loses energy"]],
+  xlinks:[["r1a","r2b","transfers energy"],["r2b","r3ba","derives"],["r2b","r4ba","derives"],["r3a","r5a","part of"],["r4b","r5a","part of"],["r7a","r2b","work conserved"],["r7f","r5c","friction"]],
   lesson:{},
   kc:{"0":["r1"],"1":["r2"],"2":["r3","r4"],"3":["r5"],"4":["r6"],"5":["r7"]},
   images:{},
-  prac:{nodes:["r7"],items:[{act:"lab",n:9,label:"Practical 9"},{act:"lab",n:11,label:"Practical 11 · simple machines"}]}
+  prac:{nodes:[],items:[]}
 }}};
 const W=w=>typeof window!=="undefined"?window:globalThis;
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
