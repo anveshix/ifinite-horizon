@@ -8,7 +8,9 @@ const DATA={ix:{ix1:{
     {id:"c1",n:"Seeing and discovering cells",s:"1 · Discovery",h:"कोशिका की खोज",kind:"section",topic:"microscope",kids:[
       {id:"c1c",n:"Hooke 1665 saw 'cells' in cork",h:"हुक की खोज",kind:"point",topic:"discovery",d:"His microscope showed small box-like compartments."},
       {id:"c1a",n:"Eye's limit: about 0.1 mm",h:"विभेदन सीमा",kind:"point",topic:"scale",d:"From about 25 cm, points closer than 0.1 mm look like one, so we need a microscope."},
-      {id:"c1d",n:"Light microscope",h:"प्रकाश सूक्ष्मदर्शी",kind:"point",d:"Total magnification = eyepiece × objective (10× × 10× = 100×)."},
+      {id:"c1d",n:"Light microscope",h:"प्रकाश सूक्ष्मदर्शी",kind:"section",d:"Total magnification = eyepiece × objective (10× × 10× = 100×).",kids:[
+        {id:"c1d_0",n:"Parts of the microscope",h:"सूक्ष्मदर्शी के भाग",kind:"point",d:"Eyepiece, body tube, objective lens, stage, mirror, coarse and fine adjustment knobs, arm and base."},
+        {id:"c1d_1",n:"Three things to improve",h:"तीन विशेषताएँ",kind:"point",d:"Resolution (clarity), contrast (difference in brightness) and magnification."}]},
       {id:"c1e",n:"Electron microscope",h:"इलेक्ट्रॉन सूक्ष्मदर्शी",kind:"point",d:"Uses an electron beam to show detail at nanometre scale."},
       {id:"c1g",n:"Resolution ≠ magnification",h:"विभेदन व आवर्धन",kind:"point",d:"Magnification enlarges; resolution separates two close points; contrast makes parts stand out."},
       {id:"c1f",n:"Numerical: estimate cell size",h:"कोशिका का आकार निकालना",kind:"point",d:"Field diameter ÷ cells across it: 5000 µm ÷ 25 = 200 µm (1 mm = 1000 µm)."}]},
@@ -16,15 +18,23 @@ const DATA={ix:{ix1:{
       {id:"c6a",n:"Schleiden 1838 · Schwann 1839",h:"श्लाइडेन व श्वान",kind:"point",d:"All plants and all animals are made of cells."},
       {id:"c6b",n:"Virchow 1855: cells from cells",h:"विरचो",kind:"point",d:"New cells form only from pre-existing cells."},
       {id:"c6c",n:"Three postulates",h:"तीन अभिधारणाएँ",kind:"point",d:"All organisms are made of cells; the cell is the unit of structure and function; cells come from existing cells."},
-      {id:"c0d",n:"Cell → tissue → organ → system",h:"संगठन के स्तर",kind:"point",d:"Example: nasal cavity, trachea and lungs form the respiratory system."}]},
+      {id:"c0d",n:"Cell → tissue → organ → system",h:"संगठन के स्तर",kind:"point",d:"Example: nasal cavity, trachea and lungs form the respiratory system."},
+        {id:"c6_0",n:"Origin of the first cell",h:"पहली कोशिका",kind:"point",d:"Life likely began in water. Puga Valley hot springs (Ladakh) hold heat-loving thermophiles; calcium carbonate deposits may have helped form the first membrane."},
+        {id:"c6_1",n:"Unicellular and multicellular",h:"एककोशिक व बहुकोशिक",kind:"point",d:"Bacteria and yeast are one cell; plants and animals have millions working together."}]},
     {id:"c2",n:"Boundary: membrane and wall",s:"3 · Boundary",h:"झिल्ली व भित्ति",kind:"section",kids:[
       {id:"c21",n:"Cell membrane",h:"कोशिका झिल्ली",kind:"section",topic:"osmosis",kids:[
         {id:"c21a",n:"Selectively permeable boundary",h:"चयनात्मक पारगम्य",kind:"point",d:"Every cell has it; it protects contents and controls what enters and leaves."},
-        {id:"c21f",n:"Fluid-mosaic model",h:"तरल मोज़ेक मॉडल",kind:"point",d:"Lipid bilayer (water-loving heads out, water-repelling tails in) with proteins moving in it; 7–10 nm thick."}]},
+        {id:"c21f",n:"Fluid-mosaic model",h:"तरल मोज़ेक मॉडल",kind:"section",d:"Lipid bilayer (water-loving heads out, water-repelling tails in) with proteins moving in it; 7–10 nm thick.",kids:[
+        {id:"c21f_0",n:"Why 'fluid'",h:"तरल क्यों",kind:"point",d:"Molecules move sideways, flip and rotate within the layer."},
+        {id:"c21f_1",n:"Why 'mosaic'",h:"मोज़ेक क्यों",kind:"point",d:"Proteins sit like tiles among lipids and act as gatekeepers."}]}]},
       {id:"c2m",n:"Movement across the membrane",h:"पदार्थों का आवागमन",kind:"section",topic:"osmosis",kids:[
         {id:"c21c",n:"Diffusion: high → low",h:"विसरण",kind:"point",d:"Particles move down a concentration gradient; no membrane is needed."},
         {id:"c21d",n:"Osmosis: water through a membrane",h:"परासरण",kind:"point",d:"Water moves through a selectively permeable membrane, from dilute to concentrated solution."},
-        {id:"c21e",n:"Isotonic · hypotonic · hypertonic",h:"समपरासारी · अल्प · अति",kind:"point",d:"Isotonic: no net change. Hypotonic outside: cell swells. Hypertonic outside: cell shrinks."}]},
+        {id:"c21e",n:"Isotonic · hypotonic · hypertonic",h:"समपरासारी · अल्प · अति",kind:"section",d:"Isotonic: no net change. Hypotonic outside: cell swells. Hypertonic outside: cell shrinks.",kids:[
+        {id:"c21e_0",n:"Isotonic: no net change",h:"समपरासारी",kind:"point",d:"Same solute concentration inside and outside."},
+        {id:"c21e_1",n:"Hypotonic: cell swells",h:"अल्पपरासारी",kind:"point",d:"Outside is more dilute, so water enters."},
+        {id:"c21e_2",n:"Hypertonic: cell shrinks",h:"अतिपरासारी",kind:"point",d:"Outside is more concentrated, so water leaves."},
+        {id:"c21e_3",n:"Potato test",h:"आलू का प्रयोग",kind:"point",d:"Gains weight in plain water, loses weight in 20% salt or sugar solution."}]}]},
       {id:"c22",n:"Cell wall",h:"कोशिका भित्ति",kind:"section",topic:"osmosis",kids:[
         {id:"c22c",n:"Cellulose: support, yet permeable",h:"सेल्युलोस",kind:"point",d:"Keeps plants upright; lets water and dissolved substances through."},
         {id:"c22d",n:"Plants, fungi, bacteria — not animals",h:"किनमें होती है",kind:"point",d:"Without a wall, animal cells can change shape."},
@@ -33,30 +43,60 @@ const DATA={ix:{ix1:{
     {id:"c3",n:"Kinds of cells",s:"4 · Cell types",h:"कोशिकाओं के प्रकार",kind:"section",topic:"cell",kids:[
       {id:"c3a",n:"Membrane · cytoplasm · nucleus",h:"कोशिका के मूल भाग",kind:"point",d:"Cytoplasm is the jelly-like substance that holds the organelles."},
       {id:"c3b",n:"Plant vs animal cell",h:"पादप व जंतु कोशिका",kind:"point",d:"Plant: cell wall, chloroplasts, large central vacuole. Animal: none of the first two; vacuoles small or absent."},
-      {id:"c3c",n:"Prokaryote: 1–10 µm, nucleoid",h:"प्रोकैरियोट",kind:"point",d:"No membrane-bound nucleus or organelles; usually one cell, e.g. bacteria."},
+      {id:"c3c",n:"Prokaryote: 1–10 µm, nucleoid",h:"प्रोकैरियोट",kind:"section",d:"No membrane-bound nucleus or organelles; usually one cell, e.g. bacteria.",kids:[
+        {id:"c3c_0",n:"Nucleoid",h:"केन्द्रकाभ",kind:"point",d:"Single circular DNA with proteins, not enclosed by a membrane."}]},
       {id:"c3d",n:"Eukaryote: 10–100 µm, true nucleus",h:"यूकैरियोट",kind:"point",d:"Membrane-bound nucleus and organelles; one cell or many."},
       {id:"c3f",n:"Acellular: virus, viroid, prion",h:"अकोशिकीय",kind:"point",d:"Virus: genetic material in a protein coat. Viroid: genetic material only. Prion: protein only."}]},
     {id:"c4",n:"Organelles: structure and job",s:"5 · Organelles",h:"कोशिकांग",kind:"section",topic:"organelles",kids:[
       {id:"c41",n:"Nucleus: control centre",h:"केंद्रक",kind:"section",kids:[
         {id:"c41a",n:"Double membrane with pores",h:"दोहरी झिल्ली",kind:"point",d:"Pores allow exchange with the cytoplasm; the nucleolus makes ribosomal subunits."},
-        {id:"c41c",n:"Chromatin → chromosomes → DNA",h:"गुणसूत्र",kind:"point",d:"Chromatin condenses into chromosomes before division; DNA carries genes."},
+        {id:"c41c",n:"Chromatin → chromosomes → DNA",h:"गुणसूत्र",kind:"section",d:"Chromatin condenses into chromosomes before division; DNA carries genes.",kids:[
+        {id:"c41c_0",n:"Genes",h:"जीन",kind:"point",d:"Working segments of DNA that pass characters to the next generation."},
+        {id:"c41c_1",n:"Chromosome = DNA + protein",h:"गुणसूत्र",kind:"point",d:"Seen as rods only when the cell is about to divide."}]},
         {id:"c41d",n:"Mature RBC has no nucleus",h:"बिना केंद्रक",kind:"point",d:"More room for haemoglobin, but it cannot divide; lives about 120 days."}]},
-      {id:"c42",n:"Ribosomes: make proteins",h:"राइबोसोम",kind:"point",d:"No membrane; free in cytoplasm or on the ER."},
-      {id:"c43",n:"ER: RER and SER",h:"अंतर्द्रव्यी जालिका",kind:"point",d:"RER (with ribosomes) makes proteins; SER (without) makes fats and hormones."},
-      {id:"c44",n:"Golgi: packs and dispatches",h:"गॉल्जी उपकरण",kind:"point",d:"Modifies, sorts and packs proteins and lipids."},
-      {id:"c45",n:"Lysosomes: clean-up",h:"लाइसोसोम",kind:"point",d:"Enzyme sacs that digest waste and worn-out parts."},
-      {id:"c46",n:"Mitochondria: powerhouse",h:"माइटोकॉन्ड्रिया",kind:"point",d:"Folded inner membrane (cristae); cellular respiration releases energy as ATP. Has own DNA."},
+      {id:"c42",n:"Ribosomes: make proteins",h:"राइबोसोम",kind:"section",d:"No membrane; free in cytoplasm or on the ER.",kids:[
+        {id:"c42_0",n:"Two subunits",h:"दो उप-इकाइयाँ",kind:"point",d:"Made in the nucleolus; large and small join in the cytoplasm."},
+        {id:"c42_1",n:"Free or on ER",h:"मुक्त या ER पर",kind:"point",d:"Float in cytoplasm or sit on rough ER."}]},
+      {id:"c43",n:"ER: RER and SER",h:"अंतर्द्रव्यी जालिका",kind:"section",d:"RER (with ribosomes) makes proteins; SER (without) makes fats and hormones.",kids:[
+        {id:"c43_0",n:"Rough ER",h:"खुरदरी ER",kind:"point",d:"Has ribosomes; protein synthesis and secretion, e.g. pancreatic cells."},
+        {id:"c43_1",n:"Smooth ER",h:"चिकनी ER",kind:"point",d:"No ribosomes; makes and stores fats and hormones."},
+        {id:"c43_2",n:"Joined to nucleus",h:"केन्द्रक से जुड़ी",kind:"point",d:"Continuous with the outer nuclear membrane."}]},
+      {id:"c44",n:"Golgi: packs and dispatches",h:"गॉल्जी उपकरण",kind:"section",d:"Modifies, sorts and packs proteins and lipids.",kids:[
+        {id:"c44_0",n:"Vesicles",h:"पुटिकाएँ",kind:"point",d:"Carry products for secretion or form lysosomes."},
+        {id:"c44_1",n:"Camillo Golgi, 1898",h:"कैमिलो गॉल्जी",kind:"point",d:"Saw it in barn owl nerve cells; confirmed later by electron microscope."}]},
+      {id:"c45",n:"Lysosomes: clean-up",h:"लाइसोसोम",kind:"section",d:"Enzyme sacs that digest waste and worn-out parts.",kids:[
+        {id:"c45_0",n:"Single membrane, many enzymes",h:"एकल झिल्ली",kind:"point",d:"Break down proteins, carbohydrates, fats and worn-out parts; products are reused."},
+        {id:"c45_1",n:"Role in fertilisation",h:"निषेचन में भूमिका",kind:"point",d:"Enzymes in sperm help break the egg's outer layer."}]},
+      {id:"c46",n:"Mitochondria: powerhouse",h:"माइटोकॉन्ड्रिया",kind:"section",d:"Folded inner membrane (cristae); cellular respiration releases energy as ATP. Has own DNA.",kids:[
+        {id:"c46_0",n:"Two membranes",h:"दो झिल्लियाँ",kind:"point",d:"Outer smooth and porous; inner folded into cristae for more surface."},
+        {id:"c46_1",n:"Respiration makes ATP",h:"ATP निर्माण",kind:"point",d:"Glucose is broken down; energy is stored as ATP."},
+        {id:"c46_2",n:"Own DNA and ribosomes",h:"अपना DNA",kind:"point",d:"Makes some proteins; suggests a bacterial ancestry, as in plastids."}]},
       {id:"c47",n:"Plastids",h:"लवक",kind:"section",kids:[
-        {id:"c47a",n:"Chloroplast: photosynthesis",h:"हरितलवक",kind:"point",d:"Double membrane, chlorophyll, own DNA and ribosomes."},
+        {id:"c47a",n:"Chloroplast: photosynthesis",h:"हरितलवक",kind:"section",d:"Double membrane, chlorophyll, own DNA and ribosomes.",kids:[
+        {id:"c47a_0",n:"Stroma",h:"स्ट्रोमा",kind:"point",d:"Fluid where sugars and starch are stored."},
+        {id:"c47a_1",n:"Membrane discs",h:"चपटी थैलियाँ",kind:"point",d:"Hold chlorophyll, which traps light."}]},
         {id:"c47b",n:"Chromoplast: colour",h:"वर्णीलवक",kind:"point",d:"Colours flowers and fruits; attracts pollinators."},
         {id:"c47c",n:"Leucoplast: storage",h:"अवर्णीलवक",kind:"point",d:"Stores starch, oil or protein, e.g. potato."}]},
-      {id:"c48",n:"Vacuole: storage and support",h:"रसधानी",kind:"point",d:"A large central vacuole keeps plant cells firm."},
-      {id:"c4b",n:"Biomolecules that build the cell",h:"जैव अणु",kind:"point",d:"Membrane: lipids and proteins. Wall: cellulose (a carbohydrate). Genes: DNA."}]},
+      {id:"c48",n:"Vacuole: storage and support",h:"रसधानी",kind:"section",d:"A large central vacuole keeps plant cells firm.",kids:[
+        {id:"c48_0",n:"Cell sap",h:"कोशिका रस",kind:"point",d:"Water, minerals, sugars and wastes inside one membrane."},
+        {id:"c48_1",n:"Wilting",h:"मुरझाना",kind:"point",d:"Vacuole loses water, cell loses firmness."},
+        {id:"c48_2",n:"In animal cells",h:"जन्तु कोशिका में",kind:"point",d:"Small or absent; temporary storage."}]},
+      {id:"c4b",n:"Biomolecules that build the cell",h:"जैव अणु",kind:"point",d:"Membrane: lipids and proteins. Wall: cellulose (a carbohydrate). Genes: DNA."},
+        {id:"c4_0",n:"Cytoplasm and cytoskeleton",h:"कोशिकाद्रव्य व कंकाल",kind:"point",d:"Semi-fluid holds organelles; fine protein fibres give shape, movement and transport."},
+        {id:"c4_1",n:"Cell inclusions",h:"कोशिका अंतर्वेश",kind:"point",d:"Stored starch; crystals of calcium oxalate or silica in some plant cells."}]},
     {id:"c5",n:"Cell division",s:"6 · Division",h:"कोशिका विभाजन",kind:"section",topic:"division",kids:[
-      {id:"c5a",n:"Why cells divide",h:"विभाजन क्यों",kind:"point",d:"For growth, repair and replacing old or damaged cells."},
+      {id:"c5a",n:"Why cells divide",h:"विभाजन क्यों",kind:"section",d:"For growth, repair and replacing old or damaged cells.",kids:[
+        {id:"c5a_0",n:"Cell cycle",h:"कोशिका चक्र",kind:"point",d:"Eukaryotes divide in a controlled, orderly way."},
+        {id:"c5a_1",n:"Daily replacement",h:"प्रतिदिन नवीनीकरण",kind:"point",d:"Hundreds of billions of cells, about 1%, are replaced each day."},
+        {id:"c5a_2",n:"Seeing division",h:"विभाजन देखना",kind:"point",d:"Onion root tips divide continuously; soften with HCl, stain with aceto-carmine."}]},
       {id:"c51",n:"Mitosis and meiosis",h:"समसूत्री व अर्धसूत्री",kind:"section",topic:"division",kids:[
-        {id:"c51a",n:"Mitosis: 2 identical cells",h:"समसूत्री विभाजन",kind:"point",d:"Same chromosome number; for growth and repair."},
-        {id:"c51b",n:"Meiosis: 4 cells, half the number",h:"अर्धसूत्री विभाजन",kind:"point",d:"Two divisions in reproductive organs; makes gametes and creates variation."},
+        {id:"c51a",n:"Mitosis: 2 identical cells",h:"समसूत्री विभाजन",kind:"section",d:"Same chromosome number; for growth and repair.",kids:[
+        {id:"c51a_0",n:"Where and why",h:"कहाँ व क्यों",kind:"point",d:"Body cells: growth, repair and asexual reproduction."},
+        {id:"c51a_1",n:"Same DNA copied",h:"समान DNA",kind:"point",d:"Each daughter keeps the parent's chromosome number."}]},
+        {id:"c51b",n:"Meiosis: 4 cells, half the number",h:"अर्धसूत्री विभाजन",kind:"section",d:"Two divisions in reproductive organs; makes gametes and creates variation.",kids:[
+        {id:"c51b_0",n:"Where",h:"कहाँ",kind:"point",d:"Testes and ovaries in animals; anthers and ovary in plants."},
+        {id:"c51b_1",n:"Two divisions",h:"दो विभाजन",kind:"point",d:"First halves the chromosome number; second is like mitosis."},
+        {id:"c51b_2",n:"Fertilisation restores number",h:"निषेचन",kind:"point",d:"Two half sets combine; mixing creates variation."}]},
         {id:"c51c",n:"When division goes wrong",h:"विभाजन में त्रुटि",kind:"point",topic:"cancer",d:"Faulty mitosis can cause tumours; faulty meiosis can cause genetic disorders."}]}]},
     {id:"c61",n:"Cell life, cancer and advances",s:"7 · Cancer",h:"कैंसर व प्रगति",kind:"section",topic:"cancer",kids:[
       {id:"c61a",n:"Contact inhibition, lost in cancer",h:"संपर्क अवरोध",kind:"point",d:"Normal animal cells stop dividing on contact; cancer cells do not."},
@@ -71,7 +111,7 @@ const DATA={ix:{ix1:{
       {id:"c8b",n:"Osmosis: follow the water",h:"पानी की दिशा",kind:"point",d:"Water moves towards the more concentrated solution: raisins swell in water, grapes shrink in syrup."},
       {id:"c8c",n:"DNA outside the nucleus",h:"केंद्रक के बाहर डीएनए",kind:"point",d:"Mitochondria and chloroplasts carry their own DNA."},
       {id:"c8d",n:"Boiled potato does not do osmosis",h:"उबला आलू",kind:"point",d:"Boiling destroys the living membrane, so it is no longer selectively permeable."},
-      {id:"c8g",n:"Membrane path: ER → Golgi → membrane",h:"मार्ग",kind:"point",d:"Proteins and lipids are made on the ER, packed by the Golgi, then delivered."},
+      {id:"c8g",n:"Path: ER → Golgi → membrane",h:"मार्ग",kind:"point",d:"Proteins and lipids are made on the ER, packed by the Golgi, then delivered."},
       {id:"c8e",n:"Gametes come from meiosis",h:"युग्मक",kind:"point",d:"Not from mitosis: the number must be halved."}]}
   ],
   xlinks:[["c21d","c8b","water direction"],["c21","c8a","membrane vs wall"],["c22","c8a","membrane vs wall"],["c46","c8c","own DNA"],["c47a","c8c","own DNA"],["c22b","c21e","hypertonic"],["c43","c8g","membrane path"],["c44","c8g","membrane path"],["c41c","c51a","chromosomes divide"],["c51b","c8e","gametes"],["c61a","c51c","tumours"],["c46","c4m","energy failure"],["c1c","c6a","discovery → theory"]],
@@ -98,19 +138,37 @@ ix2:{
       {id:"b23",n:"Intercalary: regrowth",h:"अंतर्वेशी विभज्योतक",kind:"point",topic:"growth",d:"Near nodes; why grass grows back after mowing or grazing."},
       {id:"b23d",n:"Differentiation",h:"विभेदन",kind:"point",d:"Cells stop dividing and specialise into permanent tissue."}]},
     {id:"b24",n:"Plant: permanent tissue",s:"3 · Permanent",h:"स्थायी ऊतक",kind:"section",topic:"plant-support",kids:[
-      {id:"b24b",n:"Protective: epidermis",h:"बाह्यत्वचा",kind:"point",d:"One flat layer with waxy cuticle; root hairs absorb water, stomata exchange gases."},
+      {id:"b24b",n:"Protective: epidermis",h:"बाह्यत्वचा",kind:"section",d:"One flat layer with waxy cuticle; root hairs absorb water, stomata exchange gases.",kids:[
+        {id:"b24b_0",n:"Cuticle",h:"उपत्वचा",kind:"point",d:"Waxy cutin layer; thicker in dry habitats."},
+        {id:"b24b_1",n:"Root hair",h:"मूल रोम",kind:"point",d:"More surface to absorb water and minerals."},
+        {id:"b24b_2",n:"Stomata and transpiration",h:"रंध्र",kind:"point",d:"Gas exchange; water loss creates the pull that lifts water in xylem."}]},
       {id:"b31c",n:"Cork replaces epidermis",h:"कॉर्क",kind:"point",d:"In older stems: dead, compact cells that keep water and gases out."},
       {id:"b24c",n:"Simple tissues (one cell type)",h:"सरल ऊतक",kind:"section",kids:[
         {id:"b24p",n:"Parenchyma: living, stores food",h:"मृदूतक",kind:"point",d:"Thin walls with spaces; photosynthesises in leaves, helps water plants float."},
         {id:"b24q",n:"Collenchyma: living, flexible",h:"स्थूलकोण ऊतक",kind:"point",d:"Corners thickened; lets stems bend without breaking."},
         {id:"b24r",n:"Sclerenchyma: mostly dead, hard",h:"दृढ़ोतक",kind:"point",d:"Thick lignified walls, e.g. coconut husk, walnut shell."}]},
       {id:"b24d",n:"Complex tissues: transport",h:"जटिल ऊतक",kind:"section",topic:"xylem",kids:[
-        {id:"b24x",n:"Xylem: water and minerals",h:"जाइलम",kind:"point",d:"Tracheids, vessels, fibres, parenchyma; only parenchyma is living."},
-        {id:"b24y",n:"Phloem: food",h:"फ्लोएम",kind:"point",d:"Sieve tubes, companion cells, parenchyma, fibres; carries food to all parts."}]}]},
+        {id:"b24x",n:"Xylem: water and minerals",h:"जाइलम",kind:"section",d:"Tracheids, vessels, fibres, parenchyma; only parenchyma is living.",kids:[
+        {id:"b24x_0",n:"Tracheids and vessels",h:"वाहिनिका व वाहिका",kind:"point",d:"Dead, thick-walled tubes that carry water."},
+        {id:"b24x_1",n:"Xylem fibres",h:"जाइलम रेशे",kind:"point",d:"Dead; give strength."},
+        {id:"b24x_2",n:"Xylem parenchyma",h:"जाइलम मृदूतक",kind:"point",d:"The only living part."}]},
+        {id:"b24y",n:"Phloem: food",h:"फ्लोएम",kind:"section",d:"Sieve tubes, companion cells, parenchyma, fibres; carries food to all parts.",kids:[
+        {id:"b24y_0",n:"Sieve tubes",h:"चालनी नलिका",kind:"point",d:"Living cells joined end to end through perforated walls; carry food."},
+        {id:"b24y_1",n:"Companion cells",h:"सहचर कोशिका",kind:"point",d:"Control loading and unloading of sugar."},
+        {id:"b24y_2",n:"Phloem parenchyma and fibres",h:"मृदूतक व रेशे",kind:"point",d:"Parenchyma stores food, resin, latex; fibres support."}]}]},
+        {id:"b24_0",n:"Tissue systems",h:"ऊतक तंत्र",kind:"point",d:"Tissues work in groups: dermal, ground and vascular."},
+        {id:"b24_1",n:"Dermal system",h:"त्वचीय तंत्र",kind:"point",d:"Outer cover; protects and cuts water loss."},
+        {id:"b24_2",n:"Ground system",h:"भरण तंत्र",kind:"point",d:"Main body: parenchyma, collenchyma, sclerenchyma."},
+        {id:"b24_3",n:"Vascular system",h:"संवहन तंत्र",kind:"point",d:"Xylem and phloem."}]},
     {id:"b3",n:"Animal tissues",s:"4 · Animal",h:"जंतु ऊतक",kind:"section",kids:[
       {id:"b31",n:"Epithelial: cover and lining",h:"उपकला ऊतक",kind:"section",topic:"epithelial",kids:[
         {id:"b31d",n:"Closely packed cells",h:"सटी हुई कोशिकाएँ",kind:"point",d:"Covers the body and lines mouth, lungs, blood vessels and intestine."},
-        {id:"b31a",n:"Thin for exchange, layered to protect",h:"कार्य के अनुसार रचना",kind:"point",d:"Thin flat layer in lungs; many layers in skin; also secretes and absorbs."}]},
+        {id:"b31a",n:"Thin for exchange, layered to protect",h:"कार्य के अनुसार रचना",kind:"point",d:"Thin flat layer in lungs; many layers in skin; also secretes and absorbs."},
+        {id:"b31_0",n:"Exchange: single thin layer",h:"विनिमय",kind:"point",d:"Lungs and blood vessel lining."},
+        {id:"b31_1",n:"Protection: many layers",h:"सुरक्षा",kind:"point",d:"Skin, mouth, oesophagus."},
+        {id:"b31_2",n:"Secretion: cuboidal or columnar",h:"स्राव",kind:"point",d:"Salivary and sweat glands, stomach lining."},
+        {id:"b31_3",n:"Sensory: hair-like cilia",h:"संवेदी",kind:"point",d:"Nose, taste buds, inner ear."},
+        {id:"b31_4",n:"Absorption: tall pillar cells",h:"अवशोषण",kind:"point",d:"Lining of the small intestine."}]},
       {id:"b32",n:"Connective: joins and supports",h:"संयोजी ऊतक",kind:"section",topic:"connective",kids:[
         {id:"b32a",n:"Cells spread in a matrix",h:"आधात्री",kind:"point",d:"Blood has a fluid matrix (plasma about 55%); bone a hard one."},
         {id:"b32d",n:"Blood: RBC, WBC, platelets",h:"रक्त",kind:"point",d:"RBC carry oxygen, WBC fight infection, platelets clot."},
@@ -131,21 +189,25 @@ ix2:{
         {id:"b5d",n:"Fixed: skull",h:"अचल संधि",kind:"point",d:"No movement; protects the brain."}]},
       {id:"b6",n:"Skeleton",h:"कंकाल",kind:"section",topic:"joint",kids:[
         {id:"b6a",n:"Skull, backbone, rib cage",h:"खोपड़ी · मेरुदंड · पसली पिंजर",kind:"point",d:"They protect the brain, spinal cord, heart and lungs."},
-        {id:"b6b",n:"12 pairs of ribs",h:"पसलियाँ",kind:"point",d:"The cage moves as we breathe."}]}]},
+        {id:"b6b",n:"12 pairs of ribs",h:"पसलियाँ",kind:"point",d:"The cage moves as we breathe."},
+        {id:"b6_0",n:"Vertebral column",h:"कशेरुक दंड",kind:"point",d:"Vertebrae with cartilage discs: support, cushion and bending; protects spinal cord."},
+        {id:"b6_1",n:"Share of body weight",h:"शरीर भार में अंश",kind:"point",d:"Adult skeleton is about 12–15%."}]}]},
     {id:"b6h",n:"Care and recovery",s:"6 · Care",h:"देखभाल",kind:"section",topic:"joint",kids:[
       {id:"b6c",n:"Posture, yoga, exercise",h:"मुद्रा व योग",kind:"point",d:"Sit and lift straight; regular activity keeps muscles and bones strong."},
       {id:"b6n",n:"Food for bones and muscles",h:"पोषण",kind:"point",d:"Protein, calcium and vitamin D."},
       {id:"b6i",n:"Muscle or joint injury",h:"चोट",kind:"point",d:"Rest, ice, gentle pressure and raise the part; see a doctor if pain, swelling or deformity is severe."}]},
     {id:"b7",n:"Growing a plant from one cell",s:"7 · Culture",h:"पूर्णशक्तता",kind:"section",topic:"organisation",kids:[
       {id:"b7a",n:"Totipotency: Steward's carrot",h:"पूर्णशक्तता",kind:"point",d:"In 1958 single carrot phloem cells grew into whole plants."},
-      {id:"b7b",n:"De- and re-differentiation",h:"निर्विभेदन व पुनर्विभेदन",kind:"point",d:"Cells start dividing again, form a mass, then roots and shoots."},
-      {id:"b31b",n:"India: Guha Mukherjee & Maheshwari",h:"भारत का योगदान",kind:"point",d:"Grew a whole plant from anthers, a landmark in tissue culture."},
+      {id:"b7b",n:"De- and re-differentiation",h:"निर्विभेदन व पुनर्विभेदन",kind:"section",d:"Cells start dividing again, form a mass, then roots and shoots.",kids:[
+        {id:"b7b_0",n:"Haberlandt, 1902",h:"हैबरलैंड्ट",kind:"point",d:"Proposed that any living plant cell can form a whole plant; basis of tissue culture."},
+        {id:"b7b_1",n:"Conditions needed",h:"आवश्यक दशाएँ",kind:"point",d:"Nutrient medium with sugars and hormones, suitable light and air."}]},
+      {id:"b31b",n:"India: Guha Mukherjee, Maheshwari",h:"भारत का योगदान",kind:"point",d:"Grew a whole plant from anthers, a landmark in tissue culture."},
       {id:"b8",n:"Agrobacterium: a gene carrier",h:"क्राउन गॉल",kind:"point",d:"It causes crown gall; scientists use its gene transfer to add genes to plants."}]},
     {id:"b10",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
       {id:"b10a",n:"Tendon vs ligament",h:"कंडरा ≠ स्नायु",kind:"point",d:"Tendon joins muscle to bone; ligament joins bone to bone."},
       {id:"b10b",n:"Cardiac is striated but involuntary",h:"हृद पेशी",kind:"point",d:"Stripes do not mean voluntary."},
       {id:"b10c",n:"Debarking can kill a tree",h:"छाल हटाना",kind:"point",d:"Phloem lies in the bark, so food stops reaching the roots."},
-      {id:"b10d",n:"Collenchyma bends, sclerenchyma stiffens",h:"लचीलापन",kind:"point",d:"Choose by living or dead, and flexible or hard."},
+      {id:"b10d",n:"Collenchyma vs sclerenchyma",h:"लचीलापन",kind:"point",d:"Choose by living or dead, and flexible or hard."},
       {id:"b10e",n:"Meristem cells have no vacuole",h:"रसधानी नहीं",kind:"point",d:"They are busy dividing, not storing."}]}
   ],
   xlinks:[["b22","b31c","older stems"],["b24y","b10c","food in bark"],["b32c","b10a","compare"],["b33c","b10b","compare"],["b24c","b10d","compare"],["b23c","b10e","compare"],["b5","b4a","movement"],["b33","b34","muscles follow nerves"],["b23d","b7b","reversed in culture"],["b31b","b7a","tissue culture"],["b6c","b6i","prevent injury"]],
@@ -314,14 +376,19 @@ ix2:{
   book:[
     {id:"m1",n:"Kinds of mixtures",s:"1 · Mixtures",h:"मिश्रण के प्रकार",kind:"section",topic:"types",kids:[
       {id:"m1a",n:"Homogeneous: uniform throughout",h:"समांगी",kind:"point",d:"A solution, e.g. salt water, vinegar, soda."},
-      {id:"m1b",n:"Heterogeneous: not uniform",h:"विषमांगी",kind:"point",d:"Parts differ, e.g. sand in water, oil and water, smoke."},
+      {id:"m1b",n:"Heterogeneous: not uniform",h:"विषमांगी",kind:"section",d:"Parts differ, e.g. sand in water, oil and water, smoke.",kids:[
+        {id:"m1b_0",n:"Gas mixtures",h:"गैसीय मिश्रण",kind:"point",d:"Gas mixtures are mostly uniform; smoke, fog and dust in air are not."}]},
       {id:"m1c",n:"Solution · colloid · suspension",h:"तीन प्रकार",kind:"section",topic:"types",kids:[
         {id:"m1d",n:"Solution: under 1 nm",h:"विलयन",kind:"point",d:"Clear, does not settle, passes through filter paper, no Tyndall effect."},
         {id:"m1e",n:"Colloid: 1–1000 nm",h:"कोलॉइड",kind:"point",d:"Looks uniform, does not settle, passes through filter paper, shows Tyndall effect. Milk, blood."},
         {id:"m1f",n:"Suspension: over 1000 nm",h:"निलंबन",kind:"point",d:"Particles visible, settle on standing, can be filtered, scatter light. Chalk in water."}]},
-      {id:"m1g",n:"Alloy: a solid solution",h:"मिश्रधातु",kind:"point",d:"Brass (Cu + Zn), bronze (Cu + Sn), stainless steel. Physical methods cannot separate it."}]},
+      {id:"m1g",n:"Alloy: a solid solution",h:"मिश्रधातु",kind:"section",d:"Brass (Cu + Zn), bronze (Cu + Sn), stainless steel. Physical methods cannot separate it.",kids:[
+        {id:"m1g_0",n:"Brass and bronze",h:"पीतल व कांसा",kind:"point",d:"About 80% Cu + 20% Zn; about 80% Cu + 20% Sn."},
+        {id:"m1g_1",n:"Stainless steel",h:"स्टेनलेस स्टील",kind:"point",d:"Iron with carbon, chromium, nickel, molybdenum."},
+        {id:"m1g_2",n:"Why make alloys",h:"मिश्रधातु क्यों",kind:"point",d:"Stronger, more rigid or corrosion-resistant."}]}]},
     {id:"m2",n:"Concentration",s:"2 · Concentration",h:"सांद्रता",kind:"section",topic:"conc",kids:[
-      {id:"m2a",n:"Solute, solvent, concentration",h:"विलेय व विलायक",kind:"point",d:"Solute dissolves in solvent. Concentration: amount of solute in a given amount of solution or solvent."},
+      {id:"m2a",n:"Solute, solvent, concentration",h:"विलेय व विलायक",kind:"section",d:"Solute dissolves in solvent. Concentration: amount of solute in a given amount of solution or solvent.",kids:[
+        {id:"m2a_0",n:"Why it matters",h:"महत्त्व",kind:"point",d:"ORS, saline and pesticide sprays need the right proportion; too little or too much fails or harms."}]},
       {id:"m2b",n:"% m/m: g in 100 g solution",h:"द्रव्यमान प्रतिशत",kind:"point",d:"Solute mass ÷ solution mass × 100. 10 g salt + 90 g water: 10 ÷ 100 × 100 = 10% m/m. Solution mass = solute + solvent."},
       {id:"m2c",n:"% m/v: g in 100 mL solution",h:"द्रव्यमान/आयतन प्रतिशत",kind:"point",d:"Solute mass (g) ÷ solution volume (mL) × 100. 5 g glucose made up to 100 mL = 5% m/v. Saline drip is 0.9% m/v."},
       {id:"m2d",n:"% v/v: mL in 100 mL solution",h:"आयतन प्रतिशत",kind:"point",d:"Solute volume ÷ solution volume × 100. 1 mL pesticide made up to 100 mL = 1% v/v. Vinegar is 5% acetic acid."},
@@ -333,16 +400,33 @@ ix2:{
       {id:"m3d",n:"Reading a solubility curve",h:"विलेयता वक्र",kind:"point",d:"Steeper curve: more crystals on cooling. Potassium nitrate: 62 g per 100 g water at 40 °C, so 31 g in 50 g."}]},
     {id:"m4",n:"Separating homogeneous mixtures",s:"4 · Uniform",h:"समांगी का पृथक्करण",kind:"section",topic:"lab",kids:[
       {id:"m4a",n:"Evaporation: keep the solid",h:"वाष्पीकरण",kind:"point",d:"The solvent escapes and is lost, e.g. salt from sea water."},
-      {id:"m4b",n:"Crystallisation: pure crystals",h:"क्रिस्टलीकरण",kind:"point",d:"Cool a hot saturated solution; slow cooling gives bigger crystals. E.g. copper sulfate."},
-      {id:"m4c",n:"Distillation: get the liquid back",h:"आसवन",kind:"point",d:"Boil, then condense. For liquids whose boiling points differ by 25 °C or more, e.g. acetone (56 °C) and water."},
-      {id:"m4d",n:"Fractional distillation",h:"प्रभाजी आसवन",kind:"point",d:"For boiling points closer than 25 °C; separates petroleum into gas, petrol, kerosene, diesel."},
-      {id:"m4e",n:"Paper chromatography",h:"पेपर क्रोमैटोग्राफी",kind:"point",d:"Dyes move at different speeds up the paper. Draw the line in pencil; keep the solvent below the spot."}]},
+      {id:"m4b",n:"Crystallisation: pure crystals",h:"क्रिस्टलीकरण",kind:"section",d:"Cool a hot saturated solution; slow cooling gives bigger crystals. E.g. copper sulfate.",kids:[
+        {id:"m4b_0",n:"Principle",h:"सिद्धांत",kind:"point",d:"Solubility differs with temperature; extra solute separates on cooling."},
+        {id:"m4b_1",n:"Steps",h:"चरण",kind:"point",d:"Make hot saturated solution, filter hot, cool slowly, filter, rinse and dry crystals."},
+        {id:"m4b_2",n:"Fast vs slow cooling",h:"शीतलन दर",kind:"point",d:"Fast gives small, poor crystals; slow gives large, shaped ones."},
+        {id:"m4b_3",n:"Use: purification",h:"शुद्धीकरण",kind:"point",d:"Removes impurities present in small amount."},
+        {id:"m4b_4",n:"Natural crystals",h:"प्राकृतिक क्रिस्टल",kind:"point",d:"Snow, frost, quartz, cave formations."}]},
+      {id:"m4c",n:"Distillation: get the liquid back",h:"आसवन",kind:"section",d:"Boil, then condense. For liquids whose boiling points differ by 25 °C or more, e.g. acetone (56 °C) and water.",kids:[
+        {id:"m4c_0",n:"Apparatus",h:"उपकरण",kind:"point",d:"Distillation flask, thermometer, water condenser, receiver flask."},
+        {id:"m4c_1",n:"What happens",h:"प्रक्रिया",kind:"point",d:"Lower-boiling liquid vaporises, condenses and is collected; the rest stays."}]},
+      {id:"m4d",n:"Fractional distillation",h:"प्रभाजी आसवन",kind:"section",d:"For boiling points closer than 25 °C; separates petroleum into gas, petrol, kerosene, diesel.",kids:[
+        {id:"m4d_0",n:"Petroleum fractions",h:"पेट्रोलियम अंश",kind:"point",d:"Petroleum gas, petrol, kerosene, diesel, lubricating oil, bitumen."},
+        {id:"m4d_1",n:"LPG",h:"एल.पी.जी.",kind:"point",d:"Petroleum gas liquefied under pressure in cylinders."}]},
+      {id:"m4e",n:"Paper chromatography",h:"पेपर क्रोमैटोग्राफी",kind:"section",d:"Dyes move at different speeds up the paper. Draw the line in pencil; keep the solvent below the spot.",kids:[
+        {id:"m4e_0",n:"Principle",h:"सिद्धांत",kind:"point",d:"Components interact differently with solvent and paper, so move at different speeds."},
+        {id:"m4e_1",n:"Solvent choice",h:"विलायक चयन",kind:"point",d:"Water, salt solution, alcohol or a mixture, by substance."},
+        {id:"m4e_2",n:"Uses",h:"उपयोग",kind:"point",d:"Separate inks, food colours and leaf or petal pigments."}]}]},
     {id:"m5",n:"Separating heterogeneous mixtures",s:"5 · Non-uniform",h:"विषमांगी का पृथक्करण",kind:"section",topic:"lab",kids:[
       {id:"m5a",n:"Filtration and decantation",h:"छानना व निथारना",kind:"point",d:"Remove large insoluble particles; fine ones may pass through."},
-      {id:"m5b",n:"Separating funnel",h:"पृथक्कारी कीप",kind:"point",d:"Immiscible liquids form layers by density; drain the lower one. Water below, oil above."},
-      {id:"m5c",n:"Sublimation",h:"ऊर्ध्वपातन",kind:"point",d:"Camphor or naphthalene goes solid → vapour and deposits back as solid; sand stays."},
+      {id:"m5b",n:"Separating funnel",h:"पृथक्कारी कीप",kind:"section",d:"Immiscible liquids form layers by density; drain the lower one. Water below, oil above.",kids:[
+        {id:"m5b_0",n:"Steps",h:"चरण",kind:"point",d:"Let layers settle, drain lower layer, discard the mixed middle portion, collect upper layer."}]},
+      {id:"m5c",n:"Sublimation",h:"ऊर्ध्वपातन",kind:"section",d:"Camphor or naphthalene goes solid → vapour and deposits back as solid; sand stays.",kids:[
+        {id:"m5c_0",n:"Sublimation and deposition",h:"निक्षेपण",kind:"point",d:"Solid to vapour without liquid; vapour back to solid without liquid."},
+        {id:"m5c_1",n:"Sublimable solids",h:"उदाहरण",kind:"point",d:"Camphor, naphthalene, dry ice (solid CO₂)."}]},
       {id:"m5d",n:"Centrifugation",h:"अपकेंद्रण",kind:"point",d:"Fast spinning pushes heavier particles to the bottom, e.g. blood cells from plasma."},
-      {id:"m5e",n:"Coagulation",h:"स्कंदन",kind:"point",d:"Alum makes fine mud clump and settle; acid turns milk into paneer."}]},
+      {id:"m5e",n:"Coagulation",h:"स्कंदन",kind:"section",d:"Alum makes fine mud clump and settle; acid turns milk into paneer.",kids:[
+        {id:"m5e_0",n:"Coagulant",h:"स्कंदक",kind:"point",d:"The substance that causes clumping: alum in water, acid in milk."},
+        {id:"m5e_1",n:"Then separate",h:"आगे का चरण",kind:"point",d:"Clumps settle (sedimentation); decant or filter."}]}]},
     {id:"m6",n:"Tyndall effect and colloids",s:"6 · Tyndall",h:"टिंडल प्रभाव",kind:"section",topic:"types",kids:[
       {id:"m6a",n:"Particles scatter light",h:"प्रकाश का प्रकीर्णन",kind:"point",d:"The beam becomes visible in colloids and suspensions, not in true solutions."},
       {id:"m6b",n:"Seen around us",h:"दैनिक उदाहरण",kind:"point",d:"Sunbeam through leaves, stadium floodlights in dust, hazy city air."},
@@ -432,6 +516,263 @@ ix2:{
   kc:{0:["a1"],1:["a2"],2:["a3"],3:["a4"],4:["a6"],5:["a5"],6:["a7"],7:["a8"]},
   images:{},
   prac:{nodes:[],items:[]}
+},ix9:{
+  num:4,title:"Describing Motion Around Us",short:"Motion",shortHi:"गति",pages:"pp. 48–71",
+  lessonClass:"motion-lesson",sectionsClass:"motion-section",lessonGlobal:"VA_MOTION_CONTENT",
+  book:[
+    {id:"p1",n:"Position and motion",s:"1 · Position",h:"स्थिति व गति",kind:"section",topic:"line",kids:[
+      {id:"p1a",n:"Kinds of motion",h:"गति के प्रकार",kind:"point",d:"Linear (straight line), circular and oscillatory. This chapter: linear and uniform circular motion."},
+      {id:"p1b",n:"Position",h:"स्थिति",kind:"section",kids:[
+        {id:"p1ba",n:"Reference point (origin)",h:"निर्देश बिंदु",kind:"point",d:"A fixed point; position = distance and direction from it at an instant."},
+        {id:"p1bb",n:"Sign convention",h:"चिह्न परिपाटी",kind:"point",d:"Right of origin +, left −. Choose once and do not change while solving."}]},
+      {id:"p1c",n:"Rest and motion",h:"विराम व गति",kind:"point",d:"In motion if position changes with time with respect to the reference point; otherwise at rest."},
+      {id:"p1d",n:"Instant and interval",h:"क्षण व समयान्तराल",kind:"point",d:"An instant is one clock reading; an interval is the time between two readings."}]},
+    {id:"p2",n:"Distance and displacement",s:"2 · Distance",h:"दूरी व विस्थापन",kind:"section",topic:"line",kids:[
+      {id:"p2a",n:"Distance travelled",h:"तय की गई दूरी",kind:"point",d:"Total path length. Only magnitude; SI unit metre."},
+      {id:"p2b",n:"Displacement",h:"विस्थापन",kind:"point",d:"Net change in position, from first position towards the second. Needs magnitude and direction."},
+      {id:"p2c",n:"Compare the two",h:"तुलना",kind:"section",kids:[
+        {id:"p2ca",n:"Equal only without turning back",h:"कब समान",kind:"point",d:"In one direction, distance = magnitude of displacement; otherwise displacement is smaller, never larger."},
+        {id:"p2cb",n:"Displacement can be zero",h:"शून्य विस्थापन",kind:"point",d:"Return to the start: displacement 0, distance not 0."},
+        {id:"p2cc",n:"Athlete: 160 m vs 40 m",h:"उदाहरण",kind:"point",d:"Runs 100 m out and 60 m back: distance 160 m, displacement 40 m forward."}]}]},
+    {id:"p3",n:"Speed and velocity",s:"3 · Velocity",h:"चाल व वेग",kind:"section",topic:"line",kids:[
+      {id:"p3a",n:"Average speed",h:"औसत चाल",kind:"point",d:"Total distance ÷ time interval. No direction."},
+      {id:"p3b",n:"Average velocity",h:"औसत वेग",kind:"point",d:"Displacement ÷ time interval (s/t). Has the direction of displacement."},
+      {id:"p3c",n:"Uniform and non-uniform motion",h:"एकसमान व असमान गति",kind:"section",kids:[
+        {id:"p3ca",n:"Uniform: equal distances",h:"एकसमान",kind:"point",d:"Equal distances in all equal time intervals; constant speed."},
+        {id:"p3cb",n:"Non-uniform: unequal",h:"असमान",kind:"point",d:"Unequal distances in equal intervals; speed increasing or decreasing."}]},
+      {id:"p3d",n:"Unit and rate of change",h:"मात्रक व परिवर्तन दर",kind:"point",d:"m s⁻¹ (also km h⁻¹). Velocity is the rate of change of position. 1 km h⁻¹ = 5/18 m s⁻¹."},
+      {id:"p3e",n:"Velocity at an instant",h:"तात्क्षणिक वेग",kind:"point",d:"Speedometer reading is nearly its magnitude; wheel direction gives the direction."},
+      {id:"p3f",n:"Worked examples",h:"हल उदाहरण",kind:"section",kids:[
+        {id:"p3fa",n:"Swimmer: there and back",h:"तैराक",kind:"point",d:"50 m total in 50 s: average speed 1 m s⁻¹, average velocity 0."},
+        {id:"p3fb",n:"Two postmen meet",h:"दो डाकिए",kind:"point",d:"210 yojanas, 9 + 5 per day: 15 days (Ganitakaumudi). Aryabhatiya used speed = distance ÷ time."}]}]},
+    {id:"p4",n:"Average acceleration",s:"4 · Acceleration",h:"त्वरण",kind:"section",topic:"line",kids:[
+      {id:"p4a",n:"Definition: a = (v − u)/t",h:"परिभाषा",kind:"point",d:"Change in velocity ÷ time interval. SI unit m s⁻²."},
+      {id:"p4b",n:"Direction of acceleration",h:"त्वरण की दिशा",kind:"section",kids:[
+        {id:"p4ba",n:"Speeding up: same as velocity",h:"चाल बढ़ने पर",kind:"point",d:"Acceleration points along the velocity."},
+        {id:"p4bb",n:"Slowing down: opposite",h:"चाल घटने पर",kind:"point",d:"Acceleration is opposite to velocity; shown by a minus sign."},
+        {id:"p4bc",n:"Turning also accelerates",h:"दिशा बदलने पर",kind:"point",d:"Change in magnitude, direction or both is acceleration."}]},
+      {id:"p4c",n:"Constant acceleration",h:"एकसमान त्वरण",kind:"point",d:"Velocity changes by equal amounts in equal intervals."},
+      {id:"p4d",n:"Free fall: g = 9.8 m s⁻²",h:"मुक्त पतन",kind:"point",d:"Dropped object: 0, 9.8, 19.6, 29.4 m s⁻¹ at successive seconds."},
+      {id:"p4e",n:"Bus example",h:"बस का उदाहरण",kind:"point",d:"36 to 54 km h⁻¹ in 10 s: +0.5 m s⁻². Brakes, 15 m s⁻¹ to 0 in 5 s: −3 m s⁻²."}]},
+    {id:"p5",n:"Plotting graphs",s:"5 · Graphs",h:"आलेख बनाना",kind:"section",topic:"line",kids:[
+      {id:"p5a",n:"Axes and origin",h:"अक्ष व मूलबिंदु",kind:"point",d:"Time on X-axis, position or velocity on Y-axis; they meet at origin O."},
+      {id:"p5b",n:"Scale, plot, join",h:"पैमाना",kind:"point",d:"Choose a convenient scale, mark each (time, value) pair, then join the points."},
+      {id:"p5c",n:"A graph is not a route map",h:"मार्ग नहीं",kind:"point",d:"It shows how a quantity changes with time, not the path taken."}]},
+    {id:"p6",n:"Position–time graph",s:"6 · x–t graph",h:"स्थिति–समय आलेख",kind:"section",topic:"line",kids:[
+      {id:"p6a",n:"Shape tells the motion",h:"आकृति से गति",kind:"section",kids:[
+        {id:"p6aa",n:"Flat line: at rest",h:"विराम",kind:"point",d:"Parallel to time axis: position does not change."},
+        {id:"p6ab",n:"Sloping straight line",h:"एकसमान वेग",kind:"point",d:"Constant velocity."},
+        {id:"p6ac",n:"Curve: velocity changing",h:"त्वरित गति",kind:"point",d:"Accelerated motion."}]},
+      {id:"p6b",n:"Slope = velocity",h:"ढाल = वेग",kind:"point",d:"v = (s₂ − s₁)/(t₂ − t₁)."},
+      {id:"p6c",n:"Steeper line: faster",h:"अधिक ढाल",kind:"point",d:"Object B with the steeper line has the higher velocity."}]},
+    {id:"p7",n:"Velocity–time graph",s:"7 · v–t graph",h:"वेग–समय आलेख",kind:"section",topic:"line",kids:[
+      {id:"p7a",n:"Shape tells the motion",h:"आकृति से गति",kind:"section",kids:[
+        {id:"p7aa",n:"Flat line: a = 0",h:"शून्य त्वरण",kind:"point",d:"Constant velocity."},
+        {id:"p7ab",n:"Rising straight line",h:"धनात्मक त्वरण",kind:"point",d:"Velocity increases at constant acceleration."},
+        {id:"p7ac",n:"Falling straight line",h:"ऋणात्मक त्वरण",kind:"point",d:"Velocity decreases at constant acceleration."}]},
+      {id:"p7b",n:"Slope = acceleration",h:"ढाल = त्वरण",kind:"point",d:"5 to 10 m s⁻¹ from 10 s to 20 s: a = 0.5 m s⁻²."},
+      {id:"p7c",n:"Area under line = displacement",h:"क्षेत्रफल = विस्थापन",kind:"section",kids:[
+        {id:"p7ca",n:"Rectangle: constant velocity",h:"आयत",kind:"point",d:"20 m s⁻¹ × 6 s = 120 m."},
+        {id:"p7cb",n:"Trapezium: rectangle + triangle",h:"आयत + त्रिभुज",kind:"point",d:"From 5 to 10 m s⁻¹ in 10 s: 50 m + 25 m = 75 m."}]}]},
+    {id:"p8",n:"Kinematic equations",s:"8 · Equations",h:"गति के समीकरण",kind:"section",topic:"line",kids:[
+      {id:"p8a",n:"v = u + at",h:"पहला समीकरण",kind:"point",d:"From the definition of acceleration."},
+      {id:"p8b",n:"s = ut + ½at²",h:"दूसरा समीकरण",kind:"point",d:"Area under the v–t graph: rectangle ut plus triangle ½at²."},
+      {id:"p8c",n:"v² = u² + 2as",h:"तीसरा समीकरण",kind:"point",d:"Eliminate t using t = (v − u)/a."},
+      {id:"p8d",n:"Two more forms",h:"अन्य रूप",kind:"point",d:"s = ½(u + v)t and s = vt − ½at²."},
+      {id:"p8e",n:"Conditions of use",h:"प्रयोग की शर्तें",kind:"point",d:"Only for constant acceleration in a straight line; signs of u, v, a, s show direction."},
+      {id:"p8f",n:"Braking distance",h:"ब्रेक दूरी",kind:"section",kids:[
+        {id:"p8fa",n:"Double speed, four times distance",h:"चार गुनी दूरी",kind:"point",d:"a = −4 m s⁻²: from 15 m s⁻¹ stops in 28.1 m; from 30 m s⁻¹ in 112.5 m."},
+        {id:"p8fb",n:"What else matters",h:"अन्य कारक",kind:"point",d:"Road wet or dry, brakes, driver's reaction time. Keep a safe distance; V2V warnings help."}]}]},
+    {id:"p9",n:"Motion in a plane: circular",s:"9 · Circular",h:"वृत्तीय गति",kind:"section",topic:"circular",kids:[
+      {id:"p9a",n:"Motion in a plane",h:"तल में गति",kind:"point",d:"Two dimensions: overtaking, a kicked ball, a satellite."},
+      {id:"p9b",n:"One revolution",h:"एक चक्कर",kind:"point",d:"Distance 2πR, displacement 0. Average speed 2πR/T, average velocity 0."},
+      {id:"p9c",n:"Uniform circular motion",h:"एकसमान वृत्तीय गति",kind:"section",kids:[
+        {id:"p9ca",n:"Speed constant, velocity not",h:"चाल स्थिर, वेग नहीं",kind:"point",d:"Direction of velocity changes at every point, so the motion is accelerated."},
+        {id:"p9cb",n:"Direction: along the tangent",h:"स्पर्श रेखा",kind:"point",d:"A released marble moves straight along the tangent."},
+        {id:"p9cc",n:"An idealised model",h:"आदर्श मॉडल",kind:"point",d:"Useful for planets and turning vehicles."}]}]},
+    {id:"p10",n:"Exam traps — check yourself",s:"10 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
+      {id:"p10a",n:"Displacement is not distance",h:"विस्थापन ≠ दूरी",kind:"point",d:"Ball up and down again: displacement 0."},
+      {id:"p10b",n:"Fast need not accelerate",h:"तेज़ ≠ त्वरण",kind:"point",d:"Constant velocity on a highway: acceleration 0."},
+      {id:"p10c",n:"Flat line meaning differs",h:"सपाट रेखा",kind:"point",d:"On x–t it means rest; on v–t it means constant velocity."},
+      {id:"p10d",n:"Convert km h⁻¹ first",h:"मात्रक बदलें",kind:"point",d:"54 km h⁻¹ = 15 m s⁻¹; 72 km h⁻¹ = 20 m s⁻¹."},
+      {id:"p10e",n:"Negative acceleration sign",h:"ऋण चिह्न",kind:"point",d:"It gives direction opposite to the chosen positive, not a smaller value."}]}
+  ],
+  xlinks:[["p2a","p3a","gives speed"],["p2b","p3b","gives velocity"],["p3b","p4a","rate of change"],["p6b","p3b","slope"],["p7b","p4a","slope"],["p7cb","p8b","derivation"],["p4a","p8a","rearranged"],["p9cb","p4bc","direction change"],["p2cb","p10a","trap"],["p8c","p8fa","used in"]],
+  lesson:{"0":["p1"],"1":["p2"],"2":["p3"],"3":["p4"],"4":["p5"],"5":["p6","p7"],"6":["p8"],"7":["p9"]},
+  kc:{"0":["p2","p3","p4"],"1":["p6","p7"],"2":["p8"],"3":["p9"]},
+  images:{},
+  prac:{nodes:["p5"],items:[{act:"lab",n:13,label:"Practical 13 · motion graphs"}]}
+},ix10:{
+  num:6,title:"How Forces Affect Motion",short:"Forces",shortHi:"बल",pages:"pp. 94–115",
+  lessonClass:"force-lesson",sectionsClass:"force-section",lessonGlobal:"VA_FORCE_CONTENT",
+  book:[
+    {id:"q1",n:"The concept of force",s:"1 · Force",h:"बल की अवधारणा",kind:"section",topic:"forces",kids:[
+      {id:"q1a",n:"What a force can do",h:"बल के प्रभाव",kind:"point",d:"Start or stop an object, change its speed or direction, or change its shape."},
+      {id:"q1b",n:"Magnitude and direction",h:"परिमाण व दिशा",kind:"point",d:"Both matter; change either and the effect changes. SI unit newton (N)."},
+      {id:"q1c",n:"Measuring force",h:"बल का मापन",kind:"point",d:"Spring balance. A 100 g mass presses the palm with about 1 N."},
+      {id:"q1d",n:"Kinds you know",h:"बलों के उदाहरण",kind:"point",d:"Friction, magnetic, electrostatic, gravitational (weight), buoyant, normal force."}]},
+    {id:"q2",n:"Balanced and unbalanced forces",s:"2 · Net force",h:"संतुलित व असंतुलित बल",kind:"section",topic:"forces",kids:[
+      {id:"q2a",n:"Balanced forces",h:"संतुलित बल",kind:"point",d:"Equal and opposite on one object: net force 0, no change in motion (tug of war tie)."},
+      {id:"q2b",n:"Unbalanced forces",h:"असंतुलित बल",kind:"point",d:"Non-zero net force changes the motion."},
+      {id:"q2c",n:"Finding the net force",h:"परिणामी बल",kind:"section",kids:[
+        {id:"q2ca",n:"Same direction: add",h:"समान दिशा",kind:"point",d:"10 N + 6 N = 16 N."},
+        {id:"q2cb",n:"Opposite: subtract",h:"विपरीत दिशा",kind:"point",d:"10 N − 6 N = 4 N towards the larger force."}]},
+      {id:"q2d",n:"Only net force decides motion",h:"परिणामी बल ही निर्णायक",kind:"point",d:"Several forces may act; only their sum matters."}]},
+    {id:"q3",n:"Force of friction",s:"3 · Friction",h:"घर्षण बल",kind:"section",topic:"forces",kids:[
+      {id:"q3a",n:"Opposes motion",h:"गति का विरोध",kind:"point",d:"Acts between surfaces, opposite to the direction of motion."},
+      {id:"q3b",n:"Starting to move",h:"गति आरम्भ",kind:"point",d:"A box moves only when the push exceeds friction."},
+      {id:"q3c",n:"Depends on surfaces",h:"सतह पर निर्भर",kind:"point",d:"Rubber-band coins travel farther on smoother surfaces; a spring balance reads less."},
+      {id:"q3d",n:"Forces on a box",h:"डिब्बे पर बल",kind:"point",d:"Push and friction (horizontal); weight and normal force (vertical, balanced). Air friction is usually small."},
+      {id:"q3e",n:"Helpful friction",h:"उपयोगी घर्षण",kind:"section",kids:[
+        {id:"q3ea",n:"Walking",h:"चलना",kind:"point",d:"Push the ground back; friction pushes you forward."},
+        {id:"q3eb",n:"Soles and tyre treads",h:"खाँचे",kind:"point",d:"Grooves increase grip; wet floors and ice are slippery."}]},
+      {id:"q3f",n:"Galileo's thought experiment",h:"गैलीलियो",kind:"point",d:"Remove all friction and a moving body keeps moving. No force is needed to keep it going."}]},
+    {id:"q4",n:"Newton's first law",s:"4 · First law",h:"गति का प्रथम नियम",kind:"section",topic:"forces",kids:[
+      {id:"q4a",n:"Statement",h:"कथन",kind:"point",d:"Rest stays rest and motion stays at constant velocity unless a net force acts."},
+      {id:"q4b",n:"Inertia",h:"जड़त्व",kind:"point",d:"Tendency to resist a change in state of rest or uniform motion."},
+      {id:"q4c",n:"Net force zero",h:"शून्य परिणामी बल",kind:"section",kids:[
+        {id:"q4ca",n:"At rest: flat x–t graph",h:"विराम",kind:"point",d:"Position constant, velocity 0."},
+        {id:"q4cb",n:"Moving: straight x–t line",h:"एकसमान गति",kind:"point",d:"Velocity–time graph is a flat line; acceleration 0."}]},
+      {id:"q4d",n:"Box pushed against equal friction",h:"उदाहरण",kind:"point",d:"Forces balance, so it keeps moving at constant velocity."}]},
+    {id:"q5",n:"Newton's second law",s:"5 · Second law",h:"गति का द्वितीय नियम",kind:"section",topic:"trolley",kids:[
+      {id:"q5a",n:"Statement",h:"कथन",kind:"point",d:"Acceleration is along the net force, proportional to it and inversely proportional to mass."},
+      {id:"q5b",n:"F = ma",h:"सूत्र",kind:"section",kids:[
+        {id:"q5ba",n:"One newton",h:"एक न्यूटन",kind:"point",d:"Force giving 1 kg an acceleration of 1 m s⁻². 1 N = 1 kg m s⁻²."},
+        {id:"q5bb",n:"More force, more acceleration",h:"बल और त्वरण",kind:"point",d:"Cart and pulley: a ∝ F for fixed mass."},
+        {id:"q5bc",n:"More mass, less acceleration",h:"द्रव्यमान और त्वरण",kind:"point",d:"a ∝ 1/m for the same force."}]},
+      {id:"q5c",n:"Weight: F = mg",h:"भार",kind:"point",d:"g = 9.8 m s⁻² (about 10); it does not depend on the object's mass."},
+      {id:"q5d",n:"Momentum form",h:"संवेग",kind:"section",kids:[
+        {id:"q5da",n:"Momentum = mass × velocity",h:"संवेग",kind:"point",d:"Same direction as velocity."},
+        {id:"q5db",n:"Force = rate of change",h:"परिवर्तन की दर",kind:"point",d:"Net force is proportional to the rate of change of momentum. Enrichment."}]},
+      {id:"q5e",n:"Why measured values differ",h:"प्रायोगिक अंतर",kind:"point",d:"Wheel friction and measurement error reduce the acceleration."}]},
+    {id:"q6",n:"Second law in daily life",s:"6 · Applications",h:"द्वितीय नियम के उपयोग",kind:"section",topic:"trolley",kids:[
+      {id:"q6a",n:"More time, less force",h:"अधिक समय, कम बल",kind:"section",kids:[
+        {id:"q6aa",n:"Catching a cricket ball",h:"कैच",kind:"point",d:"Pull the hands back with the ball."},
+        {id:"q6ab",n:"Airbag and seat belt",h:"एयरबैग",kind:"point",d:"Stretch the stopping time, reducing injury."},
+        {id:"q6ac",n:"Packing and landing mats",h:"पैकिंग",kind:"point",d:"Bubble wrap, hay, sand bed protect the same way."}]},
+      {id:"q6b",n:"Less time, more force",h:"कम समय, अधिक बल",kind:"point",d:"A coconut stops suddenly on hard ground and cracks."},
+      {id:"q6c",n:"Worked problems",h:"हल प्रश्न",kind:"section",kids:[
+        {id:"q6ca",n:"Barbell of 30 kg",h:"भारोत्तोलक",kind:"point",d:"30 × 9.8 = 294 N upward to hold it."},
+        {id:"q6cb",n:"25 kg block, friction 50 N",h:"गुटका",kind:"point",d:"50 N push: stays. 55 N: net 5 N, a = 0.2 m s⁻², 0.4 m in 2 s."},
+        {id:"q6cc",n:"1500 kg car from v–t graph",h:"कार",kind:"point",d:"a = 2, 0, −2 m s⁻² gives F = 3000 N, 0, −3000 N."}]}]},
+    {id:"q7",n:"Newton's third law",s:"7 · Third law",h:"गति का तृतीय नियम",kind:"section",topic:"forces",kids:[
+      {id:"q7a",n:"Statement",h:"कथन",kind:"point",d:"If one object exerts a force on a second, the second exerts an equal and opposite force on the first, at the same time."},
+      {id:"q7b",n:"Features of the pair",h:"क्रिया-प्रतिक्रिया युग्म",kind:"section",kids:[
+        {id:"q7ba",n:"Act on two objects",h:"दो वस्तुओं पर",kind:"point",d:"So they never cancel each other."},
+        {id:"q7bb",n:"Equal force, unequal acceleration",h:"असमान त्वरण",kind:"point",d:"Masses differ, so accelerations differ."},
+        {id:"q7bc",n:"Contact and non-contact",h:"सम्पर्क व असम्पर्क",kind:"point",d:"Holds for magnets, charges and gravity too."}]},
+      {id:"q7c",n:"Proof with two spring balances",h:"सत्यापन",kind:"point",d:"Both show the same reading for any pull."},
+      {id:"q7d",n:"Examples",h:"उदाहरण",kind:"section",kids:[
+        {id:"q7da",n:"Rowing and climbing",h:"नाव व पेड़",kind:"point",d:"Paddle pushes water back, water pushes boat forward; feet push the trunk down."},
+        {id:"q7db",n:"Balloon and rocket",h:"गुब्बारा व रॉकेट",kind:"point",d:"Gas goes one way, body the other. Chandrayaan-3 Vikram braked by firing along its motion."},
+        {id:"q7dc",n:"Earth and fruit",h:"पृथ्वी व फल",kind:"point",d:"Same force; Earth's huge mass makes its acceleration unnoticeable."},
+        {id:"q7dd",n:"Gun recoil",h:"बंदूक का धक्का",kind:"point",d:"2 N on each: 0.1 kg bullet gets 20 m s⁻², 5 kg gun 0.4 m s⁻²."}]}]},
+    {id:"q8",n:"Forces on a system of objects",s:"8 · Systems",h:"वस्तुओं का निकाय",kind:"section",topic:"trolley",kids:[
+      {id:"q8a",n:"Internal and external forces",h:"आंतरिक व बाह्य बल",kind:"point",d:"Forces inside the system cancel; only external forces change its motion."},
+      {id:"q8b",n:"Tension in a string",h:"तनाव",kind:"point",d:"Pulls Box 1 back and Box 2 forward with equal magnitude."},
+      {id:"q8c",n:"a = F / (m₁ + m₂)",h:"निकाय का त्वरण",kind:"point",d:"Treat connected boxes as one object on a frictionless surface."}]},
+    {id:"q9",n:"Exam traps — check yourself",s:"9 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
+      {id:"q9a",n:"Motion does not need force",h:"गति हेतु बल नहीं",kind:"point",d:"Force is needed to change velocity, not to keep it."},
+      {id:"q9b",n:"Third-law pair ≠ balanced pair",h:"संतुलित नहीं",kind:"point",d:"Balanced: same object. Action–reaction: different objects."},
+      {id:"q9c",n:"Constant velocity on a rough floor",h:"घर्षण",kind:"point",d:"Friction equals the applied force; net force 0."},
+      {id:"q9d",n:"Colliding carts feel equal force",h:"बराबर बल",kind:"point",d:"Loaded and empty carts push each other equally."},
+      {id:"q9e",n:"Mass is not weight",h:"द्रव्यमान ≠ भार",kind:"point",d:"Mass in kg; weight mg in newton."}]}
+  ],
+  xlinks:[["q2b","q5a","quantified by"],["q3f","q4a","led to"],["q4d","q9c","same idea"],["q2a","q9b","compare"],["q7ba","q9b","common mistake"],["q5a","q6a","applied"],["q3ea","q7a","interaction"],["q7db","q5a","uses F = ma"],["q8a","q7a","why they cancel"],["q5c","q9e","compare"]],
+  lesson:{"0":["q1"],"1":["q1c"],"2":["q2"],"3":["q3"],"4":["q4"],"5":["q5"],"6":["q6"],"7":["q7"],"8":["q8"],"9":["q9"]},
+  kc:{"0":["q1","q2"],"1":["q3"],"2":["q4"],"3":["q5","q6"],"4":["q7"]},
+  images:{},
+  prac:{nodes:["q5"],items:[{act:"lab",n:12,label:"Practical 12 · verify F = ma"}]}
+},ix11:{
+  num:7,title:"Work, Energy, and Simple Machines",short:"Work · Energy",shortHi:"कार्य व ऊर्जा",pages:"pp. 116–139",
+  book:[
+    {id:"r1",n:"Work done by a constant force",s:"1 · Work",h:"अचर बल द्वारा कार्य",kind:"section",topic:"energy",kids:[
+      {id:"r1a",n:"W = F × s",h:"कार्य का सूत्र",kind:"point",d:"Force × displacement in the direction of the force. More force or more distance means more work."},
+      {id:"r1b",n:"Unit: joule",h:"जूल",kind:"point",d:"1 J = 1 N × 1 m = 1 kg m² s⁻². Work has sign but no direction."},
+      {id:"r1c",n:"Force–displacement graph",h:"बल–विस्थापन आलेख",kind:"point",d:"Work = area under the graph, even when force varies. 10 N × 1 m = 10 J."},
+      {id:"r1d",n:"When is work zero?",h:"शून्य कार्य",kind:"section",kids:[
+        {id:"r1da",n:"No force or no displacement",h:"विस्थापन शून्य",kind:"point",d:"Pushing a rigid wall: you tire, but do no work on it."},
+        {id:"r1db",n:"Force perpendicular to motion",h:"लम्बवत बल",kind:"point",d:"Carrying a box while walking level."}]},
+      {id:"r1e",n:"Positive and negative work",h:"धनात्मक व ऋणात्मक",kind:"section",kids:[
+        {id:"r1ea",n:"Positive: same direction",h:"धनात्मक",kind:"point",d:"Pushing a wheelchair; lifting a dumbbell."},
+        {id:"r1eb",n:"Negative: opposite direction",h:"ऋणात्मक",kind:"point",d:"Goalkeeper stopping a ball; lowering a dumbbell; friction."},
+        {id:"r1ec",n:"Goalkeeper: −30 J",h:"उदाहरण",kind:"point",d:"200 N × (−0.15 m)."}]}]},
+    {id:"r2",n:"Work–energy theorem",s:"2 · Theorem",h:"कार्य–ऊर्जा प्रमेय",kind:"section",topic:"energy",kids:[
+      {id:"r2a",n:"Energy",h:"ऊर्जा",kind:"point",d:"Capacity to do work; unit joule."},
+      {id:"r2b",n:"Statement",h:"कथन",kind:"point",d:"Work done on an object = change in its energy. Holds for systems and varying forces."},
+      {id:"r2c",n:"Sign of work and energy",h:"चिह्न",kind:"section",kids:[
+        {id:"r2ca",n:"Positive work: gains energy",h:"ऊर्जा बढ़ती है",kind:"point",d:"Thrown ball, raised flowerpot."},
+        {id:"r2cb",n:"Negative work: loses energy",h:"ऊर्जा घटती है",kind:"point",d:"Striker slows while the coin speeds up (carrom)."}]},
+      {id:"r2d",n:"Forms of energy",h:"ऊर्जा के रूप",kind:"section",kids:[
+        {id:"r2da",n:"Mechanical, thermal, light",h:"यांत्रिक, ऊष्मीय, प्रकाश",kind:"point",d:"Motion or position; warmth; seeing."},
+        {id:"r2db",n:"Electrical, sound",h:"विद्युत, ध्वनि",kind:"point",d:"Charges; vibrations."},
+        {id:"r2dc",n:"Chemical, nuclear",h:"रासायनिक, नाभिकीय",kind:"point",d:"Food and fuel; atomic nuclei."},
+        {id:"r2dd",n:"Conversions",h:"रूपान्तरण",kind:"point",d:"Bulb: electrical to light; bell: mechanical to sound; muscles: chemical to mechanical."}]}]},
+    {id:"r3",n:"Kinetic energy",s:"3 · Kinetic",h:"गतिज ऊर्जा",kind:"section",topic:"energy",kids:[
+      {id:"r3a",n:"Energy of motion",h:"गति की ऊर्जा",kind:"point",d:"Every moving object has it; an object at rest has none."},
+      {id:"r3b",n:"K = ½mv²",h:"सूत्र",kind:"section",kids:[
+        {id:"r3ba",n:"Derivation",h:"व्युत्पत्ति",kind:"point",d:"W = ma × s with v² = u² + 2as gives W = ½m(v² − u²)."},
+        {id:"r3bb",n:"Speed doubles, K four times",h:"चार गुनी",kind:"point",d:"K depends on v²."}]},
+      {id:"r3c",n:"Worked examples",h:"हल उदाहरण",kind:"section",kids:[
+        {id:"r3ca",n:"Cricket ball: 184.9 J",h:"गेंद",kind:"point",d:"0.2 kg at 43 m s⁻¹."},
+        {id:"r3cb",n:"Jet stopped by a wire",h:"विमान",kind:"point",d:"15000 kg, 367500 N over 100 m: speed was 70 m s⁻¹."}]}]},
+    {id:"r4",n:"Potential energy",s:"4 · Potential",h:"स्थितिज ऊर्जा",kind:"section",topic:"energy",kids:[
+      {id:"r4a",n:"Stored by shape or position",h:"विकृति या स्थिति से",kind:"section",kids:[
+        {id:"r4aa",n:"Deformation",h:"विकृति",kind:"point",d:"Stretched gulel, bent bow, compressed spring."},
+        {id:"r4ab",n:"Position in a system",h:"निकाय में स्थिति",kind:"point",d:"Separated magnets or charges; Earth and ball."}]},
+      {id:"r4b",n:"U = mgh",h:"गुरुत्वीय स्थितिज ऊर्जा",kind:"section",kids:[
+        {id:"r4ba",n:"From work done in lifting",h:"व्युत्पत्ति",kind:"point",d:"W = mg × h. Ground is taken as zero."},
+        {id:"r4bb",n:"Higher means more",h:"ऊँचाई",kind:"point",d:"A ball dropped higher makes a deeper pit in sand."},
+        {id:"r4bc",n:"Path does not matter",h:"पथ पर निर्भर नहीं",kind:"point",d:"Lift or stairs to the same height: same gain."},
+        {id:"r4bd",n:"Valid near Earth only",h:"सीमा",kind:"point",d:"g decreases far from the surface."},
+        {id:"r4be",n:"Ball at 10 m: 20 J",h:"उदाहरण",kind:"point",d:"0.2 kg × 10 × 10."}]}]},
+    {id:"r5",n:"Conservation of mechanical energy",s:"5 · Conservation",h:"यांत्रिक ऊर्जा संरक्षण",kind:"section",topic:"energy",kids:[
+      {id:"r5a",n:"Mechanical energy = K + U",h:"कुल यांत्रिक ऊर्जा",kind:"point",d:"Sum of kinetic and potential energy."},
+      {id:"r5b",n:"Free fall",h:"मुक्त पतन",kind:"section",kids:[
+        {id:"r5ba",n:"At the top: all potential",h:"शीर्ष पर",kind:"point",d:"U = mgh, K = 0."},
+        {id:"r5bb",n:"Midway: shared",h:"बीच में",kind:"point",d:"U falls by ½mg²t², K rises by the same."},
+        {id:"r5bc",n:"At the bottom: all kinetic",h:"तल पर",kind:"point",d:"K = mgh."}]},
+      {id:"r5c",n:"Pendulum",h:"लोलक",kind:"point",d:"Height to speed to height again; friction and air finally stop it."},
+      {id:"r5d",n:"Applications",h:"उपयोग",kind:"section",kids:[
+        {id:"r5da",n:"Slide: v = √(2gh)",h:"फिसलपट्टी",kind:"point",d:"Independent of mass and shape (no friction)."},
+        {id:"r5db",n:"Escape ramp: 20 m",h:"बचाव ढाल",kind:"point",d:"10000 kg truck at 20 m s⁻¹, sand force 50000 N, 30° ramp."},
+        {id:"r5dc",n:"Watermill and dams",h:"घराट व बाँध",kind:"point",d:"Potential to kinetic to useful work."}]}]},
+    {id:"r6",n:"Power",s:"6 · Power",h:"शक्ति",kind:"section",topic:"energy",kids:[
+      {id:"r6a",n:"Rate of doing work",h:"कार्य की दर",kind:"point",d:"P = W/t. Same work in less time needs more power."},
+      {id:"r6b",n:"Unit: watt",h:"वाट",kind:"point",d:"1 W = 1 J s⁻¹; 1 horsepower = 746 W."},
+      {id:"r6c",n:"Worked examples",h:"हल उदाहरण",kind:"section",kids:[
+        {id:"r6ca",n:"Weightlifter: 300 W",h:"भारोत्तोलक",kind:"point",d:"75 kg raised 2 m in 5 s = 1500 J ÷ 5 s."},
+        {id:"r6cb",n:"Car engine: 20000 W",h:"कार",kind:"point",d:"1000 kg to 20 m s⁻¹ in 10 s = 200000 J ÷ 10 s."}]}]},
+    {id:"r7",n:"Simple machines",s:"7 · Machines",h:"सरल मशीनें",kind:"section",topic:"machines",kids:[
+      {id:"r7a",n:"What a machine does",h:"मशीन का कार्य",kind:"point",d:"Changes the size or direction of force; never reduces total work."},
+      {id:"r7b",n:"Effort, load, advantage",h:"आयास, भार, यांत्रिक लाभ",kind:"point",d:"Mechanical advantage = load ÷ effort."},
+      {id:"r7c",n:"Pulley",h:"घिरनी",kind:"section",kids:[
+        {id:"r7ca",n:"Fixed pulley: MA = 1",h:"स्थिर घिरनी",kind:"point",d:"Changes direction only; pulling down is easier."},
+        {id:"r7cb",n:"Movable and block systems",h:"चल घिरनी",kind:"point",d:"MA more than 1; lifts and cranes."}]},
+      {id:"r7d",n:"Inclined plane",h:"आनत तल",kind:"section",kids:[
+        {id:"r7da",n:"MA = L / h",h:"यांत्रिक लाभ",kind:"point",d:"F′ × L = mgh, ignoring friction."},
+        {id:"r7db",n:"Gentler slope, less effort",h:"कम ढाल",kind:"point",d:"But over a longer distance: winding hill roads, ladders."},
+        {id:"r7dc",n:"Ramp: MA = 1.67",h:"उदाहरण",kind:"point",d:"h 30 cm, base 40 cm, so L = 50 cm."}]},
+      {id:"r7e",n:"Lever",h:"उत्तोलक",kind:"section",kids:[
+        {id:"r7ea",n:"Fulcrum, load, effort",h:"आलम्ब",kind:"point",d:"A rigid bar turning about the fulcrum; each force has its arm."},
+        {id:"r7eb",n:"Principle",h:"सिद्धांत",kind:"point",d:"Effort × effort arm = load × load arm; MA = effort arm ÷ load arm."},
+        {id:"r7ec",n:"Class I: fulcrum in middle",h:"प्रथम श्रेणी",kind:"point",d:"Scissors, seesaw, crowbar, pliers, balance."},
+        {id:"r7ed",n:"Class II: load in middle",h:"द्वितीय श्रेणी",kind:"point",d:"Wheelbarrow, bottle opener, lemon squeezer."},
+        {id:"r7ee",n:"Class III: effort in middle",h:"तृतीय श्रेणी",kind:"point",d:"Tongs, tweezers, broom, oar, hammer."},
+        {id:"r7ef",n:"Seesaw: 15 kg and 30 kg",h:"उदाहरण",kind:"point",d:"15 kg at 2 m balances 30 kg at 1 m."}]},
+      {id:"r7f",n:"No perpetual machine",h:"सतत मशीन असम्भव",kind:"point",d:"Friction takes energy away; machines cannot create it."}]},
+    {id:"r8",n:"Exam traps — check yourself",s:"8 · Exam traps",h:"परीक्षा में सावधानी",kind:"section",kids:[
+      {id:"r8a",n:"Holding still is zero work",h:"कार्य शून्य",kind:"point",d:"A weightlifter holding a barbell does no work on it."},
+      {id:"r8b",n:"At the highest point",h:"उच्चतम बिंदु पर",kind:"point",d:"K = 0 and U maximum, but gravity and g are not zero."},
+      {id:"r8c",n:"MA > 1 saves force, not work",h:"बल बचता है, कार्य नहीं",kind:"point",d:"Smaller effort moves a larger distance."},
+      {id:"r8d",n:"Work and power differ",h:"कार्य ≠ शक्ति",kind:"point",d:"Running or walking upstairs: same work, different power."},
+      {id:"r8e",n:"Use the sign of work",h:"चिह्न",kind:"point",d:"Gravity: negative going up, positive coming down."}]}
+  ],
+  xlinks:[["r1a","r2b","transfers energy"],["r2b","r3ba","derives"],["r2b","r4ba","derives"],["r3a","r5a","part of"],["r4b","r5a","part of"],["r6a","r8d","compare"],["r7a","r8c","common mistake"],["r1db","r8a","holding still"],["r7a","r2b","work conserved"],["r7f","r5c","friction"],["r1ec","r2cb","loses energy"]],
+  lesson:{},
+  kc:{"0":["r1"],"1":["r2"],"2":["r3","r4"],"3":["r5"],"4":["r6"],"5":["r7"]},
+  images:{},
+  prac:{nodes:["r7"],items:[{act:"lab",n:9,label:"Practical 9"},{act:"lab",n:11,label:"Practical 11 · simple machines"}]}
 }}};
 const W=w=>typeof window!=="undefined"?window:globalThis;
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
