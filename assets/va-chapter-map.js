@@ -128,90 +128,100 @@ ix2:{
   num:3,title:"Tissues in Action",pages:"pp. 28–47",lessonGlobal:"VA_TISSUE_CONTENT",
   lessonClass:"tissue-lesson",sectionsClass:"tissue-section",
   book:[
-    {id:"b0",n:"Chapter opener · Tissues in Action (p.28)",kind:"box",kids:[
-      {id:"b0a",n:"Hierarchy: cells → tissues → organs → organ systems → organism",kind:"point"},
-      {id:"b0b",n:"Tissue = group of similar cells working together · division of labour",kind:"point"},
-      {id:"b0c",n:"Think It Over · 3 questions on cells, tissues and organisation",kind:"box"}]},
-    {id:"b1",n:"3.1 Why are Plant and Animal Tissues Different? (p.29)",kind:"section",kids:[
-      {id:"b1a",n:"Cell wall rigidity vs flexible animal cells & locomotion",kind:"point"},
-      {id:"b1b",n:"Nutrition: photosynthesis vs digestion",kind:"point"},
-      {id:"b1c",n:"Distinct transport tissues & different growth patterns",kind:"point"}]},
-    {id:"b2",n:"3.2 Tissues for Growth in Plants (pp.29–33)",kind:"section",kids:[
-      {id:"b2i",n:"3 growth modes: length · girth · regrowth → meristematic tissue",kind:"point"},
-      {id:"b21",n:"3.2.1 Apical meristem — How do plants grow in length?",kind:"section",topic:"meristem",kids:[
-        {id:"b21a",n:"Activity 3.1 onion-jar experiment · Table 3.1 · Fig 3.1–3.2",kind:"activity"},
-        {id:"b21b",n:"Meet a Scientist: B. G. L. Swamy (Hasuru Honnu, KSA 1978)",kind:"box"},
-        {id:"b21c",n:"Root & shoot tips contain dividing cells (mitosis recall) · Fig 3.3",kind:"point"}]},
-      {id:"b22",n:"3.2.2 Lateral meristem — How do plants grow in girth?",kind:"section",topic:"plant-support",kids:[
-        {id:"b22a",n:"Annual growth rings: age & climate of a tree · Fig 3.4",kind:"figure"},
-        {id:"b22b",n:"Ring of dividing cells → increase in stem diameter",kind:"point"}]},
-      {id:"b23",n:"3.2.3 Intercalary meristem — growth after being cut",kind:"section",topic:"growth",kids:[
-        {id:"b23a",n:"Node & internode; new branches at nodes · Fig 3.5",kind:"figure"},
-        {id:"b23b",n:"Hedge regrowth & lawn mowing · Fig 3.6",kind:"figure"},
-        {id:"b23c",n:"Meristem cells: small, thin walls, big nucleus, dense cytoplasm, no vacuoles",kind:"point"},
-        {id:"b23d",n:"Differentiation: meristematic → permanent tissues",kind:"point"}]},
-      {id:"b24",n:"3.2.4 Permanent tissues (simple & complex)",kind:"section",topic:"plant-support",kids:[
-        {id:"b24a",n:"T.S. sunflower stem observation · simple vs complex · Fig 3.7",kind:"figure"},
-        {id:"b24b",n:"(i) Protective — Epidermis: cuticle, root hair, stomata, transpiration pull",kind:"point"},
-        {id:"b24c",n:"(ii) Supporting — Parenchyma · Collenchyma · Sclerenchyma · Fig 3.8a–c",kind:"figure"},
-        {id:"b24d",n:"(iii) Conducting — Xylem & Phloem: tracheids, vessels, sieve tubes, companion cells · Fig 3.9",kind:"figure",topic:"xylem"},
-        {id:"b24e",n:"Tissue systems: dermal · ground · vascular · Fig 3.10",kind:"figure"},
-        {id:"b24f",n:"Pause and Ponder Q1–Q4 (husk, cuticle, dead xylem, stomata)",kind:"box"}]}]},
-    {id:"b3",n:"3.3 Animal Tissues (pp.34–38)",kind:"section",kids:[
-      {id:"b3i",n:"Starter actions: blink · clench fist · deep breath · warm/cold touch",kind:"point"},
-      {id:"b31",n:"3.3.1 Epithelial tissues — structure and functions",kind:"section",topic:"epithelial",kids:[
-        {id:"b31a",n:"Table 3.2 five functions + Fig 3.11a–e (exchange, protection, secretion, sensory, absorption)",kind:"table"},
-        {id:"b31b",n:"Meet the Scientists: Sipra Guha Mukherjee & S. C. Maheshwari (anther culture)",kind:"box"},
-        {id:"b31c",n:"Ready to Go Beyond: cork cambium → bark",kind:"box"}]},
-      {id:"b32",n:"3.3.2 Connective tissues — how parts are connected",kind:"section",topic:"connective",kids:[
-        {id:"b32a",n:"Matrix: blood fluid vs bone rigid · Fig 3.12a",kind:"figure"},
-        {id:"b32b",n:"Activity 3.2 · Table 3.3: cut→clot, infection→pus, exercise→breathing",kind:"activity"},
-        {id:"b32c",n:"Activity 3.3 · Table 3.4: bone, cartilage, tendon, ligament · Fig 3.12b–c",kind:"activity"},
-        {id:"b32d",n:"RBC haemoglobin · platelets clot · WBC pus facts",kind:"point"}]},
-      {id:"b33",n:"3.3.3 Muscular tissues — controlling movement",kind:"section",topic:"muscle-nerve",kids:[
-        {id:"b33a",n:"Skeletal muscle: voluntary, cylindrical, multinucleate, striated · Fig 3.13",kind:"figure"},
-        {id:"b33b",n:"Smooth muscle: involuntary, spindle-shaped, single nucleus",kind:"point"},
-        {id:"b33c",n:"Cardiac muscle: branched, faint striations, tireless heart",kind:"point"}]},
-      {id:"b34",n:"3.3.4 Nervous tissues — sense, communicate, respond",kind:"section",topic:"muscle-nerve",kids:[
-        {id:"b34a",n:"Brain as control centre; muscles follow nervous instructions",kind:"point"},
-        {id:"b34b",n:"Neuron: cell body · dendrites · axon · axon terminals · Fig 3.14",kind:"figure"}]}]},
-    {id:"b4",n:"3.4 The Musculoskeletal System (pp.38–39)",kind:"section",topic:"joint",kids:[
-      {id:"b4a",n:"Bones · muscles · joints · cartilage · tendons · ligaments · Fig 3.15",kind:"figure"},
-      {id:"b4b",n:"Skeleton ≈12–15% of body weight · Activity 3.4 estimate",kind:"activity"},
-      {id:"b4c",n:"3.4.1 In action: Activity 3.5 · Table 3.5 body-part movements",kind:"activity"},
-      {id:"b4d",n:"A joint is a junction between two or more bones",kind:"point"}]},
-    {id:"b5",n:"3.5 Types of Joints (p.40)",kind:"section",topic:"joint",kids:[
-      {id:"b5a",n:"3.5.1 Ball and socket — shoulder, shoulder girdle, all directions",kind:"section"},
-      {id:"b5b",n:"3.5.2 Hinge — elbow, knee & kneecap, one plane",kind:"section"},
-      {id:"b5c",n:"3.5.3 Pivot — skull on backbone, doorknob turn",kind:"section"},
-      {id:"b5d",n:"3.5.4 Fixed — skull bones · Fig 3.16 types of joints",kind:"figure"},
-      {id:"b5e",n:"Pause and Ponder Q5 · classical & folk dance poses · Fig 3.17",kind:"box"},
-      {id:"b5f",n:"Ready to Go Beyond: bone-marrow stem cells (Leukemia/Thalassemia transplant)",kind:"box"}]},
-    {id:"b6",n:"3.6 Skeletal System (p.41)",kind:"section",topic:"joint",kids:[
-      {id:"b6a",n:"Skull · vertebral column (vertebrae + cartilage disc) · rib cage",kind:"point"},
-      {id:"b6b",n:"12 pairs of ribs, sternum; rib cage moves for breathing",kind:"point"},
-      {id:"b6c",n:"Bridging Science and Society: Yoga & posture, 21 June · Fig 3.18 Surya Namaskar",kind:"box"}]},
-    {id:"b7",n:"Think as a Scientist · Totipotency (p.42)",kind:"box",topic:"organisation",kids:[
-      {id:"b7a",n:"F. C. Steward, 1958: carrot phloem cells regenerate plants · Fig 3.19",kind:"figure"},
-      {id:"b7b",n:"Dedifferentiation → undifferentiated mass → redifferentiation",kind:"point"},
-      {id:"b7c",n:"Table 3.6 light/air/media results (liquid +20%) + questions (a)–(d)",kind:"table"}]},
-    {id:"b8",n:"Bridging Science and Society · crown gall (p.43)",kind:"box",kids:[
-      {id:"b8a",n:"Agrobacterium tumefaciens → genetic engineering tool · Fig 3.20",kind:"figure"}]},
-    {id:"b9",n:"At a Glance · 14 chapter takeaways (p.43)",kind:"box",topic:"tissues"},
-    {id:"b10",n:"Revise, Reflect, Refine · Q1–Q15 (pp.44–46)",kind:"section",kids:[
-      {id:"b10a",n:"Q1–Q3 MCQs: meristem property · phloem transport · thin epithelium",kind:"exercise"},
-      {id:"b10b",n:"Q4–Q6: jump comparison (Fig 3.21) · hinge joint · assertion–reason A–D",kind:"exercise"},
-      {id:"b10c",n:"Q7 teak graph (Table 3.7) · Q8 elephant debarking (Fig 3.22)",kind:"exercise"},
-      {id:"b10d",n:"Q9 mango-sapling flexibility · Q10 sugarcane cuttings (Fig 3.23)",kind:"exercise"},
-      {id:"b10e",n:"Q11–Q15: simple vs complex · coconut husk · meristem claim · vacuole · functions",kind:"exercise"}]},
-    {id:"b11",n:"The Journey Beyond · 6 investigations (p.47)",kind:"box",kids:[
-      {id:"b11a",n:"Doctor visit: ligament rupture, cartilage, bone fracture",kind:"point"},
-      {id:"b11b",n:"Ankle tendon activity: point toes up & down · Fig 3.24",kind:"figure"},
-      {id:"b11c",n:"Yoga & kabaddi for bone and muscle health",kind:"point"},
-      {id:"b11d",n:"Gardening: pruning, grafting, irrigation, crop rotation",kind:"point"},
-      {id:"b11e",n:"Nature-walk leaf adaptations research project",kind:"point"},
-      {id:"b11f",n:"Tribal dance forms: joint movements performance · Fig 3.25",kind:"figure"}]},
-    {id:"b12",n:"The Quest Continues… (p.47)",kind:"box",topic:"organisation"}
+    {id:"b0",n:"Chapter opener · Tissues in Action (p.28)",s:"Chapter opener",h:"अध्याय परिचय",kind:"box",kids:[
+      {id:"b0a",n:"Cell → tissue → organ → system → organism",h:"संगठन के स्तर",kind:"point",d:"Similar cells form a tissue, tissues form organs, organs form organ systems, systems form an organism. In amoeba one cell does everything."},
+      {id:"b0b",n:"Tissue · division of labour",h:"ऊतक · श्रम विभाजन",kind:"point",d:"A tissue is a group of similar cells working together for a specific function. Sharing the work makes the body more efficient."},
+      {id:"b0c",n:"Think It Over · 3 questions",h:"सोचिए",kind:"box",d:"Why study cells and tissues? How and why do plant and animal tissues differ? How does division of labour relate to structure and function?"}]},
+    {id:"b1",n:"3.1 Why are Plant and Animal Tissues Different? (p.29)",s:"3.1 Plant vs animal",h:"पादप व जंतु ऊतक",kind:"section",kids:[
+      {id:"b1a",n:"Cell wall support vs flexible movement",h:"सहारा बनाम गति",kind:"point",d:"Plants are fixed and need rigid cell walls. Animals mostly move; cells without walls can change shape."},
+      {id:"b1b",n:"Nutrition: photosynthesis vs digestion",h:"पोषण",kind:"point",d:"Plants have tissues for using solar energy; animals have tissues for digesting food."},
+      {id:"b1c",n:"Different transport and growth",h:"परिवहन व वृद्धि",kind:"point",d:"Transport tissues differ, and so do the tissues responsible for growth."},
+      {id:"b21b",n:"Scientist: B. G. L. Swamy",h:"बी. जी. एल. स्वामी",kind:"box",d:"Indian botanist (plant morphology and anatomy). His Kannada book Hasuru Honnu won the Kendra Sahitya Akademi Award in 1978."}]},
+    {id:"b2",n:"3.2 Tissues for Growth in Plants (pp.29–33)",s:"3.2 Plant tissues",h:"पादप ऊतक",kind:"section",kids:[
+      {id:"b2i",n:"Meristem: length · girth · regrowth",h:"विभज्योतक",kind:"point",d:"Actively dividing cells form meristematic tissue."},
+      {id:"b21",n:"3.2.1 Apical meristem — length",h:"शीर्षस्थ विभज्योतक",kind:"section",topic:"meristem",kids:[
+        {id:"b21a",n:"Activity 3.1 · Table 3.1 · Fig 3.1–3.2",h:"प्याज जड़ प्रयोग",kind:"activity",d:"Onions in two jars; cut jar B's root tips by 1 cm on day 3. A keeps growing, B stops: roots grow from their tips."},
+        {id:"b21c",n:"Root and shoot tips · Fig 3.3",h:"जड़ व तना शीर्ष",kind:"figure",d:"Dividing cells at the tips increase the length of roots and shoots."}]},
+      {id:"b22",n:"3.2.2 Lateral meristem — girth",h:"पार्श्व विभज्योतक",kind:"section",topic:"plant-support",kids:[
+        {id:"b22a",n:"Annual growth rings · Fig 3.4",h:"वार्षिक वलय",kind:"figure",d:"Counting rings estimates a tree's age; wide and narrow rings show good and poor years."},
+        {id:"b22b",n:"Ring of dividing cells widens the stem",h:"मोटाई में वृद्धि",kind:"point",d:"New cells form both inside and outside the ring."}]},
+      {id:"b23",n:"3.2.3 Intercalary — regrowth",h:"अंतर्वेशी विभज्योतक",kind:"section",topic:"growth",kids:[
+        {id:"b23a",n:"Node, internode, new branches · Fig 3.5",h:"पर्वसंधि व पर्व",kind:"figure",d:"Found at the base of an internode or just above a node. A node is where leaves or branches arise."},
+        {id:"b23b",n:"Hedge and lawn regrowth · Fig 3.6",h:"घास का पुनः उगना",kind:"figure",d:"Grass grows back after mowing or grazing."},
+        {id:"b23c",n:"Meristem cells: features",h:"कोशिका के लक्षण",kind:"point",d:"Small, thin walls, large nucleus, dense cytoplasm, usually no vacuoles, tightly packed: ready for rapid division."},
+        {id:"b23d",n:"Differentiation → permanent tissue",h:"विभेदन",kind:"point",d:"Cells that stop dividing specialise for support, transport or storage."}]},
+      {id:"b24",n:"3.2.4 Permanent tissues",h:"स्थायी ऊतक",kind:"section",topic:"plant-support",kids:[
+        {id:"b24a",n:"Sunflower stem T.S. · Fig 3.7",h:"सूरजमुखी तना",kind:"figure",d:"Simple tissues have one cell type; complex tissues have more than one."},
+        {id:"b24b",n:"Protective: epidermis",h:"रक्षी ऊतक · बाह्यत्वचा",kind:"point",d:"Single flat layer with waxy cuticle. Root hairs absorb water; stomata exchange gases and transpire, creating the pull in xylem."},
+        {id:"b24c",n:"Supporting: 3 simple tissues · Fig 3.8",h:"सहायक ऊतक",kind:"figure",d:"Parenchyma: living, thin walls, spaces; stores food, photosynthesises, helps aquatic plants float. Collenchyma: living, pectin-thickened corners; flexible. Sclerenchyma: lignified, mostly dead; hard (coconut husk, walnut shell)."},
+        {id:"b24d",n:"Conducting: xylem & phloem · Fig 3.9",h:"संवहन ऊतक",kind:"figure",topic:"xylem",d:"Xylem (water, minerals): tracheids, vessels, parenchyma (only living part), fibres. Phloem (food): sieve tubes, companion cells, parenchyma, fibres."},
+        {id:"b24e",n:"Tissue systems · Fig 3.10",h:"ऊतक तंत्र",kind:"figure",d:"Dermal (outer cover), ground (main body: parenchyma, collenchyma, sclerenchyma), vascular (xylem and phloem)."},
+        {id:"b31b",n:"Scientists: Guha Mukherjee & Maheshwari",h:"परागकोश संवर्धन",kind:"box",d:"Sipra Guha Mukherjee and S. C. Maheshwari grew a complete plant by anther culture: a breakthrough for crop improvement."},
+        {id:"b31c",n:"Cork cambium → bark",h:"कॉर्क कैम्बियम · छाल",kind:"box",d:"Older stems form cork: dead, compact cells impermeable to water and gases."},
+        {id:"b24f",n:"Pause and Ponder 1–4",h:"रुकिए, सोचिए",kind:"box",d:"Coconut husk vs coriander stalk; thick cuticle in desert vs water plants; how dead xylem lifts water; no stomata."}]}]},
+    {id:"b3",n:"3.3 Animal Tissues (pp.34–38)",s:"3.3 Animal tissues",h:"जंतु ऊतक",kind:"section",kids:[
+      {id:"b3i",n:"Try it: blink · fist · breath · touch",h:"करके देखें",kind:"point",d:"Which tissue moves, senses, exchanges oxygen and holds the body together?"},
+      {id:"b31",n:"3.3.1 Epithelial tissue",h:"उपकला ऊतक",kind:"section",topic:"epithelial",kids:[
+        {id:"b31d",n:"Closely packed cover and lining",h:"आवरण व अस्तर",kind:"point",d:"Covers the body and lines mouth, lungs, blood vessels and intestine; keeps germs out and reduces water loss."},
+        {id:"b31a",n:"Table 3.2 · 5 functions · Fig 3.11",h:"पाँच कार्य",kind:"table",d:"Exchange: one thin flat layer (lungs, blood vessels). Protection: many layers (skin). Secretion: glands. Sensory: receptor cells with cilia. Absorption: tall cells (small intestine)."}]},
+      {id:"b32",n:"3.3.2 Connective tissue",h:"संयोजी ऊतक",kind:"section",topic:"connective",kids:[
+        {id:"b32a",n:"Matrix: blood vs bone · Fig 3.12",h:"आधात्री",kind:"figure",d:"Blood: fluid matrix (plasma 55%, formed elements 45%). Bone: rigid matrix with calcium and phosphorus compounds."},
+        {id:"b32b",n:"Activity 3.2 · Table 3.3 · blood",h:"रक्त",kind:"activity",d:"A cut clots; infection swells; exercise speeds breathing and reddens the face."},
+        {id:"b32d",n:"RBC · platelets · WBC",h:"रक्त कोशिकाएँ",kind:"point",d:"RBC: haemoglobin, live about 4 months. Platelets: clotting. WBC: fight infection, form pus."},
+        {id:"b32c",n:"Activity 3.3 · Table 3.4",h:"हड्डी, उपास्थि, कंडरा, स्नायु",kind:"activity",d:"Bone supports. Cartilage is flexible, cushions. Tendon joins muscle to bone. Ligament joins bone to bone."}]},
+      {id:"b33",n:"3.3.3 Muscular tissue · Fig 3.13",h:"पेशी ऊतक",kind:"section",topic:"muscle-nerve",kids:[
+        {id:"b33a",n:"Skeletal: voluntary, striated",h:"कंकाल पेशी",kind:"point",d:"Long, cylindrical, unbranched, many nuclei, light and dark bands."},
+        {id:"b33b",n:"Smooth: involuntary, spindle-shaped",h:"चिकनी पेशी",kind:"point",d:"One nucleus, no striations; stomach and intestine; slow continuous movement."},
+        {id:"b33c",n:"Cardiac: branched, never tires",h:"हृदय पेशी",kind:"point",d:"Only in the heart; cylindrical, one nucleus, faint striations, rhythmic."}]},
+      {id:"b34",n:"3.3.4 Nervous tissue",h:"तंत्रिका ऊतक",kind:"section",topic:"muscle-nerve",kids:[
+        {id:"b34a",n:"Brain controls; muscles obey",h:"नियंत्रण व समन्वय",kind:"point",d:"Muscles cannot act alone. During exercise the brain signals the heart to beat faster."},
+        {id:"b34b",n:"Neuron · Fig 3.14",h:"तंत्रिका कोशिका",kind:"figure",d:"Dendrites receive → cell body (nucleus) → axon carries → axon terminals pass the message on."}]}]},
+    {id:"b4",n:"3.4 The Musculoskeletal System (pp.38–39)",s:"3.4 Movement",h:"पेशी-कंकाल तंत्र",kind:"section",topic:"joint",kids:[
+      {id:"b4a",n:"Parts and movement · Fig 3.15",h:"भाग व गति",kind:"figure",d:"Bones, muscles, joints, cartilage, tendons, ligaments. A contracting muscle pulls the bone through its tendon."},
+      {id:"b4b",n:"Activity 3.4 · bone and muscle mass",h:"अस्थि व पेशी भार",kind:"activity",d:"Skeleton is about 12–15% of body weight. Estimate your bone and muscle mass. Sharing body weight in class is optional."},
+      {id:"b4c",n:"3.4.1 In action · Activity 3.5 · Table 3.5",h:"गतियाँ",kind:"activity",d:"Compare rotation, partial rotation and bending at elbow, shoulder, knee, neck, fingers, toes and wrist."},
+      {id:"b4d",n:"Joint = junction of bones",h:"संधि",kind:"point",d:"Joints allow movement but cannot move bones on their own; muscles do."}]},
+    {id:"b5",n:"3.5 Types of Joints (p.40)",s:"3.5 Joints",h:"संधियों के प्रकार",kind:"section",topic:"joint",kids:[
+      {id:"b5a",n:"3.5.1 Ball and socket — shoulder",h:"कंदुक-खल्लिका संधि",kind:"section",d:"Rounded upper-arm bone in a shallow hollow: forward, back, sideways and circular. With the collarbone it forms the shoulder girdle."},
+      {id:"b5b",n:"3.5.2 Hinge — elbow, knee",h:"कब्ज़ा संधि",kind:"section",d:"Bends one way like a door; the kneecap protects the knee."},
+      {id:"b5c",n:"3.5.3 Pivot — neck",h:"धुराग्र संधि",kind:"section",d:"Skull on backbone: the head turns side to side."},
+      {id:"b5d",n:"3.5.4 Fixed — skull · Fig 3.16",h:"अचल संधि",kind:"section",d:"Skull bones cannot move, protecting the brain."},
+      {id:"b5e",n:"Pause and Ponder 5 · dances · Fig 3.17",h:"नृत्य मुद्राएँ",kind:"box",d:"Identify joints and movements in classical and folk dance poses."},
+      {id:"b5f",n:"Bone-marrow stem cells",h:"अस्थि मज्जा प्रत्यारोपण",kind:"box",d:"Healthy donor stem cells treat blood cancers such as leukaemia and disorders such as thalassaemia."}]},
+    {id:"b6",n:"3.6 Skeletal System (p.41)",s:"3.6 Skeleton",h:"कंकाल तंत्र",kind:"section",topic:"joint",kids:[
+      {id:"b6a",n:"Skull · vertebral column · rib cage",h:"खोपड़ी · रीढ़ · पसली पिंजर",kind:"point",d:"Vertebrae with cartilage discs between them let us bend while protecting the spinal cord."},
+      {id:"b6b",n:"12 pairs of ribs; cage moves to breathe",h:"पसलियाँ",kind:"point",d:"Joined to the spine behind and the sternum in front by flexible cartilage."},
+      {id:"b6c",n:"Yoga and posture · Fig 3.18",h:"योग · सूर्य नमस्कार",kind:"box",d:"21 June is International Yoga Day. Posture, nutrition and exercise keep bones, muscles and joints healthy."}]},
+    {id:"b7",n:"Think as a Scientist · Totipotency (p.42)",s:"Totipotency",h:"पूर्णशक्तता",kind:"box",topic:"organisation",kids:[
+      {id:"b7a",n:"Steward 1958: carrot cells · Fig 3.19",h:"गाजर प्रयोग",kind:"figure",d:"Single phloem cells of carrot grew into complete plants in nutrient medium."},
+      {id:"b7b",n:"Dedifferentiation → redifferentiation",h:"निर्विभेदन व पुनर्विभेदन",kind:"point",d:"Cells regain division, form an unspecialised mass, then form roots, shoots and a plant."},
+      {id:"b7c",n:"Table 3.6 · light, air, medium",h:"परिणाम तालिका",kind:"table",d:"Compare biomass in solid and liquid media (liquid + nutrients: 20% increase) and answer (a)–(d)."}]},
+    {id:"b8",n:"Science and Society · crown gall (p.43)",s:"Crown gall",h:"क्राउन गॉल रोग",kind:"box",kids:[
+      {id:"b8a",n:"Agrobacterium as a gene tool · Fig 3.20",h:"आनुवंशिक अभियांत्रिकी",kind:"figure",d:"Agrobacterium tumefaciens causes tumour-like galls. Its gene transfer is now used to improve crops."}]},
+    {id:"b9",n:"At a Glance · 14 takeaways (p.43)",s:"At a Glance",h:"सारांश",kind:"box",topic:"tissues",kids:[
+      {id:"b9a",n:"Meristematic vs permanent",h:"विभज्योतक व स्थायी",kind:"point",d:"Classified by ability to divide."},
+      {id:"b9b",n:"Simple: 3 · complex: xylem, phloem",h:"सरल व जटिल",kind:"point",d:"Parenchyma, collenchyma, sclerenchyma; xylem carries water, phloem food."},
+      {id:"b9c",n:"4 animal tissues",h:"चार जंतु ऊतक",kind:"point",d:"Epithelial, connective, muscular, nervous."},
+      {id:"b9d",n:"Movement needs muscles, bones, nerves",h:"गति व समन्वय",kind:"point",d:"The musculoskeletal system works under nervous control."}]},
+    {id:"b10",n:"Revise, Reflect, Refine · Q1–Q15 (pp.44–46)",s:"Exercises Q1–15",h:"अभ्यास",kind:"section",kids:[
+      {id:"b10a",n:"Q1–Q3 MCQs",h:"बहुविकल्पी प्रश्न",kind:"exercise",d:"Meristem property; tissue that carries food to roots; why lining epithelium is thin."},
+      {id:"b10b",n:"Q4–Q6 jumps (Fig 3.21) · joint · reasons",h:"अभिकथन-कारण",kind:"exercise",d:"Fig 3.21 jump comparison, knee joint, four assertion–reason items."},
+      {id:"b10c",n:"Q7 teak (Table 3.7) · Q8 bark (Fig 3.22)",h:"आलेख व छाल",kind:"exercise",d:"Plot Table 3.7; effects of an elephant stripping bark (Fig 3.22)."},
+      {id:"b10d",n:"Q9 mango · Q10 sugarcane (Fig 3.23)",h:"आम व गन्ना",kind:"exercise",d:"Which tissue gives flexibility; why type B cuttings sprout (Fig 3.23)."},
+      {id:"b10e",n:"Q11–Q15 reasoning",h:"तर्क प्रश्न",kind:"exercise",d:"Simple vs complex, coconut husk, where meristems are, vacuoles, one function per tissue."}]},
+    {id:"b11",n:"The Journey Beyond · 6 investigations (p.47)",s:"Journey Beyond",h:"आगे की यात्रा",kind:"box",kids:[
+      {id:"b11a",n:"Ask a doctor: ligament, cartilage, fracture",h:"चोट व बचाव",kind:"point"},
+      {id:"b11b",n:"Feel your ankle tendon · Fig 3.24",h:"कंडरा",kind:"figure"},
+      {id:"b11c",n:"Yoga, kabaddi and bone health",h:"योग व कबड्डी",kind:"point"},
+      {id:"b11d",n:"Gardening and plant tissues",h:"बागवानी",kind:"point",d:"Pruning, grafting, irrigation, crop rotation."},
+      {id:"b11e",n:"Nature walk: leaf adaptations",h:"पत्ती अनुकूलन",kind:"point"},
+      {id:"b11f",n:"Tribal dances and joints · Fig 3.25",h:"जनजातीय नृत्य",kind:"figure"}]},
+    {id:"b12",n:"The Quest Continues… (p.47)",s:"Quest Continues",h:"खोज जारी है",kind:"box",topic:"organisation",d:"Could a whole animal be grown from one animal cell, as plants can? What would be the advantages and challenges?"},
+    {id:"bx",n:"Beyond the book · not for exams",s:"Beyond the book",h:"पुस्तक से आगे",kind:"box",d:"Enrichment from outside the textbook.",kids:[
+      {id:"bxa",n:"Dolly the sheep, 1996",h:"डॉली भेड़",kind:"point",d:"The first mammal cloned from an adult body cell, at the Roslin Institute. One answer to The Quest Continues."},
+      {id:"bxb",n:"Reprogrammed stem cells (Nobel 2012)",h:"यामानाका",kind:"point",d:"Gurdon and Yamanaka showed mature cells can be reprogrammed. nobelprize.org/prizes/medicine/2012"},
+      {id:"bxc",n:"Marrow transplant (Nobel 1990)",h:"प्रत्यारोपण",kind:"point",d:"Murray and Thomas: organ and cell transplantation. nobelprize.org/prizes/medicine/1990"},
+      {id:"bxd",n:"Nerve signals (Nobel 1963)",h:"तंत्रिका आवेग",kind:"point",d:"Eccles, Hodgkin and Huxley explained how nerve cells signal with ions. nobelprize.org/prizes/medicine/1963"}]}
   ],
   xlinks:[
     ["b22","b10c","annual rings"],
@@ -223,7 +233,8 @@ ix2:{
     ["b24c","b10d","collenchyma"],
     ["b23","b10e","meristem locations"],
     ["b7","b12","totipotency"],
-    ["b33","b34","muscles follow nerves"]
+    ["b33","b34","muscles follow nerves"],
+    ["b7","bxb","reprogramming"],["b12","bxa","cloning"],["b5f","bxc","marrow transplant"],["b34b","bxd","nerve signal"],["b31b","b7","tissue culture"],["b22","b31c","lateral growth"]
   ],
   lesson:{0:["b0","b1"],1:["b21","b23"],2:["b24"],3:["b24d"],4:["b31","b32"],5:["b33","b34"],6:["b4","b5"],7:["b7"]},
   kc:{0:["b0","b9"],1:["b0","b1"],2:["b9"],3:["b24"],4:["b21"],5:["b24"],6:["b3"],7:["b31","b32","b33","b34"],8:["b4"],9:["b6"]},
