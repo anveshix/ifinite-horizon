@@ -72,6 +72,10 @@ assert(d.xlinks.every(l => flat.some(n => n.id === l[0]) && flat.some(n => n.id 
 ["b0", "b1", "b21", "b24", "b31", "b34", "b4", "b5d", "b6", "b7", "b9", "b10", "b11", "b12"]
   .forEach(id => assert(flat.find(n => n.id === id), "node " + id + " exists"));
 
+assert(flat.every(n => n.h), "ix2 every node is bilingual");
+const under = (id, kid) => flat.find(n => n.id === id).kids.some(k => k.id === kid);
+assert(under("b24", "b31b") && under("b24", "b31c") && under("b1", "b21b"), "boxes sit under the heading the textbook prints them in");
+
 // ---------- build → stats + attachments ----------
 const m = M.build("ix2", ch, null);
 assert(m, "build succeeds");
@@ -81,7 +85,7 @@ assert(s.activities === 5, "stats.activities = 5 (" + s.activities + ")");
 assert(s.tables === 7, "stats.tables = 7 (" + s.tables + ")");
 assert(s.figs === 25, "stats.figs = 25 (" + s.figs + ")");
 assert(s.exercises === 15, "stats.exercises = 15 (" + s.exercises + ")");
-assert(s.boxes === 14, "stats.boxes = 14 (" + s.boxes + ")");
+assert(s.boxes === 15, "stats.boxes = 14 textbook boxes + Beyond the book (" + s.boxes + ")");
 assert(s.lessons === 8, "lesson sections = 8 (" + s.lessons + ")");
 assert(s.sims >= 1, "simulator attached (" + s.sims + ")");
 assert(s.prac === 2, "practical items = 2 (" + s.prac + ")");
