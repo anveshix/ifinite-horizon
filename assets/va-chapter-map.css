@@ -67,3 +67,25 @@
 .cm-pick .cm-a.ghost{font-size:.76em;padding:5px 8px}
 .cm-pick>div.cm-actions{gap:4px}
 @media (max-width:900px){.cm-body{grid-template-columns:1fr}.cm-info,.cm-canvas{max-height:none}}
+.cm-info small[lang=hi]{margin-top:2px}
+.cm-detail{background:#f6f8f7;border-left:3px solid #2f7d6d;border-radius:6px;padding:7px 9px}
+.cm-tools button[aria-pressed=true]{background:#2f7d6d;border-color:#26665a;color:#fff}
+.cm-recall .cm-d1:not(.shown) text,.cm-recall .cm-d2:not(.shown) text,.cm-recall .cm-d3:not(.shown) text,.cm-recall .cm-r2:not(.shown) text{filter:blur(5px)}
+.cm-radial .cm-r1 rect:first-child{stroke:#fff;stroke-width:2;fill-opacity:1}
+.cm-radial .cm-r1 .cm-t{fill:#fff;font-size:13px}
+.cm-radial .cm-r1 .cm-s{fill:#f3f7f4;font-size:11px}
+.cm-radial .cm-r2 .cm-t{font-size:12.5px;font-weight:600}
+.cm-radial .cm-r2 circle{stroke:#fff;stroke-width:1.5}
+.cm-radial .cm-r2.sel circle{stroke:#a95132;stroke-width:3}
+.cm-radial .cm-r2.sel .cm-t,.cm-radial .cm-r2.near .cm-t{fill:#a95132;font-weight:800}
+.cm-radial .cm-r1.sel rect:first-child{stroke:#18231f;stroke-width:4}
+.cm-hub{fill:#233e34;stroke:#e7b45a;stroke-width:6}
+.cm-hub-t{fill:#f4fbf7;font-size:21px;font-weight:700}
+.cm-hub-s{fill:#bcd6cb;font-size:13px}
+.cmap-int{container-type:inline-size}
+@container (max-width:700px){.cm-body{grid-template-columns:1fr}.cm-info{min-height:0;max-height:340px}}
+.cm-fullbtn{background:#233e34!important;color:#fff!important;border-color:#233e34!important}
+.cmap-int.cm-full{position:fixed;inset:0;z-index:1000;margin:0;border-radius:0;display:flex;flex-direction:column;overflow:auto}
+.cm-full .cm-body{flex:1;min-height:0}
+.cm-full .cm-canvas,.cm-full .cm-info{max-height:none;min-height:0}
+@media (max-width:700px){.cm-full .cm-body{display:block}.cm-full .cm-canvas{height:62vh;margin-bottom:8px}}

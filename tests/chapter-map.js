@@ -41,7 +41,7 @@ assert(typeof M.build === "function" && typeof M.render === "function" &&
   typeof M.wire === "function" && typeof M.has === "function" && typeof M.preview === "function",
   "all five exports present");
 assert(M.has("ix2") === true && M.has("nope") === false, "has() on ix2");
-assert(Object.keys(M.DATA.ix).length === 1, "ix2 is the only chapter so far (one at a time)");
+assert(Object.keys(M.DATA.ix).join() === "ix1,ix2", "chapters built so far: ix1, ix2 (one at a time)");
 
 // ---------- book completeness (hand inventory vs NCERT) ----------
 const d = M.DATA.ix.ix2;
@@ -132,6 +132,29 @@ const css = fs.readFileSync(path.join(__dirname, "..", "assets", "va-chapter-map
 assert(css.includes(".cmap-int") && css.includes(".cm-stats") && css.includes(".cm-legend"), "chapter map CSS present");
 assert(css.includes(".cm-d0") && css.includes(".cm-d3"), "tree depth styles present");
 
+// ---------- Ch1 Cell (printed NCERT chapter 2) completeness ----------
+const d1 = M.DATA.ix.ix1, flat1 = [];
+(function wf(ns) { ns.forEach(n => { flat1.push(n); if (n.kids) wf(n.kids); }); })(d1.book);
+const ids1 = new Set(flat1.map(n => n.id));
+assert(ids1.size === flat1.length, "ix1 node ids unique");
+assert(flat1.every(n => n.n && n.h), "ix1 every node is bilingual");
+assert(d1.xlinks.every(l => ids1.has(l[0]) && ids1.has(l[1])), "ix1 xlink endpoints exist");
+[d1.lesson, d1.kc].forEach(map => Object.values(map).forEach(a => a.forEach(id => assert(ids1.has(id), "ix1 attachment node " + id))));
+assert(Object.keys(d1.images).concat(d1.prac.nodes).every(id => ids1.has(id)), "ix1 image / practical nodes exist");
+global.VA_CELL_CONTENT = require(path.join(__dirname, "..", "assets", "va-cell-content.js")) && global.VA_CELL_CONTENT;
+const ch1 = Object.assign({}, curriculum.chapters.find(c => c.id === "ix1"), { kp: "ix1" });
+ch1.kc = ch1.keyConcepts;
+const m1 = M.build("ix1", ch1, { map2d: {}, sims: [], keys: [] });
+const s1 = m1.stats;
+assert(s1.sections === 10 && s1.activities === 5 && s1.figs === 22 && s1.tables === 2 && s1.exercises === 16,
+  "ix1 totals 10 sections / 5 activities / 22 figures / 2 tables / Q1-16: " + [s1.sections, s1.activities, s1.figs, s1.tables, s1.exercises]);
+const html1 = M.render(ch1);
+assert((html1.match(/data-cm-node=/g) || []).length === m1.flat.length, "ix1 every node rendered once");
+assert(/Chapter 2 “Cell/.test(html1) && !/Tissues in Action/.test(html1), "ix1 header names its own chapter");
+assert(/data-cm-view="radial"/.test(html1) && /data-cm-recall/.test(html1), "wheel view and self-test controls");
+assert(/cm-detail/.test(M.preview("ix1", ch1, "c21f")), "ix1 inspector shows the node explanation");
+
+console.log("Chapter map Ch1 OK · " + m1.flat.length + " nodes");
 console.log("Chapter map OK · Ch2 exemplar: " + s.sections + " sections, " + s.activities +
   " activities, " + s.figs + " figures, " + s.tables + " tables, " + s.exercises +
   " exercises, " + m.flat.length + " nodes, " + d.xlinks.length + " cross-links · completeness asserted against NCERT inventory");
