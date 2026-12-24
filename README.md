@@ -4,7 +4,6 @@
 
 **[▶ Open the live site](https://anveshix.github.io/ifinite-horizon/)** · [Realism demo](https://anveshix.github.io/ifinite-horizon/public/realism-demo.html) · [Docs](docs/)
 
-> The live link is the GitHub Pages address for this repository. If it does not load, enable Pages (Settings → Pages → *Deploy from a branch*, `main`, `/`) — the `static.yml` workflow also publishes on every push to `main`.
 
 ---
 
