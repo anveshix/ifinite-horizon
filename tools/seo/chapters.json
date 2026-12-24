@@ -1,0 +1,1037 @@
+{
+ "x": [
+  {
+   "no": "1",
+   "title": "Chemical Reactions and Equations",
+   "hi": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+   "topics": [
+    {
+     "hash": "#ch1/displacement",
+     "en": "Iron nail in copper sulphate",
+     "hi": "विस्थापन अभिक्रिया"
+    },
+    {
+     "hash": "#ch1/balancing",
+     "en": "Balancing a chemical equation",
+     "hi": "संतुलित समीकरण"
+    },
+    {
+     "hash": "#ch1/combination",
+     "en": "Combination & decomposition",
+     "hi": "संयोजन एवं वियोजन"
+    },
+    {
+     "hash": "#ch1/redox",
+     "en": "Oxidation and reduction",
+     "hi": "ऑक्सीकरण-अपचयन"
+    },
+    {
+     "hash": "#ch1/corrosion",
+     "en": "Corrosion and rancidity",
+     "hi": "संक्षारण"
+    },
+    {
+     "hash": "#ch1/energy",
+     "en": "Exothermic & endothermic reactions",
+     "hi": "ऊष्माक्षेपी व ऊष्माशोषी अभिक्रियाएँ"
+    },
+    {
+     "hash": "#ch1/precip",
+     "en": "Double displacement & precipitation",
+     "hi": "द्विविस्थापन व अवक्षेपण"
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "title": "Acids, Bases and Salts",
+   "hi": "अम्ल, क्षारक एवं लवण",
+   "topics": [
+    {
+     "hash": "#ch2/ph",
+     "en": "pH scale & universal indicator",
+     "hi": "pH स्केल"
+    },
+    {
+     "hash": "#ch2/acidrx",
+     "en": "Acids & bases with metals, carbonates, oxides",
+     "hi": "अम्ल-क्षार की धातु, कार्बोनेट व ऑक्साइड से अभिक्रिया"
+    },
+    {
+     "hash": "#ch2/indicators",
+     "en": "Indicators (litmus, turmeric)",
+     "hi": "सूचक"
+    },
+    {
+     "hash": "#ch2/neutralisation",
+     "en": "Neutralisation",
+     "hi": "उदासीनीकरण"
+    },
+    {
+     "hash": "#ch2/salts",
+     "en": "Important salts",
+     "hi": "महत्वपूर्ण लवण"
+    },
+    {
+     "hash": "#ch2/phlife",
+     "en": "pH in everyday life",
+     "hi": "दैनिक जीवन में pH"
+    },
+    {
+     "hash": "#ch2/chemsalt",
+     "en": "Chemicals from salt: NaOH, bleaching powder, soda, PoP",
+     "hi": "साधारण नमक से रसायन"
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "title": "Metals and Non-metals",
+   "hi": "धातु एवं अधातु",
+   "topics": [
+    {
+     "hash": "#ch3/physical",
+     "en": "Physical properties: metals vs non-metals",
+     "hi": "धातु बनाम अधातु के भौतिक गुण"
+    },
+    {
+     "hash": "#ch3/ionic",
+     "en": "Ionic bond: forming NaCl",
+     "hi": "आयनिक बंध"
+    },
+    {
+     "hash": "#ch3/reactivity",
+     "en": "Reactivity series",
+     "hi": "सक्रियता श्रेणी"
+    },
+    {
+     "hash": "#ch3/extraction",
+     "en": "Extraction of metals",
+     "hi": "धातुओं का निष्कर्षण"
+    },
+    {
+     "hash": "#ch3/prevent",
+     "en": "Preventing corrosion",
+     "hi": "संक्षारण से बचाव"
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "title": "Carbon and its Compounds",
+   "hi": "कार्बन एवं उसके यौगिक",
+   "topics": [
+    {
+     "hash": "#ch4/covalent",
+     "en": "Covalent bonding: sharing electrons",
+     "hi": "सहसंयोजी आबंध"
+    },
+    {
+     "hash": "#ch4/allotropes",
+     "en": "Allotropes of carbon",
+     "hi": "कार्बन के अपररूप"
+    },
+    {
+     "hash": "#ch4/homologous",
+     "en": "Homologous series & nomenclature",
+     "hi": "समजातीय श्रेणी व नामकरण"
+    },
+    {
+     "hash": "#ch4/molecules",
+     "en": "Hydrocarbons & functional groups (3D)",
+     "hi": "अणु दर्शक"
+    },
+    {
+     "hash": "#ch4/ethanol",
+     "en": "Ethanol & ethanoic acid",
+     "hi": "इथेनॉल व इथेनॉइक अम्ल"
+    },
+    {
+     "hash": "#ch4/micelle",
+     "en": "Soap micelle",
+     "hi": "मिसेल"
+    },
+    {
+     "hash": "#ch4/reactions",
+     "en": "Combustion, addition, substitution",
+     "hi": "रासायनिक गुणधर्म"
+    }
+   ]
+  },
+  {
+   "no": "★",
+   "title": "Periodic Classification of Elements",
+   "hi": "तत्वों का आवर्त वर्गीकरण",
+   "topics": [
+    {
+     "hash": "#ch14/triads",
+     "en": "Döbereiner’s triads & Newlands’ octaves",
+     "hi": "डोबेराइनर त्रयी व न्यूलैंड्स अष्टक"
+    },
+    {
+     "hash": "#ch14/mendeleev",
+     "en": "Mendeleev’s periodic table",
+     "hi": "मेंडेलीव की आवर्त सारणी"
+    },
+    {
+     "hash": "#ch14/modern",
+     "en": "Modern periodic table & properties",
+     "hi": "आधुनिक आवर्त सारणी व गुणधर्म"
+    }
+   ]
+  },
+  {
+   "no": "5",
+   "title": "Life Processes",
+   "hi": "जैव प्रक्रम",
+   "topics": [
+    {
+     "hash": "#ch5/heart",
+     "en": "Heart & double circulation",
+     "hi": "दोहरा परिसंचरण"
+    },
+    {
+     "hash": "#ch5/heart3d",
+     "en": "Heart & double circulation — realistic 3D",
+     "hi": "हृदय व दोहरा परिसंचरण — यथार्थ 3D"
+    },
+    {
+     "hash": "#ch5/digest3d",
+     "en": "Digestive system — realistic 3D",
+     "hi": "पाचन तंत्र — यथार्थ 3D"
+    },
+    {
+     "hash": "#ch5/digestion",
+     "en": "Human digestive system",
+     "hi": "पाचन तंत्र"
+    },
+    {
+     "hash": "#ch5/alveoli",
+     "en": "Breathing & alveoli",
+     "hi": "श्वसन व कूपिकाएँ"
+    },
+    {
+     "hash": "#ch5/lungs3d",
+     "en": "Lungs & airways — realistic 3D",
+     "hi": "फेफड़े व वायु मार्ग — यथार्थ 3D"
+    },
+    {
+     "hash": "#ch5/nephron",
+     "en": "Nephron & urine formation",
+     "hi": "वृक्काणु"
+    },
+    {
+     "hash": "#ch5/nephron3d",
+     "en": "Kidney, nephron & dialysis — detailed 3D",
+     "hi": "वृक्क, नेफ्रॉन व डायलिसिस — विस्तृत 3D"
+    },
+    {
+     "hash": "#ch5/dialysis3d",
+     "en": "Haemodialysis (artificial kidney) — ultra-realistic 3D",
+     "hi": "हीमोडायलिसिस (कृत्रिम वृक्क) — अति-यथार्थ 3D"
+    },
+    {
+     "hash": "#ch5/xylem",
+     "en": "Transport in plants",
+     "hi": "जाइलम व फ्लोएम"
+    },
+    {
+     "hash": "#ch5/xylem3d",
+     "en": "Plant transport & stomata — ultra-realistic 3D",
+     "hi": "पादप परिवहन व रंध्र — अति-यथार्थ 3D"
+    },
+    {
+     "hash": "#ch5/life",
+     "en": "What are life processes?",
+     "hi": "जैव प्रक्रम क्या हैं?"
+    },
+    {
+     "hash": "#ch5/respire",
+     "en": "Aerobic & anaerobic respiration",
+     "hi": "वायवीय व अवायवीय श्वसन"
+    },
+    {
+     "hash": "#ch5/plantexcr",
+     "en": "Excretion in plants",
+     "hi": "पादपों में उत्सर्जन"
+    },
+    {
+     "hash": "#ch5/photo",
+     "en": "Photosynthesis & stomata",
+     "hi": "प्रकाश संश्लेषण व रंध्र"
+    },
+    {
+     "hash": "#ch5/hetero",
+     "en": "Heterotrophic nutrition",
+     "hi": "विषमपोषी पोषण"
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "title": "Control and Coordination",
+   "hi": "नियंत्रण एवं समन्वय",
+   "topics": [
+    {
+     "hash": "#ch6/reflex",
+     "en": "Reflex arc",
+     "hi": "प्रतिवर्ती चाप"
+    },
+    {
+     "hash": "#ch6/neuron",
+     "en": "Neuron & nerve impulse",
+     "hi": "तंत्रिका कोशिका"
+    },
+    {
+     "hash": "#ch6/neuron3d",
+     "en": "Neuron, synapse & reflex arc — detailed 3D",
+     "hi": "न्यूरॉन, सिनैप्स व प्रतिवर्त चाप — विस्तृत 3D"
+    },
+    {
+     "hash": "#ch6/synapse",
+     "en": "Synapse",
+     "hi": "अंतर्ग्रथन"
+    },
+    {
+     "hash": "#ch6/brain",
+     "en": "Human brain",
+     "hi": "मानव मस्तिष्क"
+    },
+    {
+     "hash": "#ch6/brain3d",
+     "en": "Human brain & lobes — ultra-realistic 3D",
+     "hi": "मानव मस्तिष्क व खंड — अति-यथार्थ 3D"
+    },
+    {
+     "hash": "#ch6/plants",
+     "en": "Plant movements & auxin",
+     "hi": "पादप गति"
+    },
+    {
+     "hash": "#ch6/plants3d",
+     "en": "Plant tropisms & Mimosa — ultra-realistic 3D",
+     "hi": "पादप अनुवर्तन व छुई-मुई — अति-यथार्थ 3D"
+    },
+    {
+     "hash": "#ch6/hormones",
+     "en": "Endocrine glands & hormones",
+     "hi": "हॉर्मोन"
+    },
+    {
+     "hash": "#ch6/hormones3d",
+     "en": "Endocrine system & feedback — ultra-realistic 3D",
+     "hi": "अंतःस्रावी तंत्र व प्रतिपुष्टि — अति-यथार्थ 3D"
+    }
+   ]
+  },
+  {
+   "no": "7",
+   "title": "How do Organisms Reproduce?",
+   "hi": "जीव जनन कैसे करते हैं?",
+   "topics": [
+    {
+     "hash": "#ch7/human",
+     "en": "Human reproduction: fertilisation to placenta",
+     "hi": "मानव जनन तंत्र"
+    },
+    {
+     "hash": "#ch7/human3d",
+     "en": "Human reproduction — detailed 3D",
+     "hi": "मानव प्रजनन — विस्तृत 3D"
+    },
+    {
+     "hash": "#ch7/fission",
+     "en": "Binary fission in Amoeba",
+     "hi": "द्विखंडन"
+    },
+    {
+     "hash": "#ch7/budding",
+     "en": "Budding in Hydra",
+     "hi": "हाइड्रा में मुकुलन"
+    },
+    {
+     "hash": "#ch7/vegetative",
+     "en": "Vegetative propagation",
+     "hi": "कायिक प्रवर्धन"
+    },
+    {
+     "hash": "#ch7/flower",
+     "en": "Flower & fertilisation",
+     "hi": "पुष्प व निषेचन"
+    },
+    {
+     "hash": "#ch7/flower3d",
+     "en": "Flower, pollination & fertilisation — detailed 3D",
+     "hi": "पुष्प, परागण व निषेचन — विस्तृत 3D"
+    },
+    {
+     "hash": "#ch7/copy",
+     "en": "Copying DNA: why variation appears",
+     "hi": "DNA प्रतिकृति: भिन्नताएँ क्यों"
+    },
+    {
+     "hash": "#ch7/regen",
+     "en": "Regeneration: Planaria & Hydra",
+     "hi": "पुनरुद्भवन: प्लेनेरिया व हाइड्रा"
+    },
+    {
+     "hash": "#ch7/spore",
+     "en": "Spore formation in bread mould",
+     "hi": "बीजाणु समासंघ"
+    },
+    {
+     "hash": "#ch7/seed",
+     "en": "Dicot seed: embryo parts",
+     "hi": "द्विबीजपत्री बीज: भ्रूण"
+    },
+    {
+     "hash": "#ch7/family",
+     "en": "Family planning, HIV/AIDS & women’s health",
+     "hi": "परिवार नियोजन, HIV/AIDS व महिला स्वास्थ्य"
+    }
+   ]
+  },
+  {
+   "no": "8",
+   "title": "Heredity",
+   "hi": "आनुवंशिकता",
+   "topics": [
+    {
+     "hash": "#ch8/mendel",
+     "en": "Mendel's monohybrid cross",
+     "hi": "एकसंकर संकरण"
+    },
+    {
+     "hash": "#ch8/genetics3d",
+     "en": "DNA, genes & Mendel's laws — detailed 3D",
+     "hi": "DNA, जीन व मेंडल के नियम — विस्तृत 3D"
+    },
+    {
+     "hash": "#ch8/dihybrid",
+     "en": "Independent inheritance (dihybrid)",
+     "hi": "द्विसंकर क्रॉस"
+    },
+    {
+     "hash": "#ch8/sex",
+     "en": "Sex determination",
+     "hi": "लिंग निर्धारण"
+    },
+    {
+     "hash": "#ch8/evolution",
+     "en": "Evolution (Reading Material)",
+     "hi": "प्राकृतिक वरण"
+    },
+    {
+     "hash": "#ch8/evolution3d",
+     "en": "Evolution, fossils & selection — ultra-realistic 3D",
+     "hi": "विकास, जीवाश्म व वरण — अति-यथार्थ 3D"
+    },
+    {
+     "hash": "#ch8/variation",
+     "en": "Accumulation of variation",
+     "hi": "विभिन्नताओं का संचयन"
+    },
+    {
+     "hash": "#ch8/acquired",
+     "en": "Acquired vs inherited traits; selection & drift",
+     "hi": "अर्जित बनाम वंशागत लक्षण"
+    },
+    {
+     "hash": "#ch8/speciation",
+     "en": "Speciation",
+     "hi": "जाति-उद्भवन"
+    },
+    {
+     "hash": "#ch8/fossils",
+     "en": "Fossils & dating",
+     "hi": "जीवाश्म व आयु निर्धारण"
+    },
+    {
+     "hash": "#ch8/humanevo",
+     "en": "Evolution by stages & human evolution",
+     "hi": "चरणों में विकास व मानव विकास"
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "title": "Light – Reflection and Refraction",
+   "hi": "प्रकाश – परावर्तन तथा अपवर्तन",
+   "topics": [
+    {
+     "hash": "#ch9/reflection",
+     "en": "Laws of reflection (plane mirror)",
+     "hi": "परावर्तन के नियम"
+    },
+    {
+     "hash": "#ch9/optics",
+     "en": "Image formation: mirrors & lenses",
+     "hi": "प्रतिबिंब निर्माण"
+    },
+    {
+     "hash": "#ch9/slab",
+     "en": "Refraction through a glass slab",
+     "hi": "काँच की सिल्ली में अपवर्तन"
+    },
+    {
+     "hash": "#ch9/power",
+     "en": "Power of a lens",
+     "hi": "लेंस की क्षमता"
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "title": "The Human Eye and the Colourful World",
+   "hi": "मानव नेत्र तथा रंगबिरंगा संसार",
+   "topics": [
+    {
+     "hash": "#ch10/eyeparts",
+     "en": "Structure of the human eye",
+     "hi": "मानव नेत्र की संरचना"
+    },
+    {
+     "hash": "#ch10/eye",
+     "en": "Accommodation & defects of vision",
+     "hi": "दृष्टि दोष"
+    },
+    {
+     "hash": "#ch10/eye3d",
+     "en": "Human eye — realistic 3D",
+     "hi": "मानव नेत्र — यथार्थ 3D"
+    },
+    {
+     "hash": "#ch10/prism",
+     "en": "Dispersion by a prism",
+     "hi": "प्रिज़्म द्वारा विक्षेपण"
+    },
+    {
+     "hash": "#ch10/scatter",
+     "en": "Scattering of light (blue sky)",
+     "hi": "प्रकाश का प्रकीर्णन"
+    },
+    {
+     "hash": "#ch10/apps",
+     "en": "Applications of mirrors and lenses",
+     "hi": "दर्पणों व लेंसों के अनुप्रयोग"
+    }
+   ]
+  },
+  {
+   "no": "11",
+   "title": "Electricity",
+   "hi": "विद्युत",
+   "topics": [
+    {
+     "hash": "#ch11/ohm",
+     "en": "Ohm's law circuit",
+     "hi": "ओम का नियम"
+    },
+    {
+     "hash": "#ch11/resistance",
+     "en": "Factors affecting resistance",
+     "hi": "प्रतिरोध को प्रभावित करने वाले कारक"
+    },
+    {
+     "hash": "#ch11/series",
+     "en": "Resistors in series & parallel",
+     "hi": "श्रेणी व पार्श्व क्रम"
+    },
+    {
+     "hash": "#ch11/heating",
+     "en": "Heating effect & power",
+     "hi": "धारा का तापीय प्रभाव"
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "title": "Magnetic Effects of Electric Current",
+   "hi": "विद्युत धारा के चुंबकीय प्रभाव",
+   "topics": [
+    {
+     "hash": "#ch12/magnet",
+     "en": "Bar magnet: field lines",
+     "hi": "छड़ चुंबक की क्षेत्र रेखाएँ"
+    },
+    {
+     "hash": "#ch12/field",
+     "en": "Field around a straight wire",
+     "hi": "चुंबकीय क्षेत्र"
+    },
+    {
+     "hash": "#ch12/induction",
+     "en": "Electromagnetic induction",
+     "hi": "विद्युत चुंबकीय प्रेरण"
+    },
+    {
+     "hash": "#ch12/solenoid",
+     "en": "Circular loop & solenoid",
+     "hi": "पाश व परिनालिका"
+    },
+    {
+     "hash": "#ch12/flhr",
+     "en": "Force on a conductor (Fleming's left-hand rule)",
+     "hi": "धारावाही चालक पर बल"
+    },
+    {
+     "hash": "#ch12/domestic",
+     "en": "Domestic electric circuits",
+     "hi": "घरेलू विद्युत परिपथ"
+    },
+    {
+     "hash": "#ch12/motor",
+     "en": "Electric motor & generator (Reading Material)",
+     "hi": "मोटर व जनित्र"
+    },
+    {
+     "hash": "#ch12/ac",
+     "en": "AC vs DC and frequency",
+     "hi": "प्रत्यावर्ती बनाम दिष्ट धारा"
+    }
+   ]
+  },
+  {
+   "no": "13",
+   "title": "Our Environment",
+   "hi": "हमारा पर्यावरण",
+   "topics": [
+    {
+     "hash": "#ch13/pyramid",
+     "en": "Energy flow & 10% law",
+     "hi": "ऊर्जा प्रवाह"
+    },
+    {
+     "hash": "#ch13/ecosystem3d",
+     "en": "Trophic pyramid, DDT & Ozone — ultra-realistic 3D",
+     "hi": "पोषी पिरामिड, DDT व ओज़ोन — अति-यथार्थ 3D"
+    },
+    {
+     "hash": "#ch13/web",
+     "en": "Food web",
+     "hi": "खाद्य जाल"
+    },
+    {
+     "hash": "#ch13/ozone",
+     "en": "Ozone layer depletion",
+     "hi": "ओज़ोन परत का अपक्षय"
+    },
+    {
+     "hash": "#ch13/waste",
+     "en": "Biodegradable vs non-biodegradable",
+     "hi": "जैव व अजैव निम्नीकरणीय"
+    }
+   ]
+  }
+ ],
+ "ix": [
+  {
+   "no": "1",
+   "kp": "ix1",
+   "title": "Cell",
+   "hi": "कोशिका",
+   "brief": "The cell as the unit of life: organelles, membranes, osmosis, mitosis and meiosis.",
+   "topics": [
+    {
+     "hash": "#ix1/cell",
+     "en": "Plant, animal & bacterial cell",
+     "hi": "पादप, जंतु व जीवाणु कोशिका"
+    },
+    {
+     "hash": "#ix1/cell3d",
+     "en": "Animal cell — detailed 3D",
+     "hi": "पशु कोशिका — विस्तृत 3D"
+    },
+    {
+     "hash": "#ix1/plant3d",
+     "en": "Plant cell — detailed 3D",
+     "hi": "पादप कोशिका — विस्तृत 3D"
+    },
+    {
+     "hash": "#ix1/bacterium3d",
+     "en": "Bacterium — detailed 3D",
+     "hi": "जीवाणु — विस्तृत 3D"
+    },
+    {
+     "hash": "#ix1/osmosis",
+     "en": "Diffusion & osmosis",
+     "hi": "विसरण व परासरण"
+    },
+    {
+     "hash": "#ix1/division",
+     "en": "Mitosis & meiosis",
+     "hi": "समसूत्री व अर्धसूत्री विभाजन"
+    },
+    {
+     "hash": "#ix1/division3d",
+     "en": "Cell division: mitosis & meiosis — detailed 3D",
+     "hi": "कोशिका विभाजन: समसूत्री व अर्धसूत्री — विस्तृत 3D"
+    },
+    {
+     "hash": "#ix1/microscope",
+     "en": "How cells are studied · light microscope",
+     "hi": "कोशिका-अध्ययन · प्रकाश सूक्ष्मदर्शी"
+    },
+    {
+     "hash": "#ix1/scale",
+     "en": "Cell size, magnification & resolution",
+     "hi": "कोशिका-आकार, आवर्धन व विभेदन"
+    },
+    {
+     "hash": "#ix1/organelles",
+     "en": "Cell organelles · detailed animal-cell exploration",
+     "hi": "कोशिकांग · जंतु कोशिका की विस्तृत खोज"
+    },
+    {
+     "hash": "#ix1/discovery",
+     "en": "Discovery of the cell & recent advances",
+     "hi": "कोशिका की खोज व आधुनिक प्रगति"
+    },
+    {
+     "hash": "#ix1/cancer",
+     "en": "Cell division and cancer",
+     "hi": "कोशिका विभाजन व कैंसर"
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "kp": "ix2",
+   "title": "Tissues",
+   "hi": "ऊतक",
+   "brief": "Plant and animal tissues, levels of organisation, and the musculoskeletal system.",
+   "topics": [
+    {
+     "hash": "#ix2/tissues",
+     "en": "Plant & animal tissue atlas",
+     "hi": "पादप व जंतु ऊतक एटलस"
+    },
+    {
+     "hash": "#ix2/joint",
+     "en": "Bones, muscles & joints",
+     "hi": "अस्थि, पेशी व जोड़"
+    },
+    {
+     "hash": "#ix2/joint3d",
+     "en": "Elbow joint & muscles — realistic 3D",
+     "hi": "कोहनी संधि व पेशियाँ — यथार्थ 3D"
+    },
+    {
+     "hash": "#ix2/xylem",
+     "en": "Xylem & phloem at work",
+     "hi": "जाइलम व फ्लोएम"
+    },
+    {
+     "hash": "#ix2/organisation",
+     "en": "Cells → tissues → organs",
+     "hi": "कोशिका → ऊतक → अंग"
+    },
+    {
+     "hash": "#ix2/meristem",
+     "en": "Apical meristem & plant growth",
+     "hi": "शीर्षस्थ विभज्योतक व पादप वृद्धि"
+    },
+    {
+     "hash": "#ix2/plant-support",
+     "en": "Plant protective & supporting tissues",
+     "hi": "पादप के सुरक्षात्मक व सहायक ऊतक"
+    },
+    {
+     "hash": "#ix2/epithelial",
+     "en": "Epithelial tissue",
+     "hi": "उपकला ऊतक"
+    },
+    {
+     "hash": "#ix2/connective",
+     "en": "Connective tissue",
+     "hi": "संयोजी ऊतक"
+    },
+    {
+     "hash": "#ix2/muscle-nerve",
+     "en": "Muscular & nervous tissue",
+     "hi": "पेशी व तंत्रिका ऊतक"
+    },
+    {
+     "hash": "#ix2/growth",
+     "en": "Onion-root apical-growth investigation",
+     "hi": "प्याज़-जड़ शीर्षस्थ वृद्धि जाँच"
+    },
+    {
+     "hash": "#ix2/msk",
+     "en": "Care of the musculoskeletal system",
+     "hi": "अस्थि-पेशी तंत्र की देखभाल"
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "kp": "ix3",
+   "title": "Reproduction",
+   "hi": "जनन",
+   "brief": "Asexual and sexual reproduction in plants and humans, health and hygiene.",
+   "topics": [
+    {
+     "hash": "#ix3/fission",
+     "en": "Binary fission (asexual)",
+     "hi": "द्विखंडन"
+    },
+    {
+     "hash": "#ix3/budding",
+     "en": "Budding in Hydra",
+     "hi": "मुकुलन"
+    },
+    {
+     "hash": "#ix3/vegetative",
+     "en": "Vegetative propagation",
+     "hi": "कायिक प्रवर्धन"
+    },
+    {
+     "hash": "#ix3/flower",
+     "en": "Flower, pollination & fertilisation",
+     "hi": "पुष्प, परागण व निषेचन"
+    },
+    {
+     "hash": "#ix3/dispersal",
+     "en": "Seed dispersal agents",
+     "hi": "बीज प्रकीर्णन"
+    },
+    {
+     "hash": "#ix3/human",
+     "en": "Human reproduction",
+     "hi": "मानव जनन"
+    },
+    {
+     "hash": "#ix3/fragment",
+     "en": "Fragmentation in Spirogyra",
+     "hi": "स्पाइरोगाइरा में खंडन"
+    },
+    {
+     "hash": "#ix3/spore",
+     "en": "Spore formation in bread mould",
+     "hi": "बीजाणु समासंघ"
+    },
+    {
+     "hash": "#ix3/health",
+     "en": "Reproductive health, hygiene & birth control",
+     "hi": "जनन स्वास्थ्य, स्वच्छता व जन्म नियंत्रण"
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "kp": "ix4",
+   "title": "Diversity",
+   "hi": "विविधता",
+   "brief": "Why we classify: five kingdoms, binomial names, viruses and ecological roles.",
+   "topics": [
+    {
+     "hash": "#ix4/kingdoms",
+     "en": "Five kingdoms & binomial names",
+     "hi": "पाँच जगत व द्विनाम पद्धति"
+    },
+    {
+     "hash": "#ix4/acellular",
+     "en": "Viruses, lichens & cell sizes",
+     "hi": "वायरस, लाइकेन व आकार"
+    },
+    {
+     "hash": "#ix4/specimens",
+     "en": "Specimen identification (Practical 8)",
+     "hi": "नमूनों की पहचान (प्रायोगिक 8)"
+    }
+   ]
+  },
+  {
+   "no": "5",
+   "kp": "ix5",
+   "title": "Exploring Mixtures and their Separation",
+   "hi": "मिश्रण और उनका पृथक्करण",
+   "brief": "Solutions, suspensions and colloids; concentration; six separation techniques.",
+   "topics": [
+    {
+     "hash": "#ix5/types",
+     "en": "Solution, colloid, suspension",
+     "hi": "विलयन, कोलॉइड, निलंबन"
+    },
+    {
+     "hash": "#ix5/lab",
+     "en": "Separation techniques lab",
+     "hi": "पृथक्करण प्रयोगशाला"
+    },
+    {
+     "hash": "#ix5/conc",
+     "en": "Concentration & solubility",
+     "hi": "सांद्रता व विलेयता"
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "kp": "ix6",
+   "title": "Structure of an Atom",
+   "hi": "परमाणु की संरचना",
+   "brief": "Subatomic particles, Thomson, Rutherford and Bohr models, Z, A, isotopes, isobars.",
+   "topics": [
+    {
+     "hash": "#ix6/atom",
+     "en": "Atom builder (Z = 1–18)",
+     "hi": "परमाणु निर्माण (Z = 1–18)"
+    },
+    {
+     "hash": "#ix6/models",
+     "en": "Thomson → Rutherford → Bohr",
+     "hi": "थॉमसन → रदरफोर्ड → बोर"
+    },
+    {
+     "hash": "#ix6/atom3d",
+     "en": "Structure of the atom — detailed 3D",
+     "hi": "परमाणु की संरचना — विस्तृत 3D"
+    }
+   ]
+  },
+  {
+   "no": "7",
+   "kp": "ix7",
+   "title": "Atoms and Molecules",
+   "hi": "परमाणु और अणु",
+   "brief": "Mass laws, Dalton’s theory, molecules, ions, formulae and molecular mass.",
+   "topics": [
+    {
+     "hash": "#ix7/conserve",
+     "en": "Conservation of mass & constant proportion",
+     "hi": "द्रव्यमान संरक्षण व स्थिर अनुपात"
+    },
+    {
+     "hash": "#ix7/molecules",
+     "en": "Molecules, ions & formulae",
+     "hi": "अणु, आयन व सूत्र"
+    },
+    {
+     "hash": "#ix7/ionic",
+     "en": "Ionic bond: forming NaCl",
+     "hi": "आयनिक बंध"
+    },
+    {
+     "hash": "#ix7/covalent",
+     "en": "Covalent bonding: sharing electrons",
+     "hi": "सहसंयोजी आबंध"
+    }
+   ]
+  },
+  {
+   "no": "8",
+   "kp": "ix8",
+   "title": "Earth as a System: Energy, Matter & Life",
+   "hi": "पृथ्वी एक तंत्र: ऊर्जा, पदार्थ व जीवन",
+   "brief": "Spheres of Earth, solar energy, differential heating, winds and biogeochemical cycles.",
+   "topics": [
+    {
+     "hash": "#ix8/spheres",
+     "en": "Earth’s five spheres",
+     "hi": "पृथ्वी के पाँच मंडल"
+    },
+    {
+     "hash": "#ix8/spectrum",
+     "en": "Solar radiation & EM spectrum",
+     "hi": "सौर विकिरण व EM स्पेक्ट्रम"
+    },
+    {
+     "hash": "#ix8/heating",
+     "en": "Differential heating of Earth",
+     "hi": "पृथ्वी का विभेदी तापन"
+    },
+    {
+     "hash": "#ix8/breeze",
+     "en": "Winds: sea, land, mountain, valley",
+     "hi": "पवन: समुद्री, स्थलीय, पर्वतीय, घाटी"
+    },
+    {
+     "hash": "#ix8/cycles",
+     "en": "Water, carbon, nitrogen & oxygen cycles",
+     "hi": "जल, कार्बन, नाइट्रोजन व ऑक्सीजन चक्र"
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "kp": "ix9",
+   "title": "Motion",
+   "hi": "गति",
+   "brief": "Displacement, velocity, acceleration, graphs, equations of motion and circular motion.",
+   "topics": [
+    {
+     "hash": "#ix9/line",
+     "en": "1-D motion with live graphs",
+     "hi": "एकविमीय गति व ग्राफ़"
+    },
+    {
+     "hash": "#ix9/circular",
+     "en": "Uniform circular motion",
+     "hi": "एकसमान वृत्तीय गति"
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "kp": "ix10",
+   "title": "Force and Laws of Motion",
+   "hi": "बल और गति के नियम",
+   "brief": "Balanced and unbalanced forces, friction and Newton’s three laws.",
+   "topics": [
+    {
+     "hash": "#ix10/forces",
+     "en": "Forces, friction & Newton’s laws",
+     "hi": "बल, घर्षण व न्यूटन के नियम"
+    },
+    {
+     "hash": "#ix10/trolley",
+     "en": "Trolley, pulley & hanging mass",
+     "hi": "ट्रॉली, घिरनी व लटकता द्रव्यमान"
+    }
+   ]
+  },
+  {
+   "no": "11",
+   "kp": "ix11",
+   "title": "Work, Energy and Simple Machines",
+   "hi": "कार्य, ऊर्जा और सरल मशीनें",
+   "brief": "Work, energy, conservation of energy, power, lever, pulley and inclined plane.",
+   "topics": [
+    {
+     "hash": "#ix11/energy",
+     "en": "Work, KE/PE, pendulum & power",
+     "hi": "कार्य, ऊर्जा व शक्ति"
+    },
+    {
+     "hash": "#ix11/machines",
+     "en": "Lever, pulley & inclined plane",
+     "hi": "लीवर, घिरनी व आनत तल"
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "kp": "ix12",
+   "title": "Sound",
+   "hi": "ध्वनि",
+   "brief": "Production and propagation of sound, wave characteristics, echo and reverberation.",
+   "topics": [
+    {
+     "hash": "#ix12/source",
+     "en": "Vibrating string, membrane & air column",
+     "hi": "तार, झिल्ली व वायु-स्तंभ"
+    },
+    {
+     "hash": "#ix12/wave",
+     "en": "Longitudinal sound wave",
+     "hi": "अनुदैर्ध्य ध्वनि तरंग"
+    },
+    {
+     "hash": "#ix12/echo",
+     "en": "Echo, reverberation & echolocation",
+     "hi": "गूँज, अनुरणन व प्रतिध्वनि-स्थान निर्धारण"
+    }
+   ]
+  }
+ ]
+}
