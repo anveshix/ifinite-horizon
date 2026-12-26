@@ -13,7 +13,7 @@ Updated 2026-11-25. One row per asset actually shipped.
 | `assets/heart/heart_lo.glb` | 214 kB | Same meshes, 43,371 triangles | same | same |
 | `assets/heart/parts.json`, `sizes.json` | 15 kB | Build metadata | same | same |
 | `assets/vendor/three.module.min.js`, `loaders/GLTFLoader.js`, `loaders/DRACOLoader.js`, `utils/BufferGeometryUtils.js` | 656 kB + 160 kB | Three.js r160 (module build) | MIT | Copyright notice kept in `assets/vendor/THREE_LICENSE.txt` |
-| `assets/vendor/draco/draco_decoder.{js,wasm}`, `draco_wasm_wrapper.js` | 756 kB | Draco decoder (from the Three.js distribution) | Apache-2.0 | Licence text to be added alongside the files (open item) |
+| `assets/vendor/draco/draco_decoder.{js,wasm}`, `draco_wasm_wrapper.js` | 756 kB | Draco decoder (from the Three.js distribution) | Apache-2.0 | Licence text in `assets/vendor/draco/LICENSE-APACHE-2.0.txt` |
 
 All shipped files are served from the app's own origin; nothing is fetched from a third party at run time.
 
@@ -22,7 +22,7 @@ All shipped files are served from the app's own origin; nothing is fetched from 
 1. Original data: **BodyParts3D** (DBCLS, CC BY-SA 2.1 Japan), re-organised in the **Z-Anatomy** Blender atlas (CC BY-SA 4.0).
 2. The meshes used here were taken from the Draco GLB export published in the repository **nqwrc/3d-anatomy** (`public/models/visceral.glb`, `skeletal.glb`, `muscular.glb`). That repository states its *bundle* is CC BY-NC-SA 4.0 because it also contains a kidney (CC BY-NC) and an inner-ear model (CC BY-NC-SA).
 3. **Only the structures listed below were extracted.** None of the non-commercial additions (kidney, inner ear) nor the two brain models with no stated licence were copied. The extraction is reproducible: `tools/build-digestive.mjs`.
-4. **Not verified at source.** The upstream Z-Anatomy repository (806 MB) could not be cloned in this session (time limit) and the BodyParts3D and Z-Anatomy websites are not reachable from it, so the CC BY-SA terms above were read from the notices shipped inside the nqwrc repository, not from the originators. Recommended before public release: re-export the same meshes from the Z-Anatomy file, confirm the licence text on z-anatomy.com, and have the owner confirm that releasing the processed meshes under CC BY-SA 4.0 is acceptable. **This is not legal advice.**
+4. **Checked at source on 2026-12-26.** The Z-Anatomy models repository (github.com/Z-Anatomy/Models-of-human-anatomy) states that all its content is under CC BY-SA 4.0, says it includes models derived from BodyParts3D, and asks for the credits used in the app. DBCLS now licenses BodyParts3D under CC BY 4.0 (dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html), which is more permissive than the CC BY-SA 2.1 Japan terms quoted above; the share-alike condition comes from Z-Anatomy. Both allow commercial use with attribution. Because CC BY-SA requires adaptations to stay CC BY-SA, the nqwrc bundle's non-commercial label cannot apply to the Z-Anatomy-derived meshes copied here; it covers only that bundle's own additions, none of which were copied. Optional extra step: re-export the same meshes straight from the Z-Anatomy file with `tools/build-digestive.mjs`, so nothing passes through the bundle. **This is not legal advice.**
 5. Share-alike consequence: the processed mesh files (and any renders or exports of them) must remain under CC BY-SA and be credited. The application code is a separate work.
 
 ## Meshes extracted

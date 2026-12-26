@@ -1,6 +1,6 @@
 # Third-party notices
 
-This project ships the third-party code, fonts and models listed below. Each keeps its own licence. The application code itself has no licence yet (see README → *License*).
+This project ships the third-party code, fonts and models listed below. Each keeps its own licence. The project's own code is under the proprietary licence in `LICENSE` (all rights reserved).
 
 | Component | Where it is in this repo | Licence | Copyright / source |
 |---|---|---|---|

@@ -66,7 +66,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Security reports: [SECURITY.md](SECURITY
 
 ## License
 
-No licence has been chosen for this repository yet. Until one is added, the default applies: **all rights reserved** by the author (anveshix). Please ask before reusing or redistributing the code.
+This repository is under a proprietary licence: **all rights reserved** by Paras Pranav (PP Developers). See [LICENSE](LICENSE). Please ask before reusing or redistributing the code.
 
 Third-party code, fonts and models keep their own licences. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
