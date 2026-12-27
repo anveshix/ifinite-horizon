@@ -58,7 +58,7 @@ Optional AI tools: copy `.env.example` to `.env` (or set the same variables in V
 ├── tests/              # Node test suites (npm test)
 ├── docs/               # Audits, curriculum mapping, risks, deployment notes
 ├── vercel.json         # Vercel config (static output + function limits)
-└── .github/workflows/  # GitHub Pages and Jekyll workflows
+└── .github/workflows/  # GitHub Pages deploy and test workflows
 ```
 
 ## Contributing
